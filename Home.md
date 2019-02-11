@@ -14,9 +14,9 @@ Once you've got the prerequisite downloads, the following will provide you with 
 
 ## Getting Started with Background Information
 
-Before you get started, you should be somewhat familiar with what a blockchain is. If not, please read [Blockchain Basics](Blockchain%20General.md).
+Before you get started, you should be somewhat familiar with what a blockchain is. If not, please read [Blockchain Basics](Blockchain Basics.md).
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Blockchain Basics](Blockchain%20General.md)
+> ![GO!](img/arrow-green-right-2a.png) [GOTO Blockchain Basics](Blockchain Basics.md)
 
 Reading the [XAYA Specifications](https://github.com/xaya/xaya_docs) will give you a high-level overview and familiarise you with various concepts and details. **This is highly recommended reading and is considered reference material.** 
 
@@ -87,9 +87,9 @@ Additional resources will be added on an ongoing basis.
 
 # Blockchain Basics
 
-If you're unfamiliar with blockchain technology, [Blockchain Basics](Blockchain%20General.md) will give you a quick overview and highlight some important aspects. This is a quick, high-level overview and far from exhaustive. If you are already familiar, you should skip this.
+If you're unfamiliar with blockchain technology, [Blockchain Basics](Blockchain Basics.md) will give you a quick overview and highlight some important aspects. This is a quick, high-level overview and far from exhaustive. If you are already familiar, you should skip this.
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Blockchain Basics](Blockchain%20General.md)
+> ![GO!](img/arrow-green-right-2a.png) [GOTO Blockchain Basics](Blockchain Basics.md)
 
 # XAYA Specifications
 
