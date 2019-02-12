@@ -4,9 +4,7 @@ XAYA provides a convenient solution for developers to put their games up to 100%
 
 # Prerequisites
 
-Before you get started, there are some basic prerequisites, e.g. get a wallet, CHI, etc.
-
-> [Prerequisites](Prerequisites)
+Before you get started, there are some basic [prerequisites](Prerequisites), e.g. get a wallet, CHI, etc.
 
 # Getting Started
 
@@ -16,47 +14,25 @@ Once you've got the prerequisite downloads, the following will provide you with 
 
 Before you get started, you should be somewhat familiar with what a blockchain is. If not, please read [Blockchain Basics](Blockchain-Basics).
 
-> [Blockchain Basics](Blockchain-Basics)
-
 Reading the [XAYA Specifications](https://github.com/xaya/xaya_docs) will give you a high-level overview and familiarise you with various concepts and details. **This is highly recommended reading and is considered reference material.** 
-
-> [XAYA Specifications](https://github.com/xaya/xaya_docs)
 
 Wallets are critically important. Read the [Wallets](Top#Wallets) section of the [XAYA Electron wallet help](Electron-Help) for a quick high-level overview if you're not already familiar.
 
-> [Wallets](Top#Wallets)
-
 Some tutorials use the XAYA Command Line Interface (`xaya-cli`). [Read up on `xaya-cli` here](xaya-cli).
-
-> [Getting Started with xaya-cli](xaya-cli)
 
 Next, read about [XAYA RPC Methods](XAYA-RPC-Methods). You'll need to know how to send RPC calls to the XAYA daemon. This will get you up to speed quickly. 
 
-> [XAYA RPC Methods](XAYA-RPC-Methods)
-
 The [libxayagame Component Relationships](libxayagame-Component-Relationships) shows you the basic architecture. It details how your game logic and front end interact with XAYA. 
-
-> [libxayagame Component Relationships](libxayagame-Component-Relationships)
 
 ## Getting Started with Coding
 
 Now that you've familiarised yourself with some basics for XAYA, it's time to get coding.
 
-The "How to Wire Up libxayagame in C#" is a minimalist tutorial that shows how to wire up XAYA very quickly. 
-
-> [How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)
+The "[How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)" is a minimalist tutorial that shows how to wire up XAYA very quickly. 
 
 Start with [Hello World](Hello-World!). It includes a fully functional example project and several videos. In this tutorial, you'll learn how to wire up a working XAYA game. This tutorial does not have any significant game logic, which makes it very easy to follow. 
 
-> [Hello World!](Hello-World!) 
-
 Next, read the [Mover Overview](Mover), then try one of the Mover tutorials. The [console MoverSharp tutorial](Mover-Console-Tutorial) demonstrates simple game logic, but does not get into updating the front end. The [Mover in Unity tutorial](Unity-Mover) goes over much of the same material as the console version, but adds in updating the front end. 
-
-> [Mover Sample Game Overview](Mover)
->
-> [Mover Sharp - A C# Implementation](Mover-Console-Tutorial)
->
-> [Mover Sample Game in C# with Unity](Unity-Mover)
 
 ## Getting Started with Developer Support
 
@@ -89,8 +65,6 @@ Additional resources will be added on an ongoing basis.
 
 If you're unfamiliar with blockchain technology, [Blockchain Basics](Blockchain-Basics) will give you a quick overview and highlight some important aspects. This is a quick, high-level overview and far from exhaustive. If you are already familiar, you should skip this.
 
-> [Blockchain Basics](Blockchain-Basics)
-
 # XAYA Specifications
 
 The [XAYA Specifications](https://github.com/xaya/xaya_docs) repository contains technical specifications and design documents that
@@ -107,8 +81,6 @@ In particular, important topics are:
 
 The specifications are required reading. Other documents will refer to specific sections of the specifications. 
 
-> [XAYA Specifications](https://github.com/xaya/xaya_docs)
-
 # XAYA RPC 
 
 XAYA uses RPC (Remote Procedure Calls) to communicate with the XAYA daemon (xayad). The daemon contains many of the same methods that you may already know from Bitcoin. It also contains methods unique to XAYA. The documents here will help you with those unique methods and provide some additional guidance on their purpose. 
@@ -119,13 +91,9 @@ XAYA is language agnostic, so you can use any language you wish so long as it is
 
 The [XAYA RPC Methods](XAYA-RPC-Methods) document describes several of the most useful RPC methods and provides examples. It is language agnostic and you should read this first.
 
-> [XAYA RPC Methods](XAYA-RPC-Methods)
-
 ## RPC Windows C# Tutorial
 
 The [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial) uses a 3rd party library to demonstrate using several XAYA RPC methods. A sample Windows Forms application is provided with comments to assist you.
-
-> [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial)
 
 # libxayagame
 
@@ -137,25 +105,17 @@ Once you have libxayagame wired up, you only need to implement 3 callback method
 
 Code ninjas and rock stars may enjoy browsing through the code or [code documentation available here](https://xaya.io/docs/libxayagame/).
 
-> [libxayagame](https://github.com/xaya/libxayagame) 
-
 ## Component Relationships
 
-This tutorial provides a high-level overview of the component relationships and information flows when using libxayagame. While it aims to explain the Mover sample game, other scenarios are briefly outlined.
-
-> [libxayagame Component Relationships](libxayagame-Component-Relationships)
+The [libxayagame Component Relationships](libxayagame-Component-Relationships) document provides a high-level overview of the component relationships and information flows when using libxayagame. While it aims to explain the Mover sample game, other scenarios are briefly outlined.
 
 # How to Wire Up libxayagame in C#
 
-This very short tutorial explains how to add libxayagame to a project.
-
-> [How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)
+This [very short tutorial](How-to-Wire-Up-libxayagame-in-C%23) explains how to add libxayagame to a project.
 
 ## Hello World!
 
-This is a step-by-step "Hello World!" tutorial and a good place to start. 
-
-> [Hello World!](Hello-World!) 
+This is a step-by-step "[Hello World!](Hello-World!)" tutorial and a good place to start. 
 
 ## Mover Sample Game Overview
 
@@ -163,23 +123,17 @@ This is a step-by-step "Hello World!" tutorial and a good place to start.
 
 Both libxayagame and Mover are written in C++. The Mover sample includes a game test written in Python. For more information, see the [Mover Sample Game Overview](Mover) tutorial.
 
-> [Mover Sample Game Overview](Mover) 
-
 ## Mover Sharp - A C# Implementation
 
-MoverSharp is a truncated C# implementation that does not allow user input. It merely displays moves. 
+[MoverSharp](Mover-Console-Tutorial) is a truncated C# implementation that does not allow user input. It merely displays moves. 
 
 This tutorial illustrates how libxayagame is wired up for Mover and then explores game logic on the XAYA platform. 
-
-> [Mover Sharp - A C# Implementation](Mover-Console-Tutorial)
 
 ## Mover in Unity
 
 For C# developers, the Mover example has been ported to C# along with code to wrap the libxayagame C++ library. 
 
-The Unity project provides a front-end GUI for Mover. The wrapper and additional code implement the Mover game itself.
-
-> [Mover Sample Game in C# with Unity](Unity-Mover)
+The [Unity project](Unity-Mover) provides a front-end GUI for Mover. The wrapper and additional code implement the Mover game itself.
 
 # Regtestnet
 
@@ -191,24 +145,13 @@ You can instamine CHI at will and control exactly when and how blocks are mined.
 
 See the "[Getting Started with Regtestnet](Regtestnet)" tutorial for more information.
 
-> [Getting Started with Regtestnet](Regtestnet)
-
 # Getting Started with xaya-cli
 
-The XAYA Command Line Interface (xaya-cli) lets you easily interact with the XAYA daemon and XAYA wallets. It's used extensively in various tutorials. This tutorial introduces xaya-cli and gives examples that you can practice with to learn it very quickly. 
-
-> [Getting Started with xaya-cli](xaya-cli)
+The [XAYA Command Line Interface](xaya-cli) lets you easily interact with the XAYA daemon and XAYA wallets. It's used extensively in various tutorials. This tutorial introduces xaya-cli and gives examples that you can practice with to learn it very quickly. 
 
 # XAYA Electron Wallet Help
 
 This is end user documentation for the [XAYA Electron wallet](Electron-Help).
-
-> [XAYA Electron wallet help](Electron-Help)
-
-
-
-
-
 
 
 
