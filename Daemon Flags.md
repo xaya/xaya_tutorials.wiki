@@ -10,7 +10,7 @@ The following documents the most important differences between xayad and bitcoin
 
 # Unique to XAYA
 
-There are several flags that are unique to XAYA and xayad.
+There are several flags and options that are unique to XAYA and xayad.
 
 ## Options
 
@@ -27,7 +27,7 @@ There are several flags that are unique to XAYA and xayad.
 -  `-nameencoding=<enc>`: Sets the default encoding used for names in the RPC interface (default: utf8)
 -  `-valueencoding=<enc>`: Sets the default encoding used for values in the RPC interface (default: ascii)
 
-## Debugging/Testing options:
+## Debugging/Testing options
 
 -  `-debug=<category>`
        Output debugging information (default: -nodebug, supplying <category> is
@@ -39,19 +39,19 @@ There are several flags that are unique to XAYA and xayad.
 
 The "names" and "game" categories are added to the debug option in XAYA, but are not found in Bitcoin. 
 
-## Block creation options:
+## Block creation options
 
 -  `-blockmaxweight=<n>`: Set maximum BIP141 block weight (default: 396000)
 
 The maximum in Bitcoin is 3996000. XAYA has smaller, faster blocks, so hence the difference. 
 
-## Wallet options:
+## Wallet options
 
 -  `-addresstype`: What type of addresses to use ("legacy", "p2sh-segwit", or "bech32", default: "legacy")
 
 The default in XAYA is "legacy", however the default in Bitcoin is "p2sh-segwit". 
 
-## Ports:
+## Ports
 
 -  `-port=<port>`: Listen for connections on <port> (default: 8394, testnet: 18394, regtest: 18495)
 -  `-rpcport=<port>`: Listen for JSON-RPC connections on <port> (default: 8396, testnet: 18396, regtest: 18493)
