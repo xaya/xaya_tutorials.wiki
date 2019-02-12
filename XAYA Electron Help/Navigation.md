@@ -326,8 +326,8 @@ You can back up your wallets by clicking the wallet backup buttons.
 6. Browse to your backup in your file explorer and perform any additional backup 
 plans you have, e.g. save it to a USB stick or external drive.
 
-See [Back Up Wallets](#back-up-wallets) for additional information or 
-[Manually Backing Up Wallets](#manually-backing-up-wallets) for 
+See [Back Up Wallets](How-do-I#Back-up-wallets) for additional information or 
+[Manually Backing Up Wallets](How-do-I#manually-backing-up-wallets) for 
 how to do it manually.
 
 ## Delete Chain

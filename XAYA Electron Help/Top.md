@@ -38,9 +38,9 @@ most of your CHI and valuable blockchain assets that you're not currently using.
 Once you've encrypted your wallet, you MUST back it up again. Your previous 
 unencrypted wallets will not be sufficient.
 
-See [here for how to encrypt your vault wallet](#encrypt-vault-wallet).
+See [here for how to encrypt your vault wallet](How-do-I#Encrypt-vault-wallet).
 
-You can back up your vault wallet on the [Settings screen](#settings).
+You can back up your vault wallet on the [Settings screen](Navigation#settings).
 
 Further, you MUST store your password in a safe place. If you lose your 
 password, you may lose your CHI and any assets that were stored in your vault 
@@ -56,7 +56,7 @@ To reiterate, **BACK UP YOUR WALLET AND STORE YOUR PASSWORD IN A SAFE PLACE**.
 
 The game wallet is what you will be using most of the time.
 
-You can back up your game wallet on the [Settings screen](#settings).
+You can back up your game wallet on the [Settings screen](Navigation#settings).
 
 > In case we forgot to mention it, <b>BACKING UP YOUR WALLETS</b> is a good idea.
 

@@ -25,7 +25,7 @@ Click in the side navigation panel for specific tasks.
 
 # Encrypt Vault Wallet
 
-It is STRONGLY recommended that you encrypt your vault wallet. This will help to 
+It is **STRONGLY** recommended that you encrypt your vault wallet. This will help to 
 keep the CHI and blockchain assets in it secure.
 
 You must back up your vault wallet after you encrypt it and ensure that you have 
@@ -43,10 +43,10 @@ manner that seeks to eliminate potential errors.
 
 1. If you have any coins in your vault wallet, send them all to your game 
 wallet. Check the "Subtract fee from amount?" checkbox. See [here for how to 
-send coins](#send). Similar for other blockchain assets, i.e. names. 
+send coins](Navigation#send). Similar for other blockchain assets, i.e. names. 
 Transfer 
 any names to your game wallet. See [here for how to transfer 
-names](#transfer-a-name).
+names](Navigation#transferring-a-name).
 
 2. Your empty vault wallet should look like this:  
    
