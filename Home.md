@@ -6,7 +6,7 @@ XAYA provides a convenient solution for developers to put their games up to 100%
 
 Before you get started, there are some basic prerequisites, e.g. get a wallet, CHI, etc.
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Prerequisites](Prerequisites)
+> [Prerequisites](Prerequisites)
 
 # Getting Started
 
@@ -16,11 +16,11 @@ Once you've got the prerequisite downloads, the following will provide you with 
 
 Before you get started, you should be somewhat familiar with what a blockchain is. If not, please read [Blockchain Basics](Blockchain-Basics).
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Blockchain Basics](Blockchain-Basics)
+> [Blockchain Basics](Blockchain-Basics)
 
 Reading the [XAYA Specifications](https://github.com/xaya/xaya_docs) will give you a high-level overview and familiarise you with various concepts and details. **This is highly recommended reading and is considered reference material.** 
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO XAYA Specifications](https://github.com/xaya/xaya_docs)
+> [XAYA Specifications](https://github.com/xaya/xaya_docs)
 
 Wallets are critically important. Read the [Wallets](XAYA Electron Help/Top.md#Wallets) section of the [XAYA Electron wallet help](XAYA Electron Help/) for a quick high-level overview if you're not already familiar.
 
@@ -28,15 +28,15 @@ Wallets are critically important. Read the [Wallets](XAYA Electron Help/Top.md#W
 
 Some tutorials use the XAYA Command Line Interface (`xaya-cli`). [Read up on `xaya-cli` here](xaya-cli).
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Getting Started with xaya-cli](xaya-cli)
+> [Getting Started with xaya-cli](xaya-cli)
 
 Next, read about [XAYA RPC Methods](XAYA-RPC-Methods). You'll need to know how to send RPC calls to the XAYA daemon. This will get you up to speed quickly. 
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO XAYA RPC Methods](XAYA-RPC-Methods)
+> [XAYA RPC Methods](XAYA-RPC-Methods)
 
 The [libxayagame Component Relationships](libxayagame-Component-Relationships) shows you the basic architecture. It details how your game logic and front end interact with XAYA. 
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO libxayagame Component Relationships](libxayagame-Component-Relationships)
+> [libxayagame Component Relationships](libxayagame-Component-Relationships)
 
 ## Getting Started with Coding
 
@@ -44,19 +44,19 @@ Now that you've familiarised yourself with some basics for XAYA, it's time to ge
 
 The "How to Wire Up libxayagame in C#" is a minimalist tutorial that shows how to wire up XAYA very quickly. 
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)
+> [How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)
 
 Start with [Hello World](Hello World!/). It includes a fully functional example project and several videos. In this tutorial, you'll learn how to wire up a working XAYA game. This tutorial does not have any significant game logic, which makes it very easy to follow. 
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Hello World!](Hello-World!) 
+> [Hello World!](Hello-World!) 
 
 Next, read the [Mover Overview](Mover), then try one of the Mover tutorials. The [console MoverSharp tutorial](MoverSharp) demonstrates simple game logic, but does not get into updating the front end. The [Mover in Unity tutorial](Unity Mover) goes over much of the same material as the console version, but adds in updating the front end. 
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Mover Sample Game Overview](Mover)
+> [Mover Sample Game Overview](Mover)
 >
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Mover Sharp - A C# Implementation](MoverSharp/)
+> [Mover Sharp - A C# Implementation](MoverSharp/)
 >
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Mover Sample Game in C# with Unity](Unity-Mover)
+> [Mover Sample Game in C# with Unity](Unity-Mover)
 
 ## Getting Started with Developer Support
 
@@ -89,7 +89,7 @@ Additional resources will be added on an ongoing basis.
 
 If you're unfamiliar with blockchain technology, [Blockchain Basics](Blockchain-Basics) will give you a quick overview and highlight some important aspects. This is a quick, high-level overview and far from exhaustive. If you are already familiar, you should skip this.
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Blockchain Basics](Blockchain-Basics)
+> [Blockchain Basics](Blockchain-Basics)
 
 # XAYA Specifications
 
@@ -107,7 +107,7 @@ In particular, important topics are:
 
 The specifications are required reading. Other documents will refer to specific sections of the specifications. 
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO XAYA Specifications](https://github.com/xaya/xaya_docs)
+> [XAYA Specifications](https://github.com/xaya/xaya_docs)
 
 # XAYA RPC 
 
@@ -119,13 +119,13 @@ XAYA is language agnostic, so you can use any language you wish so long as it is
 
 The [XAYA RPC Methods](XAYA-RPC-Methods) document describes several of the most useful RPC methods and provides examples. It is language agnostic and you should read this first.
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO XAYA RPC Methods](XAYA-RPC-Methods)
+> [XAYA RPC Methods](XAYA-RPC-Methods)
 
 ## RPC Windows C# Tutorial
 
 The [RPC Windows C# Tutorial](RPC Windows C%23 Tutorial/README) uses a 3rd party library to demonstrate using several XAYA RPC methods. A sample Windows Forms application is provided with comments to assist you.
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial)
+> [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial)
 
 # libxayagame
 
@@ -137,25 +137,25 @@ Once you have libxayagame wired up, you only need to implement 3 callback method
 
 Code ninjas and rock stars may enjoy browsing through the code or [code documentation available here](https://xaya.io/docs/libxayagame/).
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO libxayagame](https://github.com/xaya/libxayagame) 
+> [libxayagame](https://github.com/xaya/libxayagame) 
 
 ## Component Relationships
 
 This tutorial provides a high-level overview of the component relationships and information flows when using libxayagame. While it aims to explain the Mover sample game, other scenarios are briefly outlined.
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO libxayagame Component Relationships](libxayagame-Component-Relationships)
+> [libxayagame Component Relationships](libxayagame-Component-Relationships)
 
 # How to Wire Up libxayagame in C#
 
 This very short tutorial explains how to add libxayagame to a project.
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)
+> [How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)
 
 ## Hello World!
 
 This is a step-by-step "Hello World!" tutorial and a good place to start. 
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Hello World!](Hello World!) 
+> [Hello World!](Hello World!) 
 
 ## Mover Sample Game Overview
 
@@ -163,7 +163,7 @@ This is a step-by-step "Hello World!" tutorial and a good place to start.
 
 Both libxayagame and Mover are written in C++. The Mover sample includes a game test written in Python. For more information, see the [Mover Sample Game Overview](Mover) tutorial.
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Mover Sample Game Overview](Mover) 
+> [Mover Sample Game Overview](Mover) 
 
 ## Mover Sharp - A C# Implementation
 
@@ -171,7 +171,7 @@ MoverSharp is a truncated C# implementation that does not allow user input. It m
 
 This tutorial illustrates how libxayagame is wired up for Mover and then explores game logic on the XAYA platform. 
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Mover Sharp - A C# Implementation](MoverSharp)
+> [Mover Sharp - A C# Implementation](MoverSharp)
 
 ## Mover in Unity
 
@@ -179,7 +179,7 @@ For C# developers, the Mover example has been ported to C# along with code to wr
 
 The Unity project provides a front-end GUI for Mover. The wrapper and additional code implement the Mover game itself.
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Mover Sample Game in C# with Unity](Unity-Mover)
+> [Mover Sample Game in C# with Unity](Unity-Mover)
 
 # Regtestnet
 
@@ -191,19 +191,19 @@ You can instamine CHI at will and control exactly when and how blocks are mined.
 
 See the "[Getting Started with Regtestnet](Regtestnet)" tutorial for more information.
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Getting Started with Regtestnet](Regtestnet)
+> [Getting Started with Regtestnet](Regtestnet)
 
 # Getting Started with xaya-cli
 
 The XAYA Command Line Interface (xaya-cli) lets you easily interact with the XAYA daemon and XAYA wallets. It's used extensively in various tutorials. This tutorial introduces xaya-cli and gives examples that you can practice with to learn it very quickly. 
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO Getting Started with xaya-cli](xaya-cli)
+> [Getting Started with xaya-cli](xaya-cli)
 
 # XAYA Electron Wallet Help
 
 This is end user documentation for the [XAYA Electron wallet](XAYA Electron Help).
 
-> ![GO!](img/arrow-green-right-2a.png) [GOTO XAYA Electron wallet help](Electron-Help)
+> [XAYA Electron wallet help](Electron-Help)
 
 
 
