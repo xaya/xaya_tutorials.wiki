@@ -1,14 +1,14 @@
 ### Basics
 
-[Prerequisites](Prerequisites.md)
+[Prerequisites](Prerequisites)
 
-[Blockchain Basics](Blockchain-Basics.md)
+[Blockchain Basics](Blockchain-Basics)
 
 ### libxayagame tutorials
 
-[libxayagame Component Relationships](libxayagame-Component-Relationships.md)
+[libxayagame Component Relationships](libxayagame-Component-Relationships)
 
-[How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23.md)
+[How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)
 
 [Hello World!](Hello-World!) 
 
@@ -24,13 +24,13 @@
 
 ### RPC Methods
 
-[XAYA RPC Methods](XAYA RPC Methods.md)
+[XAYA RPC Methods](XAYA-RPC-Methods)
 
 ### Tools
 
-[Getting Started with Regtestnet](Regtestnet.md)
+[Getting Started with Regtestnet](Regtestnet)
 
-[Getting Started with xaya-cli](xaya-cli.md)
+[Getting Started with xaya-cli](xaya-cli)
 
 ### Electron wallet
 
