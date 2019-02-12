@@ -123,7 +123,7 @@ The [XAYA RPC Methods](XAYA-RPC-Methods) document describes several of the most 
 
 ## RPC Windows C# Tutorial
 
-The [RPC Windows C# Tutorial](RPC Windows C%23 Tutorial/README) uses a 3rd party library to demonstrate using several XAYA RPC methods. A sample Windows Forms application is provided with comments to assist you.
+The [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial) uses a 3rd party library to demonstrate using several XAYA RPC methods. A sample Windows Forms application is provided with comments to assist you.
 
 > [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial)
 
