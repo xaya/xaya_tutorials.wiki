@@ -2,7 +2,7 @@
 
 This tutorial demonstrates how to wire up a game to run on the XAYA platform. Of particular interest, it shows how to use libxayagame and various RPCs. But most importantly, it shows how to write a simple game on the XAYA platform. Portions of this tutorial repeat portions of other tutorials. This tutorial is written such that you can skip around easily to those parts of greatest interest to you. 
 
-You'll need to download the code. It's available [here](Unity%20Mover%20Code.zip). Extract the ZIP file. You'll find 3 projects inside the folder. 
+You'll need to download the code. It's available [here](https://github.com/xaya/xayalib_unity). Extract the ZIP file. You'll find 3 projects inside the folder. 
 
 1. BitcoinLib: The RPC library
 2. XAYAWrapper: The libxayagame wrapper
@@ -84,15 +84,15 @@ This tutorial doesn't delve into explaining Unity elements. You should have a ba
 
 # How Mover is Structured in Unity
 
-This Unity implementation of Mover is structured as illustrated below.
+The various components in Unity Mover are referenced in each other as illustrated below.
 
-![Structure](img/xaya-mover-unity-structure.png)
+![References](img/xaya-mover-unity-structure.png)
 
-<font color=red>Red</font> signifies "black box" code. You don't need to change anything here. Simply compile it and add the reference or copy the DLL.
+Red signifies "black box" code. You don't need to change anything here. Simply compile it and add the reference or copy the DLL.
 
 Yellow signifies code that you can edit if you wish.
 
-<font color=green>Green</font> signifies code that you must write in its entirety. This is YOUR game.
+Green signifies code that you must write in its entirety. This is YOUR game.
 
 ## BitcoinLib
 
@@ -102,7 +102,7 @@ Starting from the bottom of the diagram, we have BitcoinLib. It's the RPC librar
 - XAYAClient
 - XAYAConnector
 
-We'll examine what's being done when we get to that code. The BitcoinLib code is included in the download. You can edit it as you wish to add in more RPC methods. (See the [XAYA RPC Methods](XAYA%20RPC%20Methods.md) and [Interacting with the XAYA Wallet Through RPC in C#](RPC%20Windows%20C%23%20Tutorial/README.md) for more information.)
+We'll examine what's being done when we get to that code. The BitcoinLib code is included in the download. You can edit it as you wish to add in more RPC methods. (See the [XAYA RPC Methods](XAYA-RPC-Methods) and [Interacting with the XAYA Wallet Through RPC in C#](RPC-Windows-C%23-Tutorial) for more information.)
 
 ## XAYAWrapper
 

@@ -161,7 +161,7 @@ Our `HelperFunctions` class contains static methods that we&#39;ll use in the ga
 
 As there&#39;s nothing particularly special in this class, further examination of it is left to the reader to pursue on their own. The only remaining point that should be made is that there should be thorough error checking, and particularly for data received through the blockchain, which in this case would be the `JObject` passed to `ParseMove`. See the error checking in that method for an example. 
 
-To make the case for extreme error checking, consider that anyone could issue a `name_update` operation through the daemon or XAYA QT wallet console. That data would be entirely arbitrary. Each and every bit of data from the blockchain **MUST** be checked. While normal people just want to play the game, there are some people that just want to see if they can break things. You must guard against them. An example invalid move is shown below in [A Quick Look at Moves](#A%20Quick%20Look%20at%20Moves).
+To make the case for extreme error checking, consider that anyone could issue a `name_update` operation through the daemon or XAYA QT wallet console. That data would be entirely arbitrary. Each and every bit of data from the blockchain **MUST** be checked. While normal people just want to play the game, there are some people that just want to see if they can break things. You must guard against them. An example invalid move is shown below in [A Quick Look at Moves](#a-quick-look-at-moves).
 
 # Program.cs
 
@@ -713,7 +713,7 @@ Finally, we set the `undoData` parameter and the `newData` (the new game state) 
 	newData = JsonConvert.SerializeObject(state);
 	return undoData;
 
-#Summary
+# Summary
 
 To quickly summarize `forwardCallbackResult`:
 
@@ -736,7 +736,9 @@ In a production game, you will likely want to store more undo data than just for
 
 Here&#39;s the method signature:
 
-	public static string backwardCallbackResult(string newState, string blockData, string undoData)
+	public static string backwardCallbackResult(string newState, 
+		string blockData, 
+		string undoData)
 
 - `newState`: Our `GameState` data
 - `blockData`: This is unused in this example
