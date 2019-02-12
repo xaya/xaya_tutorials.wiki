@@ -1,6 +1,6 @@
 # Mover Sharp - A C# Implementation
 
-This tutorial walks through example code in C# for &quot;Mover&quot;, a simple MMO game where a player can walk in any direction. The aim of this tutorial is to explain a &quot;bare bones&quot; game so that developers have a simple reference to help them get started. If you haven&#39;t already, you may wish to read the high-level overview of [Mover here](https://github.com/xaya/xaya_tutorials/blob/master/Mover.md).
+This tutorial walks through example code in C# for &quot;Mover&quot;, a simple MMO game where a player can walk in any direction. The aim of this tutorial is to explain a &quot;bare bones&quot; game so that developers have a simple reference to help them get started. If you haven&#39;t already, you may wish to read the high-level overview of [Mover here](Mover).
 
 XAYA enabled games consist of 3 main parts:
 
@@ -12,7 +12,7 @@ The XAYA daemon processes transactions and notifies libxayagame when new blocks 
 
 The GSP is where libxayagame and the game logic resides. It calculates game states and notifies the front end so that it can redraw the screen or otherwise update the GUI. In this Mover example, the GSP, and specifically libxayagame using glog, sends output to the console (front end).
 
-Normally the front end subscribes and listens to the GSP using the RPC `waitforchange` command. It also sends RPC commands for player moves to the daemon so that they can be entered into the blockchain. However, this particular Mover example doesn&#39;t allow sending moves. See the [Unity Mover](Unity%20Mover.md) example for a more interactive version where you can move your player.
+Normally the front end subscribes and listens to the GSP using the RPC `waitforchange` command. It also sends RPC commands for player moves to the daemon so that they can be entered into the blockchain. However, this particular Mover example doesn&#39;t allow sending moves. See the [Unity Mover](Unity-Mover-Tutorial) example for a more interactive version where you can move your player.
 
 Note: The front end and GSP run in separate processes on different threads.
 
@@ -20,13 +20,13 @@ The front end and GSP each use a TCP port for RPC commands. The GSP communicates
 
 	GSP <–port 1–> Front end <–port 2–> Daemon
 
-So the GSP and daemon use 1 port while the front end uses 2 ports. See [libxayagame Component Relationships](libxayagame%20Component%20Relationships.md) for diagrams and information on different ways that games can wire up libxayagame.
+So the GSP and daemon use 1 port while the front end uses 2 ports. See [libxayagame Component Relationships](libxayagame-Component-Relationships) for diagrams and information on different ways that games can wire up libxayagame.
 
 In order to focus on coding for XAYA, the example here for &quot;Mover&quot; has no GUI. Instead, we will write a console application and libxayagame will display output there. Also, the TCP port is set to 0 in libxayagame.
 
 To get started, download the example code here:
 
-[MoverSharp.zip](Code/MoverSharp.zip)
+[MoverSharp.zip](MoverSharp/Code/MoverSharp.zip)
 
 You must make sure that you leave the project build configuration set to `x64` as the libxayagame\_wrapper.dll is 64-bit. If you have a 32-bit system, you won&#39;t be able to run this.
 
