@@ -58,7 +58,7 @@ The `[options]` are from the help that you just viewed. For many operations we d
 
 As above, these are safe commands and you won't do any damage by using them. We'll warn you for commands that have real consequences. 
 
-To interact with XAYA with zero fear, you can run regtestnet. See the [Getting Started with Regtestnet](Regtestnet.md) tutorial for information about that. For now, we return back to the real world mainnet.
+To interact with XAYA with zero fear, you can run regtestnet. See the [Getting Started with Regtestnet](Regtestnet) tutorial for information about that. For now, we return back to the real world mainnet.
 
 ## Options vs. Commands
 
@@ -174,7 +174,7 @@ We've taken a slow journey into examining xaya-cli. We walked through different 
 
 The techniques you learned above through examples can be applied more generally. Check the documentation for the options and commands as shown above. 
 
-Remember to check the [regtestnet tutorial](Regtestnet.md) to find out how you can experiment in a private blockchain without fear of making a mistake. 
+Remember to check the [regtestnet tutorial](Regtestnet) to find out how you can experiment in a private blockchain without fear of making a mistake. 
 
 
 
