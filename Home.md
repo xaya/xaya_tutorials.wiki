@@ -24,7 +24,7 @@ Reading the [XAYA Specifications](https://github.com/xaya/xaya_docs) will give y
 
 Wallets are critically important. Read the [Wallets](XAYA Electron Help/Top.md#Wallets) section of the [XAYA Electron wallet help](XAYA Electron Help/) for a quick high-level overview if you're not already familiar.
 
-> ![GO!](img/arrow-green-right-2a.png) [Wallets](XAYA Electron Help/Top.md#Wallets)
+> ![GO!](img/arrow-green-right-2a.png) [Wallets](Top#Wallets)
 
 Some tutorials use the XAYA Command Line Interface (`xaya-cli`). [Read up on `xaya-cli` here](xaya-cli).
 
@@ -46,15 +46,15 @@ The "How to Wire Up libxayagame in C#" is a minimalist tutorial that shows how t
 
 > [How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)
 
-Start with [Hello World](Hello World!/). It includes a fully functional example project and several videos. In this tutorial, you'll learn how to wire up a working XAYA game. This tutorial does not have any significant game logic, which makes it very easy to follow. 
+Start with [Hello World](Hello-World!). It includes a fully functional example project and several videos. In this tutorial, you'll learn how to wire up a working XAYA game. This tutorial does not have any significant game logic, which makes it very easy to follow. 
 
 > [Hello World!](Hello-World!) 
 
-Next, read the [Mover Overview](Mover), then try one of the Mover tutorials. The [console MoverSharp tutorial](MoverSharp) demonstrates simple game logic, but does not get into updating the front end. The [Mover in Unity tutorial](Unity Mover) goes over much of the same material as the console version, but adds in updating the front end. 
+Next, read the [Mover Overview](Mover), then try one of the Mover tutorials. The [console MoverSharp tutorial](Mover-Console-Tutorial) demonstrates simple game logic, but does not get into updating the front end. The [Mover in Unity tutorial](Unity-Mover) goes over much of the same material as the console version, but adds in updating the front end. 
 
 > [Mover Sample Game Overview](Mover)
 >
-> [Mover Sharp - A C# Implementation](MoverSharp/)
+> [Mover Sharp - A C# Implementation](Mover-Console-Tutorial)
 >
 > [Mover Sample Game in C# with Unity](Unity-Mover)
 
@@ -155,7 +155,7 @@ This very short tutorial explains how to add libxayagame to a project.
 
 This is a step-by-step "Hello World!" tutorial and a good place to start. 
 
-> [Hello World!](Hello World!) 
+> [Hello World!](Hello-World!) 
 
 ## Mover Sample Game Overview
 
@@ -171,7 +171,7 @@ MoverSharp is a truncated C# implementation that does not allow user input. It m
 
 This tutorial illustrates how libxayagame is wired up for Mover and then explores game logic on the XAYA platform. 
 
-> [Mover Sharp - A C# Implementation](MoverSharp)
+> [Mover Sharp - A C# Implementation](Mover-Console-Tutorial)
 
 ## Mover in Unity
 
@@ -201,7 +201,7 @@ The XAYA Command Line Interface (xaya-cli) lets you easily interact with the XAY
 
 # XAYA Electron Wallet Help
 
-This is end user documentation for the [XAYA Electron wallet](XAYA Electron Help).
+This is end user documentation for the [XAYA Electron wallet](Electron-Help).
 
 > [XAYA Electron wallet help](Electron-Help)
 
