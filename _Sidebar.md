@@ -6,9 +6,16 @@
 
 [Blockchain Basics](Blockchain-Basics)
 
-### libxayagame Tutorials
+### XAYA Specifications
+
+[XAYA Specifications](https://github.com/xaya/xaya_docs)
+
+### libxayagame
 
 [libxayagame Component Relationships](libxayagame-Component-Relationships)
+
+#### Tutorials
+
 
 [How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)
 
@@ -22,9 +29,8 @@
 
 [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial)
 
-[XAYA Specifications](https://github.com/xaya/xaya_docs)
 
-### libxayagame Callbacks
+#### Callbacks
 
 [forwardCallbackResult and Processing Moves](forwardCallbackResult-and-Processing-Moves)
 
