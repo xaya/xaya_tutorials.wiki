@@ -38,5 +38,5 @@
 
 ### Electron Wallet
 
-[XAYA Electron wallet help](XAYA-Electron-Help)
+[XAYA Electron wallet help](Electron-Help)
 
