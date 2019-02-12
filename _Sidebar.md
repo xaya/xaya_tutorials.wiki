@@ -22,6 +22,10 @@
 
 [XAYA Specifications](https://github.com/xaya/xaya_docs)
 
+### libxayagame Callbacks
+
+[forwardCallbackResult and Processing Moves](forwardCallbackResult-and-Processing-Moves)
+
 ### RPC Methods
 
 [XAYA RPC Methods](XAYA-RPC-Methods)
