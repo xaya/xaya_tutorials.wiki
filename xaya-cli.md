@@ -100,7 +100,7 @@ Whether or not you need options will in part depend upon the wallet software tha
 
 ## Dealing with Wallets
 
-When working with real wallets, such as the Electron game wallet, we must specify which wallet to use with the `-rpcwallet=&lt;walletname&gt;` flag. The following command gets the balance from the game wallet and vault wallet, respectively.
+When working with real wallets, such as the Electron game wallet, we must specify which wallet to use with the `-rpcwallet=<walletname>` flag. The following command gets the balance from the game wallet and vault wallet, respectively.
 
 	xaya-cli -rpcwallet=game.dat getbalance
 	xaya-cli -rpcwallet=vault.dat getbalance

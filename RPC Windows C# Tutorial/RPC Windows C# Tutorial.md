@@ -7,7 +7,7 @@ The sample application is a Windows Forms App. The code is well commented, so yo
 - BitcoinLib: This is a forked library modified for XAYA
 - XAYABitcoinLib: This is a Winforms project where you can see BitcoinLib used to communicate with a XAYA Electron wallet
 
-[Download the example app here](Code/XAYABitcoinLib.zip).
+[Download the example app here](RPC%20Windows%20C#%20Tutorial/Code/XAYABitcoinLib.zip).
 
 NOTE: The project is configured to use Newtonsoft.Json v12. If you clean the solution and remove that DLL, you may need to manually add it back in. A zip with the DLL is included. Make certain to use the netstandard2.0 DLL as that is the framework that BitcoinLib targets.
 
@@ -67,7 +67,11 @@ Also note that you must include the path to the wallet when you set the path to 
 
 Once you have your parameters correct, you can instantiate your XAYAService as shown below:
 
-	xayaCoinService = new XAYAService(daemonUrl, rpcUsername, rpcPassword, walletPassword, rpcRequestTimeoutInSeconds);
+	xayaCoinService = new XAYAService(daemonUrl, 
+		rpcUsername, 
+		rpcPassword, 
+		walletPassword, 
+		rpcRequestTimeoutInSeconds);
 
 With that, we have our bright and shiny new XAYAService object ready to use. For a first test, we can set the title of the form to the current block height, a normal method found in other coin wallet toolkits as well.
 
@@ -192,7 +196,9 @@ At the top of the code we check to see whether or not the name exists, and then 
 	    }
 	
 	    // At this point, we know our input data is valid and can proceed with the call.
-	    string result = xayaCoinService.NameUpdate(txtUpdateNameName.Text, txtUpdateNameValue.Text, new object());
+	    string result = xayaCoinService.NameUpdate(txtUpdateNameName.Text, 
+		txtUpdateNameValue.Text, 
+		new object());
 	
 	    // The return value is a txid that we display in the results text box. 
 	    txtUpdateNameResult.Text += result + "\r\n";

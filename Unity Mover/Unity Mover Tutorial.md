@@ -149,7 +149,7 @@ We've already explained the purpose of BitcoinLib above, but should mention that
 - BitcoinLib\Services\RpcServices\RpcService\IRpcService.cs
 - BitcoinLib\Services\RpcServices\RpcService\RpcService.cs
 
-Scroll to the bottom and you'll see how new functionality can be easily added. For more information on XAYA RPCs, refer to [XAYA RPC Methods](XAYA%20RPC%20Methods.md) and [Interacting with the XAYA Wallet Through RPC in C#](RPC%20Windows%20C%23%20Tutorial/README.md).
+Scroll to the bottom and you'll see how new functionality can be easily added. For more information on XAYA RPCs, refer to [XAYA RPC Methods](XAYA-RPC-Methods) and [Interacting with the XAYA Wallet Through RPC in C#](RPC-Windows-C%23-Tutorial).
 
 # XAYAWrapper
 
@@ -564,7 +564,9 @@ With the name list populated, users can select a name and play the game.
 
 Users choose a direction and a number of steps to take. When they click `MOVE!`, their move is submitted to the XAYA blockchain, as mentioned above under [Connecting XAYAClient](#Connecting-XAYAClient). 
 
-	ShowError(xayaClient.ExecuteMove(nameSelected, DirectionDropdownToMoverDir(directionSelected), distanceSelected));
+	ShowError(xayaClient.ExecuteMove(nameSelected, 
+		DirectionDropdownToMoverDir(directionSelected), 
+		distanceSelected));
 
 The `ExecuteMove` method is:
 
@@ -660,7 +662,7 @@ JSONClasses.cs has the core classes for game elements.
 
 Because a user could encounter a bad block or require a reorg, we need to keep undo data so that we can "rewind" the game if needed. You can think of this as a user being sucked into an alternate reality that's not compatible with the game. Undoing (or rewinding) then brings them back into reality, i.e. a valid game state. 
 
-We'll examine rewinding when we look at the [backwardCallbackResult](#backwardCallbackResult).
+We'll examine rewinding when we look at the [backwardCallbackResult](#backwardcallbackresult-and-undoing-a-game-state-step).
 
 ## HelperFunctions
 
@@ -1083,7 +1085,7 @@ Finally, we set the `undoData` parameter and the `newData` (the new game state) 
 	newData = JsonConvert.SerializeObject(state);
 	return undoData;
 
-#Summary
+# Summary
 
 To quickly summarize `forwardCallbackResult`:
 
@@ -1106,7 +1108,9 @@ In a production game, you will likely want to store more undo data than just for
 
 Here&#39;s the method signature:
 
-	public static string backwardCallbackResult(string newState, string blockData, string undoData)
+	public static string backwardCallbackResult(string newState, 
+		string blockData, 
+		string undoData)
 
 - `newState`: Our `GameState` data
 - `blockData`: This is unused in this example
