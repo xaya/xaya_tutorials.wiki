@@ -2,8 +2,8 @@
 
 ### Basics
 
-* [Prerequisites](Prerequisites)
 * [Blockchain Basics](Blockchain-Basics)
+* [Prerequisites](Prerequisites)
 
 ### XAYA Specifications
 
