@@ -9,16 +9,16 @@
 - [Send](#send)
 - [Transactions](#Transactions)
 - [Create Names](#Create-Names)
-	+ [Choosing an Account Name](Navigation.md#choosing-an-account-name)
-	+ [Choosing a Game Name](Navigation.md#choosing-a-game-name)
-	+ [Choosing a Custom Namespace](Navigation.md#choosing-a-custom-namespace)
+	+ [Choosing an Account Name](Navigation#choosing-an-account-name)
+	+ [Choosing a Game Name](Navigation#choosing-a-game-name)
+	+ [Choosing a Custom Namespace](Navigation#choosing-a-custom-namespace)
 - [My Names](#My-Names)
-	+ [Updating a Name](Navigation.md#updating-a-name)
-	+ [Transferring a Name](Navigation.md#transferring-a-name)
+	+ [Updating a Name](Navigation#updating-a-name)
+	+ [Transferring a Name](Navigation#transferring-a-name)
 - [Settings](#Settings)
-	+ [Backing Up Your Wallets](Navigation.md#backing-up-your-wallets)
-	+ [Delete Chain](Navigation.md#delete-chain)
-	+ [Testnet](Navigation.md#Testnet)
+	+ [Backing Up Your Wallets](Navigation#backing-up-your-wallets)
+	+ [Delete Chain](Navigation#delete-chain)
+	+ [Testnet](Navigation#Testnet)
 - [Console](#Console)
 - [Exit](#Exit)
 
@@ -39,7 +39,7 @@ information, version information, and the block synchronization of the wallet.
 ## Balance
 
 The Balance area on the Overview screen displays how much CHI you have in the 
-[currently selected wallet](Top.md#wallets).
+[currently selected wallet](Top#wallets).
 
 ![balance-area](img/balance-area.png)
 
@@ -48,7 +48,7 @@ It displays the amount in full to 8 decimal places.
 Should you "be surprised" at an amount in your wallet, it may be that you've 
 simple got the wrong one selected.
 
-See [Wallets](Top.md#wallets) for more information.
+See [Wallets](Top#wallets) for more information.
 
 ## Network Info
 
