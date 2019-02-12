@@ -4,7 +4,7 @@
 
 [Blockchain Basics](Blockchain-Basics)
 
-### libxayagame tutorials
+### libxayagame Tutorials
 
 [libxayagame Component Relationships](libxayagame-Component-Relationships)
 
@@ -32,7 +32,7 @@
 
 [Getting Started with xaya-cli](xaya-cli)
 
-### Electron wallet
+### Electron Wallet
 
 [XAYA Electron wallet help](XAYA-Electron-Help)
 
