@@ -29,7 +29,7 @@ Further, the Electron wallet contains 2 distinct wallets:
 - game.dat: Has no password. Meant for storing smaller amounts of CHI to play games
 - vault.dat: Is password protected. Meant for storing larger amounts of CHI
 
-Refer to the [Wallets](XAYA Electron Help/Top.md#Wallets) section of the [XAYA Electron Help](Electron-Help) documentation for a more in depth description. 
+Refer to the [Wallets](Top#Wallets) section of the [XAYA Electron Help](Electron-Help) documentation for a more in depth description. 
 
 However, even if you do choose to use the Electron wallet, you should still download the QT wallet as it has some [**important tools** that you'll enjoy using](#XAYA-QT-Toolkit). 
 
@@ -89,8 +89,8 @@ The libxayagame daemon does much of the heavy lifting that blockchain programmin
 
 - [libxayagame](https://github.com/xaya/libxayagame): The C++ source code
 - [libxayagame_wrapper](https://github.com/xaya/libxayagame_wrapper): A wrapper for libxayagame. Creates a statically linked library for Windows
-- [Precompiled binaries for Windows](XayaStateProcessor/): Statically linked library with all its dependencies
-- XAYAWrapper: A C# project that wraps the libxayagame DLL 
+- [Precompiled binaries for Windows](XayaStateProcessor): Statically linked library with all its dependencies
+- [XAYAWrapper](XAYAWrapper): A C# project that wraps the libxayagame DLL 
 
 You don't need to decide on this right now, but you will need to download whichever option you need when it comes time to start coding. 
 

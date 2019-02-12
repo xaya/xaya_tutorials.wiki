@@ -22,9 +22,9 @@ Reading the [XAYA Specifications](https://github.com/xaya/xaya_docs) will give y
 
 > [XAYA Specifications](https://github.com/xaya/xaya_docs)
 
-Wallets are critically important. Read the [Wallets](XAYA Electron Help/Top.md#Wallets) section of the [XAYA Electron wallet help](XAYA Electron Help/) for a quick high-level overview if you're not already familiar.
+Wallets are critically important. Read the [Wallets](Top#Wallets) section of the [XAYA Electron wallet help](Electron-Help) for a quick high-level overview if you're not already familiar.
 
-> ![GO!](img/arrow-green-right-2a.png) [Wallets](Top#Wallets)
+> [Wallets](Top#Wallets)
 
 Some tutorials use the XAYA Command Line Interface (`xaya-cli`). [Read up on `xaya-cli` here](xaya-cli).
 
