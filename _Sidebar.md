@@ -11,7 +11,7 @@
 
 ### Downloads
 
-* Downloads for developers
+* [Downloads for developers](Downloads)
 
 ### Tools
 
