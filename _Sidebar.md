@@ -9,6 +9,11 @@
 
 * [XAYA Specifications](https://github.com/xaya/xaya_docs)
 
+### Tools
+
+* [Getting Started with Regtestnet](Regtestnet)
+* [Getting Started with xaya-cli](xaya-cli)
+
 ### libxayagame
 
 * [libxayagame Component Relationships](libxayagame-Component-Relationships)
@@ -23,7 +28,6 @@
 * [Mover Sample Game in C# with Unity](Unity-Mover-Tutorial)
 * [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial)
 
-
 #### Callbacks
 
 * [forwardCallbackResult and Processing Moves](forwardCallbackResult-and-Processing-Moves)
@@ -32,12 +36,7 @@
 
 * [XAYA RPC Methods](XAYA-RPC-Methods)
 
-### Tools
-
-* [Getting Started with Regtestnet](Regtestnet)
-* [Getting Started with xaya-cli](xaya-cli)
-
-### Electron Wallet
+### Wallets
 
 * [XAYA Electron wallet help](Electron-Help)
-
+* [Daemon Startup Flags](Daemon-Flags)
