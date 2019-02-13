@@ -8,7 +8,7 @@ Games built on the XAYA platform have several major components.
 	+ Game logic
 - Front end
 
-The daemon is responsible for querying the blockchain.
+The daemon is responsible for querying the XAYA blockchain and sending data to it, such as with a `name_update`.
 
 The game state processor (GSP) is composed of libxayagame and the game logic. It is responsible for computing the current state of the game. 
 
