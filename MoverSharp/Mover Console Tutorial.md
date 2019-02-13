@@ -366,6 +366,8 @@ First, we must clarify some language used here. While the name of the game is "M
 
 A "move" or "move orders" are whatever instructions the player has told the game to do. These instructions/orders are sent to the XAYA blockchain in a XAYA name_update as a value. (See [A Quick Look at Moves](#A-Quick-Look-at-Moves).) We receive those orders as a "move" through the `blockData` parameter. 
 
+**Moves or orders may include passive effects.** Imagine a character with a "vampire death aura necklace". When they wear the necklace, anyone that comes within x distance of them loses y health points while the player gains y or z health points. The player may be standing still and not be "active" per se, but that passive effect is still active while the necklace is worn. 
+
 For example, the following:
 
 > Verify that the move is valid.
