@@ -16,6 +16,8 @@ There are several flags and options that are unique to XAYA and xayad.
 
 -  `-namehistory`: Keep track of the full name history (default: 0)
 
+The namehistory flag allows getting the entire history for a name. However, this increases the database size a little bit. Use the 'name_history <name>` in an RPC or in xaya-cli to get the complete history. 
+
 ## ZeroMQ notification options
 
 -  `-trackgame=<game>`: Enable tracking of the listed game for the XAYA game interface
