@@ -8,6 +8,8 @@ You can also consult the [Bitcoin documentation here](https://bitcoin.org/en/dev
 
 The following documents the most important differences between xayad and bitcoind.
 
+For standard startup flags needed for XAYA, consult [Startup Flags in Prerequisites](Prerequisites#Startup-Flags).
+
 # Unique to XAYA
 
 There are several flags and options that are unique to XAYA and xayad.

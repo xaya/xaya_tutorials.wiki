@@ -41,6 +41,8 @@ If you choose to use a QT wallet during development, you can refer to the [Bitco
 
 You can also get help through the XAYA QT console by typing "help" or "help &lt;command&gt;".
 
+## Startup Flags
+
 However, when you run the QT wallet, you must set several flags or you won't be able to connect to it. Run the QT wallet or xayad with these flags (note that datadir is optional):
 
 - -wallet=vault.dat: Loads the vault.dat wallet
@@ -61,7 +63,7 @@ By default, the wallet runs on mainnet. If you wish to use testnet or regtestnet
 - -testnet
 - -regtest
 
-### XAYA QT Toolkit
+## XAYA QT Toolkit
 
 The XAYA QT wallet download includes useful tools that will make your life much easier and more enjoyable.
 
