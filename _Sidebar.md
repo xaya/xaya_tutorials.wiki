@@ -9,6 +9,10 @@
 
 * [XAYA Specifications](https://github.com/xaya/xaya_docs)
 
+### Downloads
+
+* Downloads for developers
+
 ### Tools
 
 * [Getting Started with Regtestnet](Regtestnet)
