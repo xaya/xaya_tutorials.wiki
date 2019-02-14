@@ -1,6 +1,6 @@
 # How to Wire Up libxayagame in C#
 
-Before you get started, you'll need libxayagame. There are statically linked binaries available [here](https://github.com/xaya/xayalib_unity). You'll also need XAYAWrapper. It wraps the C++ libxayagame for use with C#. You can download that [here](https://github.com/xaya/xayalib_unity). You'll also need to make RPC calls. That can be done any way you wish, but we've forked BitcoinLib and modified it for XAYA. You can get that project [here](https://github.com/xaya/xayalib_unity). XAYAWrapper uses BitcoinLib and exposes it through `xayaGameService`, so you'll need that DLL as well. 
+Before you get started, you'll need libxayagame. There are statically linked binaries available [here](https://github.com/xaya/xayalib_unity) (they're in the "XayaStateProcessor" folder). You'll also need XAYAWrapper. It wraps the C++ libxayagame for use with C#. You can download that [here](https://github.com/xaya/xayalib_unity). You'll also need to make RPC calls. That can be done any way you wish, but we've forked BitcoinLib and modified it for XAYA. You can get that project [here](https://github.com/xaya/xayalib_unity). XAYAWrapper uses BitcoinLib and exposes it through `xayaGameService`, so you'll need that DLL as well. 
 
 The following shows how to wire up libxayagame.
 
