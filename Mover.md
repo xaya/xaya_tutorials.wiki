@@ -2,7 +2,7 @@
 
 If you haven't already, make certain to [download or clone the libxayagame repository](https://github.com/xaya/libxayagame). You will need to build libxayagame from source. See the [libxayagame README here](https://github.com/xaya/libxayagame) for how to build it. 
 
-Before proceeding, you should read the [Mover README document](https://github.com/xaya/libxayagame/blob/master/mover/README).
+Before proceeding, you should read the [Mover README document](https://github.com/xaya/libxayagame/blob/master/mover/README,md).
 
 The following tutorial is not a code walk through. It is a high-level overview of some of the most important elements and concepts that the Mover sample game demonstrates. You may wish to open and read the code when it's being described below. 
 
