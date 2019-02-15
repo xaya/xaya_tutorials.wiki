@@ -63,6 +63,12 @@ By default, the wallet runs on mainnet. If you wish to use testnet or regtestnet
 - -testnet
 - -regtest
 
+### xaya.conf
+
+You can also set those flags in the xaya.conf file. It resides in the Xaya data directory. You can read more about the data directory in this [Bitcoin documentation](https://en.bitcoin.it/wiki/Data_directory); the only difference is changing "Bitcoin" with "Xaya" in the path.
+
+The configurations are the same as above, except you remove the "-" (dash). Use 1 per line.
+
 ## XAYA QT Toolkit
 
 The XAYA QT wallet download includes useful tools that will make your life much easier and more enjoyable.
