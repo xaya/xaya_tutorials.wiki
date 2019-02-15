@@ -10,6 +10,8 @@ HelloXaya lets you say "Hello World!" on the XAYA blockchain. That's all it does
 
 **NOTE:** The **only** file that is important for this tutorial is "HelloXaya.cs". It would be best to open the solution in Visual Studio, then open the HelloXaya.cs form and it's code. Nothing else is needed to understand the basics of wiring up libxayagame, sending moves and getting data. 
 
+Follow along with the tutorial here and you'll be in a solid position to get into more advanced topics. Don't get distracted with other parts of the code. 
+
 ## Get a XAYA Wallet
 
 You'll need a XAYA wallet and some CHI.
