@@ -29,7 +29,7 @@ The examples below use xaya-cli and a XAYA game wallet.
 
 Most likely, you will wish to use an RPC library inside of your game for RPC calls. 
 
-See [Interacting with the XAYA Wallet Through RPC in C#](RPC Windows C%23 Tutorial/README) for a sample application and tutorial of using the RPC methods through a 3rd party library. 
+See [Interacting with the XAYA Wallet Through RPC in C#](RPC%20Windows%20C%23%20Tutorial for a sample application and tutorial of using the RPC methods through a 3rd party library. (The 3rd party library, BitcoinLib, is modified for XAYA and available in the [xayalib_unity repository here](https://github.com/xaya/xayalib_unity).)
 
 # Names
 
@@ -76,7 +76,7 @@ This returns a list of names in a wallet if no name is passed to it. It takes on
 
 - **name**: A name including a [namespace](https://github.com/xaya/xaya_docs/blob/master/blockchain.md#name-and-value-restrictions-).
 
-If a name is passed, it returns an empty set if the name doesn't exist on the XAYA blockchain, and if it exists, the method returns the name with additional data about the name, including whether it is owned by the wallet (ismine). 
+If a name is passed, it returns an empty set if the name doesn't exist on the XAYA blockchain, and if it exists, the method returns the name with additional data about the name, including whether it is owned by the wallet (`ismine`). 
 
 The following command tests to see if "p/xaya" exists in the current wallet.
 
@@ -89,7 +89,7 @@ If it isn't owned by the current wallet, the following result is returned:
 
 That result will be the same for any wallet with no names in it if the method is called without a name as a parameter.
 
-If "p/xaya" exists in the current wallet, the following result is returned:
+If "p/xaya" exists in the current wallet, the result similar to below is returned:
 
 	[
 		{
@@ -111,7 +111,7 @@ Without a name as a parameter, the complete list of names in a wallet is returne
 
 ### For Your Game
 
-Your users may or may not have names in their wallet. The `name_list` method gives you a convenient way to check their wallets and see what names they have or if they have any names already. 
+Your users may or may not have names in their wallet. The `name_list` method gives you a convenient way to check their wallets and see what names they have or if they have any names at all. 
 
 If they have names, you must always check the `ismine` property to ensure that it is `true`. 
 
@@ -279,7 +279,9 @@ Had another name been pending at the time, it would have appeared in that list.
 
 ## name_history
 
-This method returns a complete history of a name. It is generally not needed, and requires the blockchain to be specifically organised to use this method (you cannot run this method in a default XAYA wallet installation). As such, further description is omitted. 
+This method returns the complete history of a name. It is generally not needed, and requires the blockchain to be specifically organised to use this method (you cannot run this method in a default XAYA wallet installation). 
+
+The XAYA wallet (QT or Electron) or xayad must be run with the `-namehistory` flag set for this RPC method to be used. See [Startup Flags](Prerequisites#startup-flags) and [Daemon Flags](Daemon-Flags) for more information. 
 
 
 
