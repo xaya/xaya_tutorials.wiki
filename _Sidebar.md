@@ -29,7 +29,6 @@
 * [Mover Sample Game Overview](Mover)
 * [Mover Console Tutorial](Mover-Console-Tutorial)
 * [Mover Sample Game in C# with Unity](Unity-Mover-Tutorial)
-* [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial)
 
 #### Callbacks
 
@@ -38,6 +37,10 @@
 ### RPC Methods
 
 * [XAYA RPC Methods](XAYA-RPC-Methods)
+
+#### Tutorials
+
+* [RPC Windows C# Tutorial](RPC-Windows-C%23-Tutorial)
 
 ### Wallets
 
