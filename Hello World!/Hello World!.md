@@ -198,7 +198,7 @@ THIS IS A STUB. THIS PORTION OF THE HELLO WORLD TUTORIAL WILL FOLLOW. -->
 
 Done!
 
-
+Try running HelloXaya and then say hello to everyone! 
 
 
 
