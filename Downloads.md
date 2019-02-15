@@ -40,7 +40,7 @@ There is a download for the Hello World example application available in the Hel
 
 ## Mover Sharp
 
-The Mover Sharp tutorial includes a project. It is a console application implementation of Mover, the example game bundled with libxayagame. You can find the download in the tutorial [here](https://github.com/xaya/xaya_tutorials/wiki/Mover-Console-Tutorial).
+The Mover Sharp tutorial includes a console application implementation of Mover, the example game bundled with libxayagame. You can find the download in the tutorial [here](https://github.com/xaya/xaya_tutorials/wiki/Mover-Console-Tutorial).
 
 
 
