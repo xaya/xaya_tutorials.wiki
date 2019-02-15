@@ -24,7 +24,6 @@
 
 #### Tutorials
 
-
 * [How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)
 * [Hello World!](Hello-World!) 
 * [Mover Sample Game Overview](Mover)
@@ -44,3 +43,9 @@
 
 * [XAYA Electron wallet help](Electron-Help)
 * [Daemon Startup Flags](Daemon-Flags)
+
+### Miscellaneous
+
+* [Data Directory](Data-Directory)
+
+
