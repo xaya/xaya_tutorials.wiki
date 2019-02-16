@@ -46,8 +46,6 @@ One major advantage of using xaya-cli is that you can pipe output to a file. e.g
 
 	xaya-cli -regtest getbalance >mybalance.txt
 
-Also, should you wish, you can program against xaya-cli very easily, whereas remotely controlling a GUI application, such as the QT wallet, is very difficult. 
-
 # Firing Up Regtestnet
 
 To use regtestnet, you'll need to download the XAYA QT wallet and xaya-cli. If you haven't already, you can download that [here](https://github.com/xaya/xaya/releases). (You still can use xaya-cli with the Electron wallet, which is most convenient when starting with XAYA.)
