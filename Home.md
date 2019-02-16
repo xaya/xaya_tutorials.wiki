@@ -2,6 +2,10 @@
 
 XAYA provides a convenient solution for developers to put their games up to 100% on the blockchain. The following materials can help you get started quickly. 
 
+Read the [prerequisites](#prerequisites) and "[getting started](#getting started)" steps in order. You will need to be familiar with the various concepts introduced at each stage before progressing further.
+
+The [Guides and Tutorials](#Guides-and-Tutorials) section provides high-level overviews of the various documents and tutorials. 
+
 # Prerequisites
 
 Before you get started, there are some basic [prerequisites](Prerequisites), e.g. get a wallet, CHI, etc.
@@ -39,6 +43,8 @@ Next, read the [Mover Overview](Mover), then try one of the Mover tutorials. The
 If you have questions, visit the [XAYA Development forum](https://forum.xaya.io/forum/6-development/). You can ask questions and get answers there. 
 
 # Guides and Tutorials
+
+The following are quick decriptions of the various documents and tutorials mentioned above. You can read through here to get a high-level overview. 
 
 For game developers, this is the first place you should look to get started with XAYA game development. The sections below are loosely arranged in order. You can read them from top to bottom, but feel free to skip around. 
 
@@ -80,6 +86,8 @@ In particular, important topics are:
 * The core daemon [interface](https://github.com/xaya/xaya_docs/blob/master/interface) for game engines
 
 The specifications are required reading. Other documents will refer to specific sections of the specifications. 
+
+**NOTE:** The specifications contain some difficult material. You do not need to understand it all at once. However, as you progress you should refer back to it from time to time. If you don't understand something, just move on. You can also post in the [XAYA Development forums](https://forum.xaya.io/forum/6-development/).
 
 # XAYA RPC 
 
