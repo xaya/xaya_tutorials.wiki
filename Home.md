@@ -123,7 +123,7 @@ This [very short tutorial](How-to-Wire-Up-libxayagame-in-C%23) explains how to a
 
 ## Hello World!
 
-This is a step-by-step "[Hello World!](Hello-World!)" tutorial and a good place to start. Make certain that you've covered the "[getting started](#getting-started)" basics first.
+This is a step-by-step "[Hello World!](Hello-World!)" tutorial and a good place to start. Make certain that you've covered the "[getting started](#getting-started)" basics first. 
 
 ## Mover Sample Game Overview
 
