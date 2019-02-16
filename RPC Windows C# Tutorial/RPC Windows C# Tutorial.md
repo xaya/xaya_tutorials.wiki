@@ -7,7 +7,7 @@ The sample application is a Windows Forms App. The code is well commented, so yo
 - BitcoinLib: This is a forked library modified for XAYA
 - XAYABitcoinLib: This is a Winforms project where you can see BitcoinLib used to communicate with a XAYA Electron wallet
 
-[Download the example app here](RPC%20Windows%20C#%20Tutorial/Code/XAYABitcoinLib.zip).
+[Download the example app here](RPC%20Windows%20C%23%20Tutorial/Code/XAYABitcoinLib.zip).
 
 NOTE: The project is configured to use Newtonsoft.Json v12. If you clean the solution and remove that DLL, you may need to manually add it back in. A zip with the DLL is included. Make certain to use the netstandard2.0 DLL as that is the framework that BitcoinLib targets.
 

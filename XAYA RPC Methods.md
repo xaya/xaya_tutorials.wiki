@@ -29,7 +29,7 @@ The examples below use xaya-cli and a XAYA game wallet.
 
 Most likely, you will wish to use an RPC library inside of your game for RPC calls. 
 
-See [Interacting with the XAYA Wallet Through RPC in C#](RPC%20Windows%20C%23%20Tutorial for a sample application and tutorial of using the RPC methods through a 3rd party library. (The 3rd party library, BitcoinLib, is modified for XAYA and available in the [xayalib_unity repository here](https://github.com/xaya/xayalib_unity).)
+See [Interacting with the XAYA Wallet Through RPC in C#](RPC-Windows-C%23-Tutorial) for a sample application and tutorial of using the RPC methods through a 3rd party library. (The 3rd party library, BitcoinLib, is modified for XAYA and available in the [xayalib_unity repository here](https://github.com/xaya/xayalib_unity).)
 
 # Names
 
