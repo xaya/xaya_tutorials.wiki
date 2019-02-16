@@ -117,7 +117,7 @@ Code ninjas and rock stars may enjoy browsing through the code or [code document
 
 The [libxayagame Component Relationships](libxayagame-Component-Relationships) document provides a high-level overview of the component relationships and information flows when using libxayagame. While it aims to explain the Mover sample game, other scenarios are briefly outlined.
 
-# How to Wire Up libxayagame in C#
+## How to Wire Up libxayagame in C#
 
 This [very short tutorial](How-to-Wire-Up-libxayagame-in-C%23) explains how to add libxayagame to a project.
 
