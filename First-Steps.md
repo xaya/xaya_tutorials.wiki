@@ -180,7 +180,7 @@ The daemon will return a single CHI address. It will look similar to the followi
 
 Copy and save the address that the daemon returned. You can use it to receive CHI now. (Do not use the example address above.)
 
-# Get Some CHI
+# Get Some CHI 
 
 Our examples use mainnet which requires real CHI. For these tutorials, you'll need less than 0.1 CHI. Developers can ask for that CHI in our [Forums](), [Telegram](), or other channels. You need only provide a valid CHI address.
 
