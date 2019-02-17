@@ -28,7 +28,7 @@ Because Alice is the only person with the private keys for "p/ALICE", and Bob is
 
 # The 3 Main XAYA Components
 
-There are 3 main components to a XAYA application or game.
+The XAYA blockchain (daemon) is a decentralised data store. There are 3 main components to a XAYA application or game.
 
 1. XAYA daemon
 2. Game state processor
