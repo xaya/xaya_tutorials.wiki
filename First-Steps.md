@@ -1,6 +1,6 @@
 # First Steps Tutorial
 
-XAYA is a platform that enables true blockchain gaming. Fully decentralised autonomous universes running without servers and virtually unstoppable. 
+The XAYA blockchain is essentially a decentralised data-store.
 
 For minimal fees, people can create unique names and update them with a value. These are stored on the XAYA blockchain where anyone can see them. Only the person who created a name has its private key and can update it. 
 
