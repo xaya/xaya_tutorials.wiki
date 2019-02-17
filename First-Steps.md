@@ -202,9 +202,13 @@ On Linux you can use the following command to see the blocks come in in real tim
 
 	watch xaya-cli -rpcuser=user -rpcpassword=password getblockchaininfo
 
+# What is CHI?
+
+CHI is the native cryptocurrency for the XAYA blockchain. It powers transactions. Operations such as updating a name (see below) require tiny amounts of CHI. That small amount of CHI is a fee charged by miners who secure the blockchain. 
+
 # Get a CHI Address
 
-CHI addresses are used to send and receive coins. Let's get you a CHI address. Issue the following command. You can change the label for the address, "This is my new address!", to anything you like.
+You'll need some CHI for some commands, but you'll need a CHI address first. CHI addresses are used to send and receive coins. Let's get you a CHI address. Issue the following command. You can change the label for the address, "This is my new address!", to anything you like.
 
 	xaya-cli -rpcuser=user -rpcpassword=password getnewaddress "This is my new address!"
 
