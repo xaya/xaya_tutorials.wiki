@@ -42,6 +42,8 @@ The XAYA blockchain (daemon) is a decentralised data store. There are 3 main com
 
 **The front end** is where the game is displayed for players. This is what players interact with. All the blockchain goodness is invisible to them. 
 
+In this tutorial, we're going to look at the daemon (xayad). In later tutorials, we'll examing the GSP and front end. 
+
 Are you ready to get started? Let's dive in!
 
 # Get a Wallet
