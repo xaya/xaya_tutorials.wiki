@@ -8,7 +8,7 @@ For example, [Alice created her name "p/ALICE"](https://explorer.xaya.io/tx/28d4
 
 These name values can be used for moves or orders or items or virtually anything in games. 
 
-# Chess Example
+<!-- # Chess Example
 
 Alice and Bob both have their own names, "p/ALICE" and "p/BOB" and they decide to play chess on the XAYA blockchain. Alice is white and begins with king's pawn e2 to e4. Her move on the blockchain is shown below. (We'll explain everything later, and you'll even issue your own orders into a live, functioning, minimalist game!)
 
@@ -24,9 +24,9 @@ Indeed, someone is following it: the chess game application, i.e. the program th
 
 ChessX watches each of Alice and Bob's moves on the blockchain. When a new move comes in, it processes the move, e.g. for error checking, checkmate, etc., and then updates the front end (GUI).
 
-Because Alice is the only person with the private keys for "p/ALICE", and Bob is the only person with the private keys for "p/BOB", the game is secure, and we know that Alice and Bob truly made the moves we see in their names' values. Cheating and fraud are impossible in XAYA games. Sorry Chuck, but you can't cheat Alice or Bob!
+Because Alice is the only person with the private keys for "p/ALICE", and Bob is the only person with the private keys for "p/BOB", the game is secure, and we know that Alice and Bob truly made the moves we see in their names' values. Cheating and fraud are impossible in XAYA games. Sorry Chuck, but you can't cheat Alice or Bob! -->
 
-# The 3 Main XAYA Components
+<!-- # The 3 Main XAYA Components
 
 The XAYA blockchain (daemon) is a decentralised data store. There are 3 main components to a XAYA application or game.
 
@@ -38,13 +38,13 @@ The XAYA blockchain (daemon) is a decentralised data store. There are 3 main com
 
 **The daemon (xayad)** is responsible for the blockchain portion of a XAYA game. It processes transactions, such as when Alice sends a ChessX move. xayad also provides the entire blockchain database so that everyone can see what happened with perfect transparency. 
 
-**The Game State Processor (GSP)** is where the game happens. Moves are processed, and new game states are created.
+**The Game State Processor (GSP)** is where moves are processed, and new game states are created.
 
 **The front end** is where the game is displayed for players. This is what players interact with. All the blockchain goodness is invisible to them. 
 
 In this tutorial, we're going to look at the daemon (xayad). In later tutorials, we'll examine the GSP and front end. 
 
-Are you ready to get started? Let's dive in!
+Are you ready to get started? Let's dive in! -->
 
 # Get a Wallet
 
@@ -74,7 +74,7 @@ Your first task is to check the network. Here are the xaya-cli and curl commands
 
 	xaya-cli getnetworkinfo
 
-	curl --user user --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 **NOTE:** With both xaya-cli and curl you will need to ensure that you've properly escaped anything that requires it. Also, mind which quotes you use (' vs "), depending on your platform.
 
@@ -128,7 +128,7 @@ Next, lets check how far we are with syncing. Type in one of the following comma
 
 	xaya-cli getblockchaininfo
 
-	curl --user user --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockchaininfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockchaininfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 You'll get a result similar to this:
 
@@ -194,7 +194,7 @@ In your command prompt, issue a command like this where "\<my name\>" is your ch
 
 	xaya-cli name_register "p/<my name>" "{}"
 
-	curl --user user --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 <!-- check that curl -->
 
