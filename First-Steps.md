@@ -112,7 +112,7 @@ If you don't have any connections then you may need to wait a few minutes or you
 
 # Check Synchronisation
 
-Next, lets check how far we are with syncing. Type in one of the following commands.
+Next, lets check how far we are with syncing. Type in the following command.
 
 	xaya-cli -rpcuser=user -rpcpassword=password getblockchaininfo
 
