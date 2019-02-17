@@ -50,6 +50,8 @@ Open up another command prompt or terminal and navigate again to the xayad folde
 
 Now that we have the daemon running, we'll use the XAYA Command Line Interface (xaya-cli) or curl to issue commands. It's very easy and you'll learn along the way. For XAYA, you'll find that xaya-cli is far easier than curl. The xaya-cli program is included in the wallet download mentioned above.
 
+However, there are many ways to interact with an RPC interface, and all of the ones that work for Bitcoin should also work for XAYA. Here's a link to some [code examples](https://en.bitcoin.it/wiki/API_reference_(JSON-RPC)).
+
 # Check the Network 
 
 Your first task is to check the network by confirming you are connected to other p2p xaya nodes. Here are the xaya-cli and curl commands:
