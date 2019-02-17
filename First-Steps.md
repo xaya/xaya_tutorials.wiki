@@ -34,22 +34,21 @@ If you haven't already, [download one of the Zips](https://github.com/xaya/xaya/
 
 # Run the Daemon (xayad)
 
-Open a command prompt or terminal and navigate to the unzipped folder. 
+Open a command prompt or terminal and navigate to the wallet folder. 
 
-Execute the following command in order to run the xaya daemon, set it's rpc port and username and password.
+Run the following command:
 
 	xayad -rpcport=8396 -rpcuser=user -rpcpassword=password
 
 The blockchain will begin synchronising (downloading) the blockchain. This can take some time and largely depends on your computer and network connection. 
 
-When Xayad first runs it will download all the blocks from all the other peers until it catches up to the current block that everyone is on. If you stop the daemon and restart it say the day after, it will catch back up from where it left off. This could take some time dependent on the speed of your computer, your internet and your hard disk.
+When xayad first runs it downloads all the blocks from peers until it catches up to the current block that everyone is on. If you stop the daemon and restart it, it will continue from where it left off. This could take some time depending on the speed of your computer, your internet connection, and your hard disk.
 
-While it is syncing or after, lets check some things with the xaya rpc. 
+Open up another command prompt or terminal and navigate again to the xayad folder. You'll use this window to issue commands. 
 
 # xaya-cli and curl
 
-There are numerous ways to interact with the rpc interface - but in this example we will be using xaya-cli which is a simple to use tool that formats all commands simply and easily. We’ll also show some examples in curl as well.
-Xaya-cli is included in the binary downloads as linked above or if you built from source it is in the src directory.
+Now that we have the daemon running, we'll use the XAYA Command Line Interface (xaya-cli) or curl to issue commands. It's very easy and you'll learn along the way. For XAYA, you'll find that xaya-cli is far easier than curl. The xaya-cli program is included in the wallet download mentioned above.
 
 # Check the Network 
 
