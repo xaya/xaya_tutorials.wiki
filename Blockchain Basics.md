@@ -24,7 +24,7 @@ With respect to the XAYA blockchain, it derives in part from Bitcoin, Namecoin, 
 
 ## Decentralised
 
-One of the main benefits of blockchain is that it decentralised. While there are centralised blockchains, we won't consider them here as either they are misusing blockchain where they should be using a centralised database, or there is a special use-case. 
+One of the main benefits of blockchain is that it decentralised. While there are centralised blockchains, we won't consider them here. 
 
 Decentralisation allows anyone to participate. There are no gatekeepers to exclude anyone. For the case of Bitcoin, it is "the internet of money" and enables true financial freedom in the sense that no authority can prevent 2 willing participants from transacting with each other. The value here is obvious when considering the various regulations that one must comply with in order to send fiat money, e.g. amounts are limited, banks require various levels of KYC/AML (Know Your Customer/Anti-Money Laundering) for their customers, multiple levels of banks may be involved in clearing transactions, lack of privacy, etc. With a cryptocurrency running on a blockchain, people are free to transact as they please without restrictions. 
 
