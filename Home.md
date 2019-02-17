@@ -10,7 +10,7 @@ The XAYA blockchain (daemon) is a decentralised data store. There are 3 main com
 
 ![3 main parts](img/XAYA-3-main-parts.png)
 
-**The daemon (xayad)** is responsible for the blockchain portion of a XAYA game. It processes transactions, such as when Alice sends a ChessX move. xayad also provides the entire blockchain database so that everyone can see what happened with perfect transparency. 
+**The XAYA daemon (xayad)** is the software that interfaces with the XAYA blockchain. It has an RPC interface to create accounts, make moves in games, etc.
 
 **The Game State Processor (GSP)** is where moves are processed, and new game states are created.
 
