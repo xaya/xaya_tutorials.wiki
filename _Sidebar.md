@@ -2,7 +2,7 @@
 
 ### Basics
 
-* [First Steps](First-steps) &lt;⸺ start here
+* [First Steps](First-steps) &lt;⸺ start here <!-- Using the two-em dash here - U+2E3A -->
 * [Blockchain Basics](Blockchain-Basics)
 * [Prerequisites](Prerequisites)
 
