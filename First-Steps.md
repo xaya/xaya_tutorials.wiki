@@ -168,6 +168,8 @@ On Linux you can use the following command to see the blocks come in in real tim
 
 CHI is the native cryptocurrency for the XAYA blockchain. It powers transactions. Operations such as updating a name (see below) require tiny amounts of CHI. That small amount of CHI is a fee charged by miners who secure the blockchain. 
 
+
+
 # Get a CHI Address
 
 You'll need some CHI for some commands, but you'll need a CHI address first. CHI addresses are used to send and receive coins. Let's get you a CHI address. Issue the following command. You can change the label for the address, "This is my new address!", to anything you like.
@@ -185,8 +187,6 @@ Copy and save the address that the daemon returned. You can use it to receive CH
 Our examples use mainnet which requires real CHI. For these tutorials, you'll need less than 0.1 CHI. Developers can ask for that CHI in our [Forums](), [Telegram](), or other channels. You need only provide a valid CHI address.
 
 However, you can also do this on testnet or regtestnet for free. See [here]() for more information about that. 
-
-<!-- <explain how to get chiaddress, check balance etc -->
 
 # Get Balance
 
