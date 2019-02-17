@@ -265,6 +265,30 @@ If it fails, most likely you've tried to get a name that is already reserved. Ch
 
 Congratulations! You've immortalised yourself on the XAYA blockchain!
 
+# Is Your Name in the Blockchain Yet?
+
+Now that you have your first name, let's see if it's in the blockchain. Try the following command:
+
+	xaya-cli name_pending "p/<my name>"
+
+Or with curl:
+
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_pending", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+
+If it returns a result, your name hasn't been mined into the blockchain yet. Wait a minute then try again. 
+
+# Find All Your Names
+
+You can find all the names you own in your wallet. Try the following command:
+
+	xaya-cli name_list
+
+Or with curl:
+
+	curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_list", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+
+That returns a list of all your names. 
+
 # Update the Value for Your Name
 
 Now that you have a name, it's time to say hello! by updating it's value (aka submitting a move)
