@@ -60,6 +60,8 @@ Your first task is to check the network by confirming you are connected to other
 
 	xaya-cli -rpcuser=user -rpcpassword=password getnetworkinfo
 
+Or with curl:
+
 	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 **NOTE:** With both xaya-cli and curl you will need to ensure that you've properly escaped anything that requires it. Also, mind which quotes you use (' vs "), depending on your platform.
@@ -113,6 +115,8 @@ If you don't have any connections then you may need to wait a few minutes or you
 Next, lets check how far we are with syncing. Type in one of the following commands.
 
 	xaya-cli -rpcuser=user -rpcpassword=password getblockchaininfo
+
+Or with curl:
 
 	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockchaininfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
@@ -207,6 +211,8 @@ Names are the core of XAYA. Only **YOU** can control your name and do moves in g
 In your command prompt, issue a command like this where "\<my name\>" is your chosen name:
 
 	xaya-cli -rpcuser=user -rpcpassword=password name_register "p/<my name>" "{}"
+
+Or with curl:
 
 	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
