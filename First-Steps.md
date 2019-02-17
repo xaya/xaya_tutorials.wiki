@@ -1,12 +1,33 @@
 # First Steps Tutorial
 
-The XAYA blockchain is essentially a decentralised data-store.
+The XAYA blockchain itself is essentially a decentralised data-store.
 
-For minimal fees, people can create unique names and update them with a value. These are stored on the XAYA blockchain where anyone can see them. Only the person who created a name has its private key and can update it. 
+For minimal fees, people can create unique names (we also call accounts) in the XAYA blockchain and update them with additional data (called values). The main attribute is that only the person who created a name has its private key to update this additional data. They cannot be stolen, forged or censored.
 
-For example, [Alice created her name "p/ALICE"](https://explorer.xaya.io/tx/28d489d22ec3908978ce678746ad270a60254d8edd4a978d286d1251ebfb8043). It cost a total of 0.010413 CHI. 0.01 CHI is stored in Alice's new name, and 0.000413 CHI covers the transaction fee, which is variable. Now, she can update her name with any value she pleases. 
+The values of this name could be anything. For example, I could create a name called Rita and attach my email address to it. Anyone who knows I own that name can lookup my name on the xaya blockchain and they can trust the value that has been set. In this case that that is my email address.
 
-These name values can be used for moves or orders or items or virtually anything in games. 
+On XAYA these names are also known as Accounts and the values (the attached data to the name) are moves in a game. Only the owner of the account can make moves from that account as he is the owner of the private key.
+
+By just the above it's possible to build decentralised games on XAYA.
+
+as an example:
+
+Rita and Sue both have their own names (accounts) stored in the blockchain.
+They want to play a game of chess and they decide that Rita is white (to start first).
+
+Rita can then update the value of her account with the first move
+
+	"e2 to e4"
+
+After 30 seconds or so this will enter the blockchain.
+
+Sue (or anyone in the world) can then read this move in the xaya blockchain and know it came from Rita. Sue could then update the value of her account with her own move. and so on.
+
+This allows for a fully decentralised game of chess that anyone can verify and see who the winner is or if they tried an invalid move (tried to cheat).
+
+Of course that is a very simple example but is the fundamental to how games on XAYA work. 
+
+In this first steps tutorial we'll explain the steps to create your own unique secure name on the xaya blockchain and update it's value.
 
 <!-- # Chess Example
 
@@ -48,31 +69,34 @@ Are you ready to get started? Let's dive in! -->
 
 # Get a Wallet
 
-XAYA wallets contain xayad. They're a convenient front end to xayad, just as how XAYA game GUIs are front ends for the GSP. 
+To interact with the XAYA blockchain you will need to run a Xaya wallet. There are multiple wallets but in this guide we will use xayad which is the headless daemon with an rpc interface.
 
-If you haven't already, [download a XAYA wallet here](https://github.com/xaya/xaya/releases) then extract the ZIP file. 
+If you haven't already, [download one of the Zips](https://github.com/xaya/xaya/releases) then extract the ZIP file. 
 
 # Run the Daemon (xayad)
 
-Open a command prompt or terminal and navigate to the wallet folder. 
+Open a command prompt or terminal and navigate to the unzipped folder. 
 
-Run the following command:
+Execute the following command in order to run the xaya daemon, set it's rpc port and username and password.
 
 	xayad -rpcport=8396 -rpcuser=user -rpcpassword=password
 
 The blockchain will begin synchronising (downloading) the blockchain. This can take some time and largely depends on your computer and network connection. 
 
-Open up another command prompt or terminal and navigate again to the xayad folder. You'll use this window to issue commands. 
+When Xayad first runs it will download all the blocks from all the other peers until it catches up to the current block that everyone is on. If you stop the daemon and restart it say the day after, it will catch back up from where it left off. This could take some time dependent on the speed of your computer, your internet and your hard disk.
+
+While it is syncing or after, lets check some things with the xaya rpc. 
 
 # xaya-cli and curl
 
-Now that we have the daemon running, we'll use the XAYA Command Line Interface (xaya-cli) or curl to issue commands. It's very easy and you'll learn along the way. For XAYA, you'll find that xaya-cli is far easier than curl. 
+There are numerous ways to interact with the rpc interface - but in this example we will be using xaya-cli which is a simple to use tool that formats all commands simply and easily. We’ll also show some examples in curl as well.
+Xaya-cli is included in the binary downloads as linked above or if you built from source it is in the src directory.
 
 # Check the Network
 
-Your first task is to check the network. Here are the xaya-cli and curl commands:
+Your first task is to check the network by confirming you are connected to other p2p xaya nodes. Here are the xaya-cli and curl commands:
 
-	xaya-cli getnetworkinfo
+	xaya-cli -rpcuser=user -rpcpassword=password getnetworkinfo
 
 	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
@@ -118,7 +142,7 @@ Those commands will return something similar to this:
 		],
 	}
 
-From here we can see that we are connected to 8 nodes. Which is the set maximum number of outgoing connections in the client. It's possible to open ports on your system to receive incoming connections, but this is not required. You can ignore the information in there at this stage.
+From here we can see that we are connected to 8 nodes. Which is the set maximum number of outgoing connections in the client. It's possible to open ports on your system to receive incoming connections, but this is not required. You can ignore the other information in there for this tutorial.
 
 If you don't have any connections then you may need to wait a few minutes or you may have some networking issues on your computer, so you should sort that out before continuing.
 
@@ -126,7 +150,7 @@ If you don't have any connections then you may need to wait a few minutes or you
 
 Next, lets check how far we are with syncing. Type in one of the following commands.
 
-	xaya-cli getblockchaininfo
+	xaya-cli -rpcuser=user -rpcpassword=password getblockchaininfo
 
 	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockchaininfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
@@ -176,7 +200,7 @@ You can check if you are fully synced by checking the [block explorer](https://e
 
 On Linux you can use the following command to see the blocks come in in real time.
 
-	watch xaya-cli getblockchaininfo
+	watch xaya-cli -rpcuser=user -rpcpassword=password getblockchaininfo
 
 # Get Some CHI
 
@@ -184,7 +208,7 @@ Our examples use mainnet which requires real CHI. For these tutorials, you'll ne
 
 However, you can also do this on testnet or regtestnet for free. See [here]() for more information about that. 
 
-If you wish to purchase CHI (i.e. real CHI on mainnet), see our [website](https://xaya.io/) for where you can do that. 
+--<explain how to get chiaddress, check balance etc--
 
 # Create a XAYA Name
 
@@ -192,7 +216,7 @@ Names are the core of XAYA. Only **YOU** can control your name and do moves in g
 
 In your command prompt, issue a command like this where "\<my name\>" is your chosen name:
 
-	xaya-cli name_register "p/<my name>" "{}"
+	xaya-cli -rpcuser=user -rpcpassword=password name_register "p/<my name>" "{}"
 
 	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
@@ -208,7 +232,7 @@ Congratulations! You've immortalised yourself on the XAYA blockchain!
 
 # Update the Value for Your Name
 
-Now that you have a name, it's time to say hello!
+Now that you have a name, it's time to say hello! by updating it's value (aka submitting a move)
 
 Try running the following command with the name you registered above.
 
@@ -216,7 +240,7 @@ Try running the following command with the name you registered above.
 
 <!--	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/ -->
 
-Congratulations! You just made a move in the "Hello World!" game! In a later tutorial you'll be able to see your move along with everyone else's moves. 
+Congratulations! You just made a move in the "Hello World!" game! In a later tutorial you'll be able to see your move along with everyone else's moves and we'll explain the json object that is required for values on the chain.
 
 Note how the value is escaped with back slashes. 
 
@@ -224,13 +248,13 @@ Note how the value is escaped with back slashes.
 
 Now we can look at what you did above. Try running the following command with your name.
 
-	xaya-cli name_show "p/<my name>"
+	xaya-cli -rpcuser=user -rpcpassword=password name_show "p/<my name>"
 
 <!--	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/ -->
 
 Run that and you should see some information about your name along with the value you set for it.
 
-Congratulations! You're well on your way to being a XAYA maven!
+Congratulations! You've completed your first steps.
 
 
 
