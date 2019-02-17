@@ -1,33 +1,30 @@
 # First Steps Tutorial
 
-The XAYA blockchain itself is essentially a decentralised data-store.
+The XAYA blockchain is a decentralised data-store.
 
-For minimal fees, people can create unique names (we also call accounts) in the XAYA blockchain and update them with additional data (called values). The main attribute is that only the person who created a name has its private key to update this additional data. They cannot be stolen, forged or censored.
+For minimal fees, people can create unique names (also called accounts) in the XAYA blockchain and update them with additional data (called values). The main attribute is that **only** the person who created a name has its private key to update this additional data. They cannot be stolen, forged or censored.
 
-The values of this name could be anything. For example, I could create a name called Rita and attach my email address to it. Anyone who knows I own that name can lookup my name on the xaya blockchain and they can trust the value that has been set. In this case that that is my email address.
+Values for names can be anything up to **2,048 bytes**. For example, you could create a name called "Rita" and attach your email address to it. Then anyone who knows that you own "Rita" can see it on the XAYA blockchain and trust the value. In this case that is your email address, but you could store other data as well.
 
-On XAYA these names are also known as Accounts and the values (the attached data to the name) are moves in a game. Only the owner of the account can make moves from that account as he is the owner of the private key.
+On XAYA these names are also known as accounts and the values (the data attached to the name) are moves in a game. Only the owner of the account can make moves from that account as they own the private key.
 
-By just the above it's possible to build decentralised games on XAYA.
+With just that above, it's possible to build decentralised games on XAYA. 
 
-as an example:
+For example, imagine Rita and Sue both have their own names (accounts) stored in the blockchain. They want to play a game of chess and they decide that Rita is white (starts first).
 
-Rita and Sue both have their own names (accounts) stored in the blockchain.
-They want to play a game of chess and they decide that Rita is white (to start first).
-
-Rita can then update the value of her account with the first move
+Rita can update the value of her account with the first move:
 
 	"e2 to e4"
 
-After 30 seconds or so this will enter the blockchain.
+After about 30 seconds this will enter the blockchain.
 
-Sue (or anyone in the world) can then read this move in the xaya blockchain and know it came from Rita. Sue could then update the value of her account with her own move. and so on.
+Now Sue (or anyone in the world) can read Rita's move in the XAYA blockchain and **know** it came from Rita. Sue would then update the value of her account with her own move. The game would continue back and forth until someone won. 
 
 This allows for a fully decentralised game of chess that anyone can verify and see who the winner is or if they tried an invalid move (tried to cheat).
 
-Of course that is a very simple example but is the fundamental to how games on XAYA work. 
+While that example is very simple, it demonstrates the fundamentals of how games on XAYA work. 
 
-In this first steps tutorial we'll explain the steps to create your own unique secure name on the xaya blockchain and update it's value.
+In this first steps tutorial we'll explain the steps to create your own unique secure name on the XAYA blockchain and update its value.
 
 # Get a Wallet
 
