@@ -192,7 +192,7 @@ Our examples use mainnet which requires real CHI. For these tutorials, you'll ne
 
 However, you can also do this on testnet or regtestnet for free. See [here]() for more information about that. 
 
-# Get Balance
+# Get a Balance
 
 Now that you have some CHI, let's check your balance. Try out the following command.
 
