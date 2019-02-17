@@ -268,15 +268,15 @@ Congratulations! You just made a move in the "Hello World!" game! In a later tut
 
 Note how the value is escaped with back slashes. 
 
-# Show Your Name
+# View your name in the Blockchain
 
-Now we can look at what you did above. Try running the following command with your name.
+Now you or anyone in the world can lookup your name on the xaya blockchain. Try running the following command with your name.
 
 	xaya-cli -rpcuser=user -rpcpassword=password name_show "p/<my name>"
 
 <!--	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/ -->
 
-Run that and you should see some information about your name along with the value you set for it.
+you should see some information about your name along with the value you set for it.
 
 Congratulations! You've completed your first steps.
 
