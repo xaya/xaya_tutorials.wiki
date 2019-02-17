@@ -98,7 +98,7 @@ Your first task is to check the network by confirming you are connected to other
 
 	xaya-cli -rpcuser=user -rpcpassword=password getnetworkinfo
 
-	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 **NOTE:** With both xaya-cli and curl you will need to ensure that you've properly escaped anything that requires it. Also, mind which quotes you use (' vs "), depending on your platform.
 
@@ -152,7 +152,7 @@ Next, lets check how far we are with syncing. Type in one of the following comma
 
 	xaya-cli -rpcuser=user -rpcpassword=password getblockchaininfo
 
-	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockchaininfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockchaininfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 You'll get a result similar to this:
 
@@ -202,13 +202,37 @@ On Linux you can use the following command to see the blocks come in in real tim
 
 	watch xaya-cli -rpcuser=user -rpcpassword=password getblockchaininfo
 
+# Get a CHI Address
+
+CHI addresses are used to send and receive coins. Let's get you a CHI address. Issue the following command. You can change the label for the address, "This is my new address!", to anything you like.
+
+	xaya-cli -rpcuser=user -rpcpassword=password getnewaddress "This is my new address!"
+
+The daemon will return a single CHI address. It will look similar to the following.
+
+	CSdTuozaJbMsEjha54AbN6AFHSn4uT9nMX
+
+Copy and save the address that the daemon returned. You can use it to receive CHI now. (Do not use the example address above.)
+
 # Get Some CHI
 
 Our examples use mainnet which requires real CHI. For these tutorials, you'll need less than 0.1 CHI. Developers can ask for that CHI in our [Forums](), [Telegram](), or other channels. You need only provide a valid CHI address.
 
 However, you can also do this on testnet or regtestnet for free. See [here]() for more information about that. 
 
---<explain how to get chiaddress, check balance etc--
+<!-- <explain how to get chiaddress, check balance etc -->
+
+# Get Balance
+
+Now that you have some CHI, let's check your balance. Try out the following command.
+
+	xaya-cli -rpcuser=user -rpcpassword=password getbalance
+
+Your balance will be returned similar to this:
+
+	1.23456789
+
+
 
 # Create a XAYA Name
 
@@ -218,7 +242,7 @@ In your command prompt, issue a command like this where "\<my name\>" is your ch
 
 	xaya-cli -rpcuser=user -rpcpassword=password name_register "p/<my name>" "{}"
 
-	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 <!-- check that curl -->
 
@@ -236,9 +260,9 @@ Now that you have a name, it's time to say hello! by updating it's value (aka su
 
 Try running the following command with the name you registered above.
 
-	xaya-cli name_update "p/<my name>" "{\"g\":{\"helloworld\":{\"m\":\"Hello everybody!\"}}}"
+	xaya-cli -rpcuser=user -rpcpassword=password name_update "p/<my name>" "{\"g\":{\"helloworld\":{\"m\":\"Hello everybody!\"}}}"
 
-<!--	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/ -->
+<!--	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/ -->
 
 Congratulations! You just made a move in the "Hello World!" game! In a later tutorial you'll be able to see your move along with everyone else's moves and we'll explain the json object that is required for values on the chain.
 
@@ -250,7 +274,7 @@ Now we can look at what you did above. Try running the following command with yo
 
 	xaya-cli -rpcuser=user -rpcpassword=password name_show "p/<my name>"
 
-<!--	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/ -->
+<!--	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/ -->
 
 Run that and you should see some information about your name along with the value you set for it.
 
