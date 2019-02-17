@@ -29,44 +29,6 @@ Of course that is a very simple example but is the fundamental to how games on X
 
 In this first steps tutorial we'll explain the steps to create your own unique secure name on the xaya blockchain and update it's value.
 
-<!-- # Chess Example
-
-Alice and Bob both have their own names, "p/ALICE" and "p/BOB" and they decide to play chess on the XAYA blockchain. Alice is white and begins with king's pawn e2 to e4. Her move on the blockchain is shown below. (We'll explain everything later, and you'll even issue your own orders into a live, functioning, minimalist game!)
-
-	{"g":{"chess":{"m":"e2-e4"}}}
-
-Bob makes the same opening move of king's pawn e7 to e5. His move on the blockchain looks like this:
-
-	{"g":{"chess":{"m":"e2-e4"}}}
-
-Now anyone in the world can see their moves and follow their game.
-
-Indeed, someone is following it: the chess game application, i.e. the program they are using to play chess. We'll call it ChessX.
-
-ChessX watches each of Alice and Bob's moves on the blockchain. When a new move comes in, it processes the move, e.g. for error checking, checkmate, etc., and then updates the front end (GUI).
-
-Because Alice is the only person with the private keys for "p/ALICE", and Bob is the only person with the private keys for "p/BOB", the game is secure, and we know that Alice and Bob truly made the moves we see in their names' values. Cheating and fraud are impossible in XAYA games. Sorry Chuck, but you can't cheat Alice or Bob! -->
-
-<!-- # The 3 Main XAYA Components
-
-The XAYA blockchain (daemon) is a decentralised data store. There are 3 main components to a XAYA application or game.
-
-1. XAYA daemon
-2. Game state processor
-3. Front end
-
-![3 main parts](img/XAYA-3-main-parts.png)
-
-**The daemon (xayad)** is responsible for the blockchain portion of a XAYA game. It processes transactions, such as when Alice sends a ChessX move. xayad also provides the entire blockchain database so that everyone can see what happened with perfect transparency. 
-
-**The Game State Processor (GSP)** is where moves are processed, and new game states are created.
-
-**The front end** is where the game is displayed for players. This is what players interact with. All the blockchain goodness is invisible to them. 
-
-In this tutorial, we're going to look at the daemon (xayad). In later tutorials, we'll examine the GSP and front end. 
-
-Are you ready to get started? Let's dive in! -->
-
 # Get a Wallet
 
 To interact with the XAYA blockchain you will need to run a Xaya wallet. There are multiple wallets but in this guide we will use xayad which is the headless daemon with an rpc interface.
