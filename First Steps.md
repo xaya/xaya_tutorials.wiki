@@ -10,7 +10,7 @@ These name values can be used for moves or orders or items or virtually anything
 
 # Chess Example
 
-Alice and Bob both have their own names, "p/ALICE" and "p/BOB" and they decide to play chess on the XAYA blockchain. Alice is white and begins with king's pawn e2 to e4. Her move on the blockchain are as shown below. (We'll explain everything later, and you'll even issue your own orders into a live, functioning, minimalist game!)
+Alice and Bob both have their own names, "p/ALICE" and "p/BOB" and they decide to play chess on the XAYA blockchain. Alice is white and begins with king's pawn e2 to e4. Her move on the blockchain is shown below. (We'll explain everything later, and you'll even issue your own orders into a live, functioning, minimalist game!)
 
 	{"g":{"chess":{"m":"e2-e4"}}}
 
@@ -22,7 +22,7 @@ Now anyone in the world can see their moves and follow their game.
 
 Indeed, someone is following it: the chess game application, i.e. the program they are using to play chess. We'll call it ChessX.
 
-Inside of ChessX it watches each of Alice and Bob's moves on the blockchain. When a new move comes in, it processes the move, e.g. for error checking, checkmate, etc., and then updates the front end (GUI).
+ChessX watches each of Alice and Bob's moves on the blockchain. When a new move comes in, it processes the move, e.g. for error checking, checkmate, etc., and then updates the front end (GUI).
 
 Because Alice is the only person with the private keys for "p/ALICE", and Bob is the only person with the private keys for "p/BOB", the game is secure, and we know that Alice and Bob truly made the moves we see in their names' values. Cheating and fraud are impossible in XAYA games. Sorry Chuck, but you can't cheat Alice or Bob!
 
