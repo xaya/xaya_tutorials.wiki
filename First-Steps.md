@@ -236,6 +236,8 @@ Try running the following command with the name you registered above.
 
 	xaya-cli -rpcuser=user -rpcpassword=password name_update "p/<my name>" "{\"g\":{\"helloworld\":{\"m\":\"Hello everybody!\"}}}"
 
+Or with curl:
+
 	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": ["p/<my name>", "new-value"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 Congratulations! You just made a move in the "Hello World!" game! In a later tutorial you'll be able to see your move along with everyone else's moves and we'll explain the json object that is required for values on the chain.
@@ -247,6 +249,8 @@ Note how the value is escaped with back slashes.
 Now you or anyone in the world can lookup your name on the xaya blockchain. Try running the following command with your name.
 
 	xaya-cli -rpcuser=user -rpcpassword=password name_show "p/<my name>"
+
+Or with curl:
 
 	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_show", "params": ["p/<my name>"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
