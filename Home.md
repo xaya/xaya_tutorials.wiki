@@ -6,7 +6,7 @@ XAYA provides a convenient solution for developers to put their games up to 100%
 
 Read and complete the [First Steps tutorial here](First-steps) before you do anything else. It will give you a high-level overview and understanding of important fundamentals that you must understand in order to progress with XAYA. 
 
-Next, read the [prerequisites](#prerequisites) and "[getting started](#getting-started)" steps in order. You will need to be familiar with the various concepts introduced at each stage before progressing further.
+Next, read the prerequisites and "getting started" steps in order. You will need to be familiar with the various concepts introduced at each stage before progressing further.
 
 The [Guides and Tutorials](#Guides-and-Tutorials) section provides high-level overviews of the various documents and tutorials. 
 
