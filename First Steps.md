@@ -212,6 +212,8 @@ Try running the following command with the name you registered above.
 
 	xaya-cli name_upgade "p/<my name>" "{\"g\":{\"helloworld\":{\"m\":\"Hello everybody!\"}}}"
 
+Congratulations! You just made a move in the "Hello World!" game! In a later tutorial you'll be able to see your move along with everyone else's moves. 
+
 Note how the value is escaped with back slashes. 
 
 # Show Your Name
