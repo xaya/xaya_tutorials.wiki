@@ -182,7 +182,7 @@ You'll need some CHI for some commands, but you'll need a CHI address first. CHI
 
 Or with curl:
 
-	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnewaddress", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnewaddress", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 The daemon will return a single CHI address. It will look similar to the following.
 
@@ -252,7 +252,7 @@ Now you or anyone in the world can lookup your name on the xaya blockchain. Try 
 
 Or with curl:
 
-	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_show", "params": ["p/<my name>"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_show", "params": ["p/<my name>"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 you should see some information about your name along with the value you set for it.
 
