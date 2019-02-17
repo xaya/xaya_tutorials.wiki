@@ -92,7 +92,7 @@ While it is syncing or after, lets check some things with the xaya rpc.
 There are numerous ways to interact with the rpc interface - but in this example we will be using xaya-cli which is a simple to use tool that formats all commands simply and easily. We’ll also show some examples in curl as well.
 Xaya-cli is included in the binary downloads as linked above or if you built from source it is in the src directory.
 
-# Check the Network
+# Check the Network 
 
 Your first task is to check the network by confirming you are connected to other p2p xaya nodes. Here are the xaya-cli and curl commands:
 
