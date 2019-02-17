@@ -206,6 +206,41 @@ Your balance will be returned similar to this:
 
 	1.23456789
 
+# What is a XAYA Name?
+
+Before we create a name, it would be useful to know what a name is. The short answer is that it's a unique ID that only the owner can control. Let's find out what that means. 
+
+From the [XAYA Specifications blockchain document](https://github.com/xaya/xaya_docs/blob/master/blockchain.md#name-and-value-restrictions-):
+
+***
+
+## Name and Value Restrictions <a name="name-value-restrictions"></a>
+
+Valid names and values in Xaya must satisfy additional constraints
+compared to Namecoin, which only enforces maximum lengths.  In particular,
+these conditions must be met by names and values:
+
+* Names can be up to **256 bytes** long and values up to **2,048 bytes**.
+* Names must have a namespace.  This means that they must start with
+  one or more lower-case letters and `/`.  Expressed as a regexp, this
+  means they must match: `[a-z]+\/.*`
+* Names must be valid UTF-8 and must not contain unprintable ASCII characters,
+  i.e. those with a value less than 0x20.
+* Values must be valid [JSON](https://json.org/) and parse to a JSON **object**.
+
+***
+
+The `p/` namespace is used for game accounts, i.e. "p" is for "player".
+
+The `g/` namespace is used for game accounts, i.e. "g" is for "game".
+
+Some examples of valid names include:
+
+- p/Rita
+- p/Sue
+- g/helloworld
+- g/mv
+
 # Create a XAYA Name
 
 Names are the core of XAYA. Only **YOU** can control your name and do moves in games. Creating names is very easy.
