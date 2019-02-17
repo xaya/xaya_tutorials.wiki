@@ -208,7 +208,7 @@ Before we create a name, it would be useful to know what a name is. The short an
 
 From the [XAYA Specifications blockchain document](https://github.com/xaya/xaya_docs/blob/master/blockchain.md#name-and-value-restrictions-):
 
-***
+<blockquote>
 
 ## Name and Value Restrictions <a name="name-value-restrictions"></a>
 
@@ -224,7 +224,7 @@ these conditions must be met by names and values:
   i.e. those with a value less than 0x20.
 * Values must be valid [JSON](https://json.org/) and parse to a JSON **object**.
 
-***
+</blockquote>
 
 If you own a name, you can update its value. This functions as a key/value pair, where the name is the key. The value can be used inside of games, for ID purposes, among other things as well. 
 
