@@ -180,6 +180,10 @@ You'll need some CHI for some commands, but you'll need a CHI address first. CHI
 
 	xaya-cli -rpcuser=user -rpcpassword=password getnewaddress "This is my new address!"
 
+Or with curl:
+
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnewaddress", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+
 The daemon will return a single CHI address. It will look similar to the following.
 
 	CSdTuozaJbMsEjha54AbN6AFHSn4uT9nMX
@@ -201,8 +205,6 @@ Now that you have some CHI, let's check your balance. Try out the following comm
 Your balance will be returned similar to this:
 
 	1.23456789
-
-
 
 # Create a XAYA Name
 
@@ -234,7 +236,7 @@ Try running the following command with the name you registered above.
 
 	xaya-cli -rpcuser=user -rpcpassword=password name_update "p/<my name>" "{\"g\":{\"helloworld\":{\"m\":\"Hello everybody!\"}}}"
 
-<!--	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/ -->
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": ["p/<my name>", "new-value"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 Congratulations! You just made a move in the "Hello World!" game! In a later tutorial you'll be able to see your move along with everyone else's moves and we'll explain the json object that is required for values on the chain.
 
@@ -246,7 +248,7 @@ Now you or anyone in the world can lookup your name on the xaya blockchain. Try 
 
 	xaya-cli -rpcuser=user -rpcpassword=password name_show "p/<my name>"
 
-<!--	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/ -->
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_show", "params": ["p/<my name>"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
 you should see some information about your name along with the value you set for it.
 
