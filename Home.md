@@ -2,6 +2,10 @@
 
 XAYA provides a convenient solution for developers to put their games up to 100% on the blockchain. The following materials can help you get started quickly. 
 
+# First Steps
+
+Read and complete the [First Steps tutorial here](First-steps) before you do anything else. It will give you a high-level overview and understanding of important fundamentals that you must understand in order to progress with XAYA. 
+
 Read the [prerequisites](#prerequisites) and "[getting started](#getting-started)" steps in order. You will need to be familiar with the various concepts introduced at each stage before progressing further.
 
 The [Guides and Tutorials](#Guides-and-Tutorials) section provides high-level overviews of the various documents and tutorials. 

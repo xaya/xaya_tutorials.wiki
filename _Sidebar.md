@@ -2,6 +2,7 @@
 
 ### Basics
 
+* [First Steps](First-steps) &lt;-- start here
 * [Blockchain Basics](Blockchain-Basics)
 * [Prerequisites](Prerequisites)
 
