@@ -200,7 +200,7 @@ In your command prompt, issue a command like this where "\<my name\>" is your ch
 
 You should receive a response as a transaction ID, which is a long hexadecimal value, e.g.:
 
-RESPONSE IN HEX
+	28d489d22ec3908978ce678746ad270a60254d8edd4a978d286d1251ebfb8043
 
 If it fails, most likely you've tried to get a name that is already reserved. Check the error message and try again.
 
@@ -212,7 +212,9 @@ Now that you have a name, it's time to say hello!
 
 Try running the following command with the name you registered above.
 
-	xaya-cli name_upgade "p/<my name>" "{\"g\":{\"helloworld\":{\"m\":\"Hello everybody!\"}}}"
+	xaya-cli name_update "p/<my name>" "{\"g\":{\"helloworld\":{\"m\":\"Hello everybody!\"}}}"
+
+<!--	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/ -->
 
 Congratulations! You just made a move in the "Hello World!" game! In a later tutorial you'll be able to see your move along with everyone else's moves. 
 
@@ -223,6 +225,8 @@ Note how the value is escaped with back slashes.
 Now we can look at what you did above. Try running the following command with your name.
 
 	xaya-cli name_show "p/<my name>"
+
+<!--	curl --user user:pass --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/ -->
 
 Run that and you should see some information about your name along with the value you set for it.
 
