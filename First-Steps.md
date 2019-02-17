@@ -230,6 +230,8 @@ these conditions must be met by names and values:
 
 ***
 
+If you own a name, you can update its value. This functions as a key/value pair, where the name is the key. The value can be used inside of games, for ID purposes, among other things as well. 
+
 The `p/` namespace is used for game accounts, i.e. "p" is for "player".
 
 The `g/` namespace is used for game accounts, i.e. "g" is for "game".
