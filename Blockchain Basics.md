@@ -15,7 +15,7 @@ This distributed ledger is composed of individual "blocks" that are cryptographi
 While Bitcoin is mainly used for financial transactions, blockchain technology is more versatile. Blocks can contain other data. Namecoin is the first fork of Bitcoin. From the Namecoin website:
 
 > _Bitcoin frees money – Namecoin frees DNS, identities, and other technologies._
-
+>
 > **Namecoin** was the first fork of [Bitcoin](https://bitcoin.org/) and still is one of the most innovative “altcoins”. It was first to implement [merged mining](https://bitcoin.stackexchange.com/questions/273/how-does-merged-mining-work) and a [decentralized DNS](https://bit.namecoin.org/). **Namecoin** was also the first solution to [Zooko’s Triangle](https://en.wikipedia.org/wiki/Zooko%27s_triangle), the long-standing problem of producing a naming system that is simultaneously secure, decentralized, and human-meaningful.
 
 This extensibility of blockchain technology is opening up countless new opportunities for people. 
