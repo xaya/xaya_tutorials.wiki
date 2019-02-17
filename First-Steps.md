@@ -188,9 +188,9 @@ Copy and save the address that the daemon returned. You can use it to receive CH
 
 # Get Some CHI 
 
-Our examples use mainnet which requires real CHI. For these tutorials, you'll need less than 0.1 CHI. Developers can ask for that CHI in our [Forums](), [Telegram](), or other channels. You need only provide a valid CHI address.
+Our examples use mainnet, which requires real CHI. For this tutorial you'll need less than 0.1 CHI. Developers can ask for that CHI in our [Forums](http://forum.xaya.io/), [Telegram](https://t.me/xaya_en), or other channels. You need only provide us with a valid CHI address.
 
-However, you can also do this on testnet or regtestnet for free. See [here]() for more information about that. 
+However, you can also do this on testnet or regtestnet for free. See [Getting Started with Regtestnet](regtestnet) for more information about that. 
 
 # Get a Balance
 
