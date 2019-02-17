@@ -216,7 +216,7 @@ In your command prompt, issue a command like this where "\<my name\>" is your ch
 
 Or with curl:
 
-	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": [{\"p/<my name>\"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	curl --user user:password --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": [{"p/<my name>"}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 <!-- check that curl -->
 
