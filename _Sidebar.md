@@ -23,11 +23,19 @@
 ### libxayagame
 
 * [libxayagame Component Relationships](libxayagame-Component-Relationships)
+* [How to Compile libxayagame in Ubuntu](How-to-Compile-libxayagame-in-Ubuntu-short)
 
 #### Tutorials
 
 * [How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)
-* [Hello World!](Hello-World!) 
+
+##### Hello World!
+
+* [Hello World! C++](Hello-World-C--) 
+* [Hello World! C#](Hello-World!) 
+
+##### Mover Game
+
 * [Mover Sample Game Overview](Mover)
 * [Mover Console Tutorial](Mover-Console-Tutorial)
 * [Mover Sample Game in C# with Unity](Unity-Mover-Tutorial)
