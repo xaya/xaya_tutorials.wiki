@@ -1,5 +1,7 @@
 # First Steps Tutorial
 
+There are many tutorials and documents to help you get started, but let's get straight to some fast action!
+
 The XAYA blockchain is a decentralised data-store.
 
 For minimal fees, people can create unique names (also called accounts) in the XAYA blockchain and update them with additional data (called values). The main attribute is that **only** the person who created a name has its private key to update this additional data. They cannot be stolen, forged or censored.

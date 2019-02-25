@@ -27,4 +27,4 @@ The GSP can run independant of a front end (GUI), but requires the blockchain to
 
 Front ends talk to the GSP to receive the state of the game. This could be all at once, or the front end could request only specific amounts of data at a time.
 
-The next tutorials explain how to build and work with libxayagame in simple C++ and C# Hello World tutorials.
+Now you're ready to  build and work with libxayagame in simple [C++ Hello World](Hello-World-C--) and [C# Hello World](Hello-World!) tutorials.
