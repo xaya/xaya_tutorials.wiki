@@ -2,8 +2,8 @@
 
 ### Getting Started
 
-* [First Steps](First-steps) &lt;⸺ start here <!-- Using the two-em dash here - U+2E3A -->
-* [Step 2: The Game Processor](The-Game-Processor)
+* [Step 1: xayad](First-steps) &lt;⸺ start here <!-- Using the two-em dash here - U+2E3A -->
+* [Step 2: The Game State Processor](The-Game-Processor)
 * [Blockchain Basics](Blockchain-Basics)
 <!-- * [Prerequisites](Prerequisites) -->
 
