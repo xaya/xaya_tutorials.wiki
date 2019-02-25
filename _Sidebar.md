@@ -1,6 +1,6 @@
 ## [Overview](Home)
 
-### Basics
+### Getting Started
 
 * [First Steps](First-steps) &lt;⸺ start here <!-- Using the two-em dash here - U+2E3A -->
 * [Step 2: The Game Processor](The-Game-Processor)
