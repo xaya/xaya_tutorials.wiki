@@ -22,11 +22,17 @@ We'll look at the different parts in order, gradually building up to the point w
 
 Read and complete the [First Steps tutorial here](First-steps) before you do anything else. It will give you a high-level overview and understanding of important fundamentals that you must understand in order to progress with XAYA. 
 
+# Step 2
+
+[Step 2 provides a high-level overview of how a XAYA game works](High-level-Overview-of-GSP-and-libxayagame). It introduces the XAYA Game State Processor (GSP) and its relationship to other components. 
+
+# Next...
+
 Next, read the prerequisites and "getting started" steps in order. You will need to be familiar with the various concepts introduced at each stage before progressing further.
 
 The [Guides and Tutorials](#Guides-and-Tutorials) section provides high-level overviews of the various documents and tutorials. 
 
-# Next...
+# Things to Skim Quickly
 
 Skim over the following documents. Don't worry if you don't understand everything. A quick skim will familiarise you enough and you'll find new material easier to follow as we progress through various tutorials and documents. 
 
