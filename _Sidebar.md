@@ -3,8 +3,9 @@
 ### Basics
 
 * [First Steps](First-steps) &lt;⸺ start here <!-- Using the two-em dash here - U+2E3A -->
+* [Step 2](High-level-Overview-of-GSP-and-libxayagame)
 * [Blockchain Basics](Blockchain-Basics)
-* [Prerequisites](Prerequisites)
+<!-- * [Prerequisites](Prerequisites) -->
 
 ### XAYA Specifications
 
