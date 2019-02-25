@@ -20,11 +20,11 @@ We'll look at the different parts in order, gradually building up to the point w
 
 # Step 1: xayad
 
-Read and complete the [First Steps tutorial here](First-steps) before you do anything else. It will give you a high-level overview and understanding of important fundamentals that you must understand in order to progress with XAYA. 
+Read and complete the [**Step 1: xayad** tutorial here](First-steps) before you do anything else. It will give you a high-level overview and understanding of important fundamentals that you must understand in order to progress with XAYA. 
 
 # Step 2: The Game State Processor
 
-[Step 2 provides a high-level overview of how a XAYA game works](High-level-Overview-of-GSP-and-libxayagame). It introduces the XAYA Game State Processor (GSP) and its relationship to other components. 
+In the [**Step 2: The Game State Processor** tutorial here](High-level-Overview-of-GSP-and-libxayagame) we learn about how the XAYA Game State Processor (GSP) and its relationship to other components. 
 
 # Next...
 
