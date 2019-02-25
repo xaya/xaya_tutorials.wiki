@@ -1,6 +1,6 @@
 ## [Overview](Home)
 
-### Getting Started
+### Start Here
 
 * [Step 1: xayad](First-steps) &lt;⸺ start here <!-- Using the two-em dash here - U+2E3A -->
 * [Step 2: The Game State Processor](The-Game-Processor)

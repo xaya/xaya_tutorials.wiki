@@ -24,7 +24,7 @@ Read and complete the [**Step 1: xayad** tutorial here](First-steps) before you 
 
 # Step 2: The Game State Processor
 
-In the [**Step 2: The Game State Processor** tutorial here](High-level-Overview-of-GSP-and-libxayagame) we learn about how the XAYA Game State Processor (GSP) and its relationship to other components. 
+In the [**Step 2: The Game State Processor** tutorial here](High-level-Overview-of-GSP-and-libxayagame) we learn about the XAYA Game State Processor (GSP) and its relationship to other components. 
 
 # Next...
 
