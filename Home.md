@@ -92,7 +92,11 @@ Start with [Hello World! in C++](Hello-World-C--) or [Hello World! in C#](Hello-
 
 **NOTE:** The Hello World tutorials do not have any significant game logic, which makes them very easy to follow. Game logic is the part that game developers create. 
 
+### Hello World in C++
+
 The [Hello World! in C++ tutorial](Hello-World-C--) is a thorough walk through for you to create a functioning game. This is strongly recommended for all developers.
+
+### Hello World in C#
 
 [Hello World! in C#](Hello-World!) includes a fully functional example project and several videos. In this tutorial, you'll learn how to wire up a working XAYA game. 
 
