@@ -2,9 +2,10 @@
 
 ### Start Here
 
+
+* [Step 0: Blockchain Basics](Blockchain-Basics)
 * [Step 1: xayad](First-steps) &lt;⸺ start here <!-- Using the two-em dash here - U+2E3A -->
 * [Step 2: The Game State Processor](The-Game-Processor)
-* [Blockchain Basics](Blockchain-Basics)
 <!-- * [Prerequisites](Prerequisites) -->
 
 ### XAYA Specifications
