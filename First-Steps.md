@@ -1,6 +1,6 @@
 # First Steps Tutorial
 
-There are many tutorials and documents to help you get started, but let's get straight to some fast action!
+There are many tutorials and documents to help you get started, but let's get straight to some fast action by learning about XAYA and specifically xayad, the daemon engine at the core of the XAYA blockchain!
 
 The XAYA blockchain is a decentralised data-store.
 

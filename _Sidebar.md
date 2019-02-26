@@ -54,11 +54,17 @@
 
 ### Wallets
 
+* [Get a Wallet](get-a-wallet)
 * [XAYA Electron wallet help](Electron-Help)
 * [Daemon Startup Flags](Daemon-Flags)
 
 ### Miscellaneous
 
 * [Data Directory](Data-Directory)
+* [XAYA QT Toolkit](XAYA-QT-Toolkit)
+* [Get Some CHI](Get-Some-CHI)
+
+
+
 
 
