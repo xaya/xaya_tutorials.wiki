@@ -26,9 +26,13 @@ Read and complete the [**Step 1: xayad** tutorial here](First-steps) before you 
 
 In the [**Step 2: The Game State Processor** tutorial here](The-Game-Processor) we learn about the XAYA Game State Processor (GSP) and its relationship to other components. 
 
-# Next...
+<!-- # Step 3: The Front End
 
-Next, read the prerequisites and "getting started" steps in order. You will need to be familiar with the various concepts introduced at each stage before progressing further.
+**STUB - coming soon...**
+
+In the [Step 3: The Front End tutorial]() we look at receiving game states in the front end GUI and how to process them.  -->
+
+# Next...
 
 The [Guides and Tutorials](#Guides-and-Tutorials) section provides high-level overviews of the various documents and tutorials. 
 
@@ -41,9 +45,6 @@ Skim over the following documents. Don't worry if you don't understand everythin
 - [Getting Started with Regtestnet](Regtestnet)
 - [XAYA RPC Methods](XAYA-RPC-Methods)
 
-# Prerequisites
-
-Before you get started, there are some basic [prerequisites](Prerequisites), e.g. get a wallet, CHI, etc.
 
 # Getting Started
 
@@ -83,7 +84,7 @@ The following are quick decriptions of the various documents and tutorials menti
 
 For game developers, this is the first place you should look to get started with XAYA game development. The sections below are loosely arranged in order. You can read them from top to bottom, but feel free to skip around. 
 
-- **[Prerequisites](#Prerequisites)**
+<!-- - **[Prerequisites](#Prerequisites)** -->
 - **[Blockchain Basics](#Blockchain-Basics)**
 - **[XAYA Specifications](#XAYA-Specifications)**
 - **[XAYA RPC](#XAYA-RPC)**
