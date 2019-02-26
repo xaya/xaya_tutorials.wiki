@@ -108,9 +108,11 @@ Once you've read that, try one of the Mover tutorials. The [console MoverSharp t
 
 The [Mover in Unity tutorial](Unity-Mover) goes over much of the same material as the console version, but adds in updating the front end. This is ideal for Unity game developers to use as a template. 
 
-## Developer Support
+# Developer Support
 
 If you have questions, visit the [XAYA Development forum](https://forum.xaya.io/forum/6-development/). You can ask questions and get answers there. 
+
+************
 
 # Guides and Tutorials
 
