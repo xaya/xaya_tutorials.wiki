@@ -70,7 +70,7 @@ Wallets are critically important. Read the [Wallets](Top#Wallets) section of the
 
 ## The XAYA CLI
 
-Some tutorials use the XAYA Command Line Interface (`xaya-cli`). [Read up on `xaya-cli` here](xaya-cli).
+Many tutorials use the XAYA Command Line Interface (`xaya-cli`). [Read up on `xaya-cli` here](xaya-cli). It's a command line interface for you to easily send RPC commands to the XAYA daemon (xayad). 
 
 ## XAYA RPC Methods
 
