@@ -82,6 +82,8 @@ The [libxayagame Component Relationships](libxayagame-Component-Relationships) s
 
 ## Start Coding with Hello World
 
+If you skipped [Step 1](First-steps) and [Step 2](The-Game-Processor) above, well, it's time to get started coding! Let's jump into the deep end! 
+
 The Hello World tutorials are good templates for you to learn and begin coding your own games. Everything you need for a game is in there. (More complex games require more, but for simple games, Hello World is a decent template.) 
 
 <!-- The "[How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)" is a minimalist tutorial that shows how to wire up XAYA very quickly.  -->
