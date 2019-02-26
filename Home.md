@@ -40,7 +40,7 @@ In the [Step 3: The Front End tutorial]() we look at receiving game states in th
 
 # Next...
 
-The [Guides and Tutorials](#Guides-and-Tutorials) section below provides high-level overviews of the various documents and tutorials. 
+The [Guides and Tutorials](#Guides-and-Tutorials) section below provides high-level overviews of the various documents and tutorials. Skip to there if you're already confident. 
 
 # Things to Skim Quickly
 
