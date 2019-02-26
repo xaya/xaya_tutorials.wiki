@@ -208,7 +208,7 @@ Your balance will be returned similar to this:
 
 Before we create a name, it would be useful to know what a name is. The short answer is that it's a unique ID that only the owner can control. Let's find out what that means. 
 
-From the [XAYA Specifications blockchain document](https://github.com/xaya/xaya_docs/blob/master/blockchain.md#name-and-value-restrictions-):
+From the [XAYA Specifications blockchain document](https://github.com/xaya/xaya/tree/master/doc/xaya/blockchain.md#name-and-value-restrictions-):
 
 <blockquote>
 

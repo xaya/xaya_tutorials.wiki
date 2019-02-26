@@ -10,11 +10,11 @@ The XAYA blockchain (daemon) is a decentralised data store. There are 3 main com
 
 ![3 main parts](img/XAYA-3-main-parts.png)
 
-**The XAYA daemon (xayad)** is the software that interfaces with the XAYA blockchain. It has an RPC interface to create accounts, make moves in games, etc.
+**The XAYA daemon (xayad)** is the software that interfaces with the XAYA blockchain. It has a JSON-RPC interface to create accounts, make moves in games, etc.
 
-**The Game State Processor (GSP)** is where moves are processed, and new game states are created.
+**The Game State Processor (GSP)** is where moves are processed and new game states are created.
 
-**The front end** is where the game is displayed for players. This is what players interact with. All the blockchain goodness is invisible to them. 
+**The front end** is where the game is displayed for players. It consumes game states. All the blockchain goodness is invisible to them. 
 
 We'll look at the different parts in order, gradually building up to the point where you can confidently create your own games on the XAYA platform. 
 
@@ -46,7 +46,7 @@ The [Guides and Tutorials](#Guides-and-Tutorials) section below provides high-le
 
 Skim over the following documents. Don't worry if you don't understand everything. A quick skim will familiarise you enough so that you'll find new material easier to follow as you progress through various tutorials and documents. 
 
-- [XAYA Specification on Games](https://github.com/xaya/xaya_docs/blob/master/games.md)
+- [XAYA Specification on Games](https://github.com/xaya/xaya/tree/master/doc/xaya/games.md)
 - [Blockchain Basics](Blockchain-Basics)
 - [Getting Started with Regtestnet](Regtestnet)
 - [XAYA RPC Methods](XAYA-RPC-Methods)
@@ -62,7 +62,7 @@ For some background information, read through this section to see what parts of 
 
 ## XAYA Specifications
 
-Reading the [XAYA Specifications](https://github.com/xaya/xaya_docs) will give you a high-level overview and familiarise you with various concepts and details. **This is highly recommended reading and is considered reference material.** 
+Reading the [XAYA Specifications](https://github.com/xaya/xaya/tree/master/doc/xaya/) will give you a high-level overview and familiarise you with various concepts and details. **This is highly recommended reading and is considered reference material.** 
 
 ## Wallets
 
@@ -145,17 +145,17 @@ If you're unfamiliar with blockchain technology, [Blockchain Basics](Blockchain-
 
 # XAYA Specifications
 
-The [XAYA Specifications](https://github.com/xaya/xaya_docs) repository contains technical specifications and design documents that
+The [XAYA Specifications](https://github.com/xaya/xaya/tree/master/doc/xaya/) repository contains technical specifications and design documents that
 describe how the various components and layers in the ecosystem interact.
 In particular, important topics are:
 
-* Xaya's [*triple-purpose mining*](https://github.com/xaya/xaya_docs/blob/master/mining) that secures the blockchain
-* The basic Xaya [blockchain consensus protocol](https://github.com/xaya/xaya_docs/blob/master/blockchain)
-* How [games](https://github.com/xaya/xaya_docs/blob/master/games) should interact with the core blockchain
-* A standard for [currencies](https://github.com/xaya/xaya_docs/blob/master/currencies) on the Xaya platform
-* Network rules for [restricting transactions](https://github.com/xaya/xaya_docs/blob/master/addressrestrictions)
+* Xaya's [*triple-purpose mining*](https://github.com/xaya/xaya/tree/master/doc/xaya/mining) that secures the blockchain
+* The basic Xaya [blockchain consensus protocol](https://github.com/xaya/xaya/tree/master/doc/xaya/blockchain)
+* How [games](https://github.com/xaya/xaya/tree/master/doc/xaya/games) should interact with the core blockchain
+* A standard for [currencies](https://github.com/xaya/xaya/tree/master/doc/xaya/currencies) on the Xaya platform
+* Network rules for [restricting transactions](https://github.com/xaya/xaya/tree/master/doc/xaya/addressrestrictions)
   to addresses
-* The core daemon [interface](https://github.com/xaya/xaya_docs/blob/master/interface) for game engines
+* The core daemon [interface](https://github.com/xaya/xaya/tree/master/doc/xaya/interface) for game engines
 
 The specifications are required reading. Other documents will refer to specific sections of the specifications. 
 

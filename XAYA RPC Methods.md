@@ -35,7 +35,7 @@ See [Interacting with the XAYA Wallet Through RPC in C#](RPC-Windows-C%23-Tutori
 
 Names are unique entries in the XAYA blockchain. They can be used for game accounts or to create games. See [Name and Value Restrictions](blockchain.md#name-and-value-restrictions-) for information on restrictions and limitations. 
 
-All names exists in a [namespace](https://github.com/xaya/xaya_docs/blob/master/blockchain.md#name-and-value-restrictions-), e.g. `p/` is for player accounts and `g/` is for games. A namespace ends with the `/` character, and everything following that is the name. The following are examples of valid names:
+All names exists in a [namespace](https://github.com/xaya/xaya/tree/master/doc/xaya/blockchain.md#name-and-value-restrictions-), e.g. `p/` is for player accounts and `g/` is for games. A namespace ends with the `/` character, and everything following that is the name. The following are examples of valid names:
 
 - p/John Doe
 - p/Larry
@@ -51,7 +51,7 @@ The following are examples of invalid names:
 
 Names have data associated with them on the XAYA blockchain:
 
-- **name**: The name itself, including the [namespace](https://github.com/xaya/xaya_docs/blob/master/blockchain.md#name-and-value-restrictions-)
+- **name**: The name itself, including the [namespace](https://github.com/xaya/xaya/tree/master/doc/xaya/blockchain.md#name-and-value-restrictions-)
 - **name_encoding**: This is the character encoding for the name, and **must** be UTF-8, although they _can_ be non-ASCII UTF-8
 - **value**: All names can have a value associated with them. Values are contained in JSON. The maximum length of a value is 2048 bytes. Developers should try to minimize the length of values
 - **value_encoding**: This is the character encoding for the value
@@ -74,7 +74,7 @@ The following are RPC commands that you can issue.
 
 This returns a list of names in a wallet if no name is passed to it. It takes one optional parameter.
 
-- **name**: A name including a [namespace](https://github.com/xaya/xaya_docs/blob/master/blockchain.md#name-and-value-restrictions-).
+- **name**: A name including a [namespace](https://github.com/xaya/xaya/tree/master/doc/xaya/blockchain.md#name-and-value-restrictions-).
 
 If a name is passed, it returns an empty set if the name doesn't exist on the XAYA blockchain, and if it exists, the method returns the name with additional data about the name, including whether it is owned by the wallet (`ismine`). 
 
@@ -121,7 +121,7 @@ If they have no names, you can prompt them to create a name to use in your game.
 
 This method registers a name on the XAYA blockchain. That name can then be used in games. It takes 2 mandatory parameters and 1 optional parameter. 
 
-- **name**: The name to create. It must include a [namespace](https://github.com/xaya/xaya_docs/blob/master/blockchain.md#name-and-value-restrictions-), e.g. `p/` for player account names
+- **name**: The name to create. It must include a [namespace](https://github.com/xaya/xaya/tree/master/doc/xaya/blockchain.md#name-and-value-restrictions-), e.g. `p/` for player account names
 - **value**: Valid JSON passed as a string. This can simply be `"{}"` or `"[]"`
 - **options**: This must be passed directly as a JSON object
 
@@ -143,7 +143,7 @@ This method updates the value associated with a name. It takes 2 mandatory param
 
 **NOTE:** When passing `options` to xaya-cli, it will automatically convert it to a JSON object, but when calling through a JSON-RPC library, you must cast `options` as a JSON object yourself.
 
-In order to make the best use of XAYA, developers should follow the format for name updates outlined in [Name and Value Restrictions](https://github.com/xaya/xaya_docs/blob/master/blockchain.md#name-and-value-restrictions-), [Moves](https://github.com/xaya/xaya_docs/blob/master/games.md#moves-), and [Sending Moves](https://github.com/xaya/xaya_docs/blob/master/interface.md#sending-moves).
+In order to make the best use of XAYA, developers should follow the format for name updates outlined in [Name and Value Restrictions](https://github.com/xaya/xaya/tree/master/doc/xaya/blockchain.md#name-and-value-restrictions-), [Moves](https://github.com/xaya/xaya/tree/master/doc/xaya/games.md#moves-), and [Sending Moves](https://github.com/xaya/xaya/tree/master/doc/xaya/interface.md#sending-moves).
 
 The following command updates the name `p/Name pending test 1` to an empty value, i.e. `{}`. (Remember that the name must exist in the wallet.)
 

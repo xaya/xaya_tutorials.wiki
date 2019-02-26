@@ -10,7 +10,7 @@
 
 ### XAYA Specifications
 
-* [XAYA Specifications](https://github.com/xaya/xaya_docs)
+* [XAYA Specifications](https://github.com/xaya/xaya/tree/master/doc/xaya/)
 
 ### Downloads
 

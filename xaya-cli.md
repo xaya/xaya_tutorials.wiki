@@ -160,9 +160,9 @@ The arguments are:
 - Name: "p/Bugs Bunny"
 - Value: "{}"
 
-The name must have a namespace. For player accounts this is "p/". Everything after that is the "name" per se. Refer to [Name and Value Restrictions](https://github.com/xaya/xaya_docs/blob/master/blockchain.md#name-and-value-restrictions-) for more information. 
+The name must have a namespace. For player accounts this is "p/". Everything after that is the "name" per se. Refer to [Name and Value Restrictions](https://github.com/xaya/xaya/tree/master/doc/xaya/blockchain.md#name-and-value-restrictions-) for more information. 
 
-The value must be valid JSON. In this case we simply send an empty value. There's no reason to do more than that if the goal is to simply register a name. However, it could include an initial move in a game. (Refer to [Moves](https://github.com/xaya/xaya_docs/blob/master/games.md#moves-) for the "move" specification.)
+The value must be valid JSON. In this case we simply send an empty value. There's no reason to do more than that if the goal is to simply register a name. However, it could include an initial move in a game. (Refer to [Moves](https://github.com/xaya/xaya/tree/master/doc/xaya/games.md#moves-) for the "move" specification.)
 
 The return value for that command was "1e57a1136711e008f5046025613c1835515eb7adf175a15bab8a52b3eec28e5f". You can verify this on the XAYA blockchain by using xaya-cli, or you can check the XAYA blockchain explorer [here](https://explorer.xaya.io/tx/1e57a1136711e008f5046025613c1835515eb7adf175a15bab8a52b3eec28e5f).
 
