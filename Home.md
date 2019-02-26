@@ -106,7 +106,7 @@ The [Mover Overview](Mover) document provides a high-level view of what Mover is
 
 Once you've read that, try one of the Mover tutorials. The [console MoverSharp tutorial](Mover-Console-Tutorial) demonstrates simple game logic, but does not get into updating the front end. 
 
-The [Mover in Unity tutorial](Unity-Mover) goes over much of the same material as the console version, but adds in updating the front end. This is ideal for Unity game developers to use as a template. 
+The [Mover in Unity tutorial](Unity-Mover-Tutorial) goes over much of the same material as the console version, but adds in updating the front end. This is ideal for Unity game developers to use as a template. 
 
 # Developer Support
 
@@ -213,7 +213,7 @@ This tutorial illustrates how libxayagame is wired up for Mover and then explore
 
 For C# developers, the Mover example has been ported to C# along with code to wrap the libxayagame C++ library. 
 
-The [Unity project](Unity-Mover) provides a front-end GUI for Mover. The wrapper and additional code implement the Mover game itself.
+The [Unity project](Unity-Mover-Tutorial) provides a front-end GUI for Mover. The wrapper and additional code implement the Mover game itself.
 
 # Regtestnet
 
