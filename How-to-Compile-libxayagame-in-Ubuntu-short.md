@@ -34,7 +34,7 @@ wget https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0-rc.3/p
 unzip protobuf-cpp-3.7.0-rc-3.zip -d protobuf-cpp-3.7.0-rc-3
 
 
-	cd /protobuf
+	cd /protobuf-cpp-3.7.0-rc-3
 	./configure
 	make
 	sudo make check
