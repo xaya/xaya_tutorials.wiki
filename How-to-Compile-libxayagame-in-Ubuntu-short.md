@@ -16,7 +16,7 @@ Once you've completed that, return back here and continue.
 
 	cd /usr/src/gtest
 	sudo cmake CMakeLists.txt
-	sudo make
+	sudo make -j2
 	sudo cp *.a /usr/lib
 	export GTEST_CFLAGS="/usr/src/gtest"
 	export GTEST_LIBS="/usr/src/gtest"
