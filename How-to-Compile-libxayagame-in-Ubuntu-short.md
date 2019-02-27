@@ -31,7 +31,7 @@ cd ~/
 
 wget https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0-rc.3/protobuf-cpp-3.7.0-rc-3.zip
 
-unzip protobuf-cpp-3.7.0-rc-3.zip -d protobuf-cpp-3.7.0-rc-3
+unzip protobuf-cpp-3.7.0-rc-3.zip
 
 
 	cd /protobuf-cpp-3.7.0-rc-3
