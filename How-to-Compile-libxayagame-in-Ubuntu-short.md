@@ -28,7 +28,9 @@ Note: Installing gtest also installs gmock.
 # Build / Install protobuf
 
 cd ~/
+
 wget https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0-rc.3/protobuf-cpp-3.7.0-rc-3.zip
+
 unzip -whateveroptiontodointoafolder protobuf-cpp-3.7.0-rc-3.zip
 
 	cd /protobuf
