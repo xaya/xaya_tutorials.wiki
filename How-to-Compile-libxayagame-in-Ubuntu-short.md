@@ -37,9 +37,8 @@ unzip protobuf-cpp-3.7.0-rc-3.zip
 	cd /protobuf-cpp-3.7.0-rc-3
 	./configure
 	make
-	sudo make check
+	make check
 	sudo make install
-	sudo ldconfig
 	protoc --version
 
 # Build / Install libxayagame
