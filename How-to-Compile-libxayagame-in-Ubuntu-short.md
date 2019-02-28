@@ -1,6 +1,6 @@
 # How to Compile libxayagame in Ubuntu 18.04
 
-In this tutorial, we'll compile libxayagame in Ubuntu so that we can use it in other tutorials and even in our own games. 
+This will help you to compile libxayagame in Ubuntu so you can use it in other tutorials and even in our own games. 
 
 ### Install Prerequisites and Dependencies with apt
 
@@ -17,7 +17,10 @@ In this tutorial, we'll compile libxayagame in Ubuntu so that we can use it in o
 
 You can also enter the location of the gtest libraries into `/etc/environment`. 
 
-	sudo -H gedit /etc/environment
+	touch /etc/environment
+	sudo echo "GTEST_CFLAGS=/usr/src/gtest" >> /etc/environment
+	sudo echo "GTEST_LIBS=/usr/src/gtest" >> /etc/environment
+
 
 Copy and paste the following on a new line.
 
