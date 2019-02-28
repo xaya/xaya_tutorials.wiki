@@ -1,6 +1,8 @@
 # Getting Started with xaya-cli
 
-The XAYA Command Line Interface (xaya-cli) program is a command line interface for interacting with the XAYA daemon and XAYA wallets. Much of what can be done in xaya-cli can also be done in the XAYA QT wallet's console. However, there are advantages to using xaya-cli instead of the QT console. As such, much of the XAYA documentation uses xaya-cli.
+The XAYA Command Line Interface (xaya-cli) program is a CLI for interacting with the XAYA daemon and XAYA wallets through JSON-RPC. 
+
+Much of what can be done in xaya-cli can also be done in the XAYA QT wallet's console. However, there are advantages to using xaya-cli instead of the QT console. As such, much of the XAYA documentation uses xaya-cli.
 
 The following is to help you get up to speed on how to use xaya-cli. If you are already comfortable with CLIs, then you can simply run it with the `-?` and `help` parameters to get the information you need and skip this tutorial. 
 
@@ -8,27 +10,29 @@ This tutorial is designed as a relaxing walk through that you can follow along w
 
 # Additional Documentation from Bitcoin
 
-Much of what you will need to know about commands is already documented in [Bitcoin documentation](https://bitcoin.org/en/developer-reference). This tutorial is not a substitute for upstream documentation. 
+Much of what you will need to know about commands and JSON-RPC methods is already documented in [Bitcoin documentation](https://bitcoin.org/en/developer-reference). This tutorial is not a substitute for upstream documentation. 
 
 # Getting Ready...
 
-If you haven't already, [download the XAYA QT wallet software here](https://github.com/xaya/xaya/releases) and extract the contents of the ZIP file. On Windows, you'll have the following files:
+If you haven't already, [download the XAYA QT wallet software here](https://github.com/xaya/xaya/releases) and extract the contents of the ZIP file. 
 
-- xaya-cli.exe
-- xaya-hash.exe
-- xaya-qt.exe
-- xaya-tx.exe
-- xayad.exe
+- xaya-cli
+- xaya-hash
+- xaya-qt
+- xaya-tx
+- xayad
 
-On Linux you'll have executable binaries. You'll need to CHMOD them to make them executable. 
+On Linux you'll need to chmod +x them to make them executable. 
+
+# Start Your Wallet or xayad
 
 You don't need to run the XAYA QT wallet to use xaya-cli. It will work with the XAYA Electron wallet. Our examples here will use the XAYA Electron wallet. If you wish to use the XAYA QT wallet, you must run it with the `-server=1` option as it does not run as a server by default. 
 
 	xaya-qt -server=1
 
-> For more information about flags, see [Startup Flags in Prerequisites](Prerequisites#startup-flags) and [Daemon Flags](Daemon-Flags).
+> For more information about flags, see [Running xayad for Games here](Running-xayad-for-Games) and [Daemon Flags](Daemon-Flags).
 
-On the other hand, the Electron wallet does run as a server by default. It's pre-configured to work with games. If you've not already got the Electron wallet running, start it up. 
+On the other hand, the Electron wallet does run as a server by default. It's pre-configured to work with games. If you've not already got the Electron wallet running, start it up. If you're running xayad, start it as described in [Running Naked](Running-xayad-for-Games#running-naked).
 
 # Let's Get Started!
 
@@ -74,13 +78,15 @@ The options are for xaya-cli. It passes those options on to the XAYA daemon. Som
 
 Commands are the meat and potatoes. You can get a complete list of commands in the QT console by typing "help", or you can get them via xaya-cli into a text file for easy reference as shown below:
 
-	xaya-cli help >command-help.txt
+	xaya-cli help >xaya-cli-command-help.txt
 
-That will create a "command-help.txt" file in the same folder as the xaya-cli program.
+That will create a "xaya-cli-command-help.txt" file in the same folder as the xaya-cli program.
 
 Commands "do things". Where options "tell us where to go" to get things done, the commands say what should be done once we get there. 
 
-Commands can put data onto the blockchain, get data from the blockchain, manage wallets, and much more. Skim through the command-help.txt file to get a feel for the kinds of commands that are available to you. 
+Commands can put data onto the blockchain, get data from the blockchain, manage wallets, and much more. Skim through the xaya-cli-command-help.txt file to get a feel for the kinds of commands that are available to you. 
+
+Also consult [XAYA RPC Methods](XAYA-RPC-Methods) for XAYA-specific RPC methods.
 
 For more in-depth information, run the following where "&lt;command name&gt;" is the name of the command that you want more information on:
 
@@ -94,7 +100,7 @@ You can also check the [Bitcoin documentation](https://bitcoin.org/en/developer-
 
 ## Continuing on...
 
-Whether or not you need options will in part depend upon the wallet software that you are running (Electron vs. QT) and any starting parameters that were passed to the wallet software when it started up, or any parameters that were passed to the wallet from inside the xaya.conf file in the [data directory](Data-Directory). You can find xaya.conf in the data directory here on Windows, Linux, and Mac OS X, respectively:
+Whether or not you need options will in part depend upon what starting parameters were passed to the wallet software when it started up, or any parameters that were passed to the wallet from inside the [xaya.conf](xaya.conf) file in the [data directory](Data-Directory). You can find xaya.conf in the data directory here on Windows, Linux, and Mac OS X, respectively:
 
 	%appdata%\Xaya\xaya.conf
 	~/.xaya/xaya.conf
@@ -179,9 +185,15 @@ The techniques you learned above through examples can be applied more generally.
 Remember to check the [regtestnet tutorial](Regtestnet) to find out how you can experiment in a private blockchain without fear of making a mistake. 
 
 
+## See Also
 
+See more information about [XAYA RPC methods here](XAYA-RPC-Methods). 
 
+See more information about [daemon startup flags for xayad here](daemon-flags).
 
+See more information about [running xayad for games here](Running-xayad-for-Games).
+
+See more information about [xaya.conf here](xaya.conf).
 
 
 

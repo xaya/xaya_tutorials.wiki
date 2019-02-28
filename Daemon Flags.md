@@ -1,14 +1,24 @@
-# Daemon Flags
+# Daemon Startup Flags
 
-For a full list of daemon flags, open a command line or terminal and run:
+For a full list of daemon startup flags, open a command line or terminal and run:
 
 	xayad -?
 
 You can also consult the [Bitcoin documentation here](https://bitcoin.org/en/developer-reference). 
 
-The following documents the most important differences between xayad and bitcoind.
+The following documents the most important differences between daemon startup flags for xayad and bitcoind.
 
-For standard startup flags needed for XAYA, consult [Startup Flags in Prerequisites](Prerequisites#Startup-Flags).
+For standard startup flags needed for XAYA, consult [Running xayad for Games here](Running-xayad-for-Games).
+
+# Where to Use Daemon Flags
+
+Daemon flags are used to start xayad. You can set them:
+
+- In a shortcut to xayad
+- In the [xaya.conf](xaya-conf) file in the [data directory](data-directory)
+- In command line arguments when running xayad
+
+You can also start the XAYA QT wallet or XAYA Electron wallet the same way as above. They will pass the flags to xayad when it starts up. 
 
 # Unique to XAYA
 
@@ -62,5 +72,14 @@ The default in XAYA is "legacy", however the default in Bitcoin is "p2sh-segwit"
 
 Port numbers differ between XAYA and Bitcoin. 
 
+## See Also
+
+See more information about [xaya.conf here](xaya.conf).
+
+See more information about [xaya-cli here](xaya-cli).
+
+See more information about [XAYA RPC methods here](XAYA-RPC-Methods). 
+
+See more information about [Running xayad for Games here](Running-xayad-for-Games).
 
 
