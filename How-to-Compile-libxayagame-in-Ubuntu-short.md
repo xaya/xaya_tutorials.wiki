@@ -4,15 +4,7 @@ In this tutorial, we'll compile libxayagame in Ubuntu so that we can use it in o
 
 # Install Prerequisites and Dependencies with apt
 
-	sudo apt-get install build-essential autoconf-archive cmake-curses-gui libtool pkg-config git libjsoncpp-dev libjsonrpccpp-dev libjsonrpccpp-tools libzmq3-dev libsqlite3-dev liblmdb-dev libgoogle-glog-dev libssl-dev libgtest-dev cmake unzip
-
-# Build / Install gflags
-
-Refer to the official instructions here:
-
-https://github.com/gflags/gflags/blob/master/INSTALL.md
-
-Once you've completed that, return back here and continue. 
+	sudo apt-get install build-essential autoconf-archive libgflags-dev cmake-curses-gui libtool pkg-config git libjsoncpp-dev libjsonrpccpp-dev libjsonrpccpp-tools libzmq3-dev libsqlite3-dev liblmdb-dev libgoogle-glog-dev libssl-dev libgtest-dev cmake unzip
 
 # Build / Install gtest
 
@@ -25,15 +17,6 @@ Once you've completed that, return back here and continue.
 	export GTEST_CFLAGS="/usr/src/gtest"
 	export GTEST_LIBS="/usr/src/gtest"
 
-You can also enter the location of the gtest libraries into `/etc/environment` as well. 
-
-	sudo -H gedit /etc/environment
-
-Copy and paste the following on a new line.
-
-	GTEST_CFLAGS="/usr/src/gtest"
-	GTEST_LIBS="/usr/src/gtest"
-
 # Build / Install protobuf
 
 	cd ~/
@@ -42,9 +25,7 @@ Copy and paste the following on a new line.
 	cd ~/protobuf-cpp-3.7.0-rc-3
 	./configure
 	make
-	make check
 	sudo make install
-	protoc --version
 
 # Build / Install libxayagame
 
