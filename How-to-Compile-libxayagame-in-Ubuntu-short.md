@@ -2,11 +2,11 @@
 
 This will help you to compile libxayagame in Ubuntu so you can use it in other tutorials and even in our own games. 
 
-### Install Prerequisites and Dependencies with apt
+### Install Prerequisites & Dependencies with apt
 
 	sudo apt-get install build-essential autoconf-archive libgflags-dev cmake-curses-gui libtool pkg-config git libjsoncpp-dev libjsonrpccpp-dev libjsonrpccpp-tools libzmq3-dev libsqlite3-dev liblmdb-dev libgoogle-glog-dev libssl-dev libgtest-dev cmake unzip
 
-### Build / Install gtest
+### Build & Install gtest
 
 	cd /usr/src/gtest
 	sudo cmake CMakeLists.txt
@@ -17,7 +17,7 @@ This will help you to compile libxayagame in Ubuntu so you can use it in other t
 	echo 'export GTEST_CFLAGS="/usr/src/gtest"' >> ~/.profile
 	echo 'export GTEST_LIBS="/usr/src/gtest"' >> ~/.profile
 
-### Build / Install protobuf
+### Build & Install protobuf
 
 	cd ~/
 	wget https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0-rc.3/protobuf-cpp-3.7.0-rc-3.zip
@@ -27,7 +27,7 @@ This will help you to compile libxayagame in Ubuntu so you can use it in other t
 	make
 	sudo make install
 
-### Build / Install libxayagame
+### Build & Install libxayagame
 
 	cd ~/
 	git clone https://github.com/xaya/libxayagame.git
