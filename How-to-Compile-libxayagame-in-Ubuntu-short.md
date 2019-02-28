@@ -21,12 +21,6 @@ You can also enter the location of the gtest libraries into `/etc/environment`.
 	sudo echo "GTEST_CFLAGS=/usr/src/gtest" >> /etc/environment
 	sudo echo "GTEST_LIBS=/usr/src/gtest" >> /etc/environment
 
-
-Copy and paste the following on a new line.
-
-	GTEST_CFLAGS="/usr/src/gtest"
-	GTEST_LIBS="/usr/src/gtest"
-
 ### Build / Install protobuf
 
 	cd ~/
