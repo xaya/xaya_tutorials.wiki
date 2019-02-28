@@ -1,6 +1,6 @@
 # How to Compile libxayagame in Ubuntu 18.04
 
-This will help you to compile libxayagame in Ubuntu so you can use it in other tutorials and even in our own games. 
+This will help you to compile libxayagame in Ubuntu so you can use it in other tutorials and even in your own games. 
 
 ### Install Prerequisites & Dependencies with apt
 
