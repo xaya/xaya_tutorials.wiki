@@ -22,13 +22,10 @@ Once you've completed that, return back here and continue.
 	sudo cmake CMakeLists.txt
 	sudo make -j2
 	sudo cp *.a /usr/lib
-
-When you compile libxayagame, it must know where to look for gtest. 
-	
 	export GTEST_CFLAGS="/usr/src/gtest"
 	export GTEST_LIBS="/usr/src/gtest"
 
-You can also enter the location of the gtest libraries into `/etc/environment`. 
+You can also enter the location of the gtest libraries into `/etc/environment` as well. 
 
 	sudo -H gedit /etc/environment
 
