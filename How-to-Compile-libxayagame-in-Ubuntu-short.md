@@ -17,7 +17,7 @@ This will help you to compile libxayagame in Ubuntu so you can use it in other t
 
 You can also enter the location of the gtest libraries into `/etc/environment`. 
 
-	touch /etc/environment
+	sudo touch /etc/environment
 	sudo echo "GTEST_CFLAGS=/usr/src/gtest" >> /etc/environment
 	sudo echo "GTEST_LIBS=/usr/src/gtest" >> /etc/environment
 
