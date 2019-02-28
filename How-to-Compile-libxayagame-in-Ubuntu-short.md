@@ -8,8 +8,6 @@ In this tutorial, we'll compile libxayagame in Ubuntu so that we can use it in o
 
 # Build / Install gtest
 
-	sudo apt-get install libgtest-dev
-	sudo apt-get install cmake 
 	cd /usr/src/gtest
 	sudo cmake CMakeLists.txt
 	sudo make -j2
