@@ -22,8 +22,6 @@ Once you've completed that, return back here and continue.
 	sudo cmake CMakeLists.txt
 	sudo make -j2
 	sudo cp *.a /usr/lib
-	export GTEST_CFLAGS="/usr/src/gtest"
-	export GTEST_LIBS="/usr/src/gtest"
 
 When you compile libxayagame, it must know where to look for gtest. 
 	
