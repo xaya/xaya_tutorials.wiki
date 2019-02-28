@@ -25,6 +25,7 @@
 
 * [libxayagame Component Relationships](libxayagame-Component-Relationships)
 * [How to Compile libxayagame in Ubuntu](How-to-Compile-libxayagame-in-Ubuntu-short)
+* [How to Compile libxayagame in Windows](How-to-Compile-libxayagame-in-Windows)
 
 #### Tutorials
 
