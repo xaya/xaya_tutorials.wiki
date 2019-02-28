@@ -55,7 +55,7 @@ Copy and paste the following on a new line.
 
 	cd ~/
 	git clone https://github.com/xaya/libxayagame.git
-	cd /libxayagame	
+	cd ~/libxayagame	
 	./autogen.sh
 	./configure
 	make
