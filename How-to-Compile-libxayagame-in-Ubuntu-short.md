@@ -1,5 +1,7 @@
 # How to Compile libxayagame in Ubuntu 18.04
 
+In this tutorial, we'll compile libxayagame in Ubuntu so that we can use it in other tutorials and even in our own games. 
+
 # Install Prerequisites and Dependencies with apt
 
 	sudo apt-get install build-essential autoconf-archive cmake-curses-gui libtool pkg-config git libjsoncpp-dev libjsonrpccpp-dev libjsonrpccpp-tools libzmq3-dev libsqlite3-dev liblmdb-dev libgoogle-glog-dev libssl-dev libgtest-dev cmake unzip
@@ -14,6 +16,8 @@ Once you've completed that, return back here and continue.
 
 # Build / Install gtest
 
+	sudo apt-get install libgtest-dev
+	sudo apt-get install cmake 
 	cd /usr/src/gtest
 	sudo cmake CMakeLists.txt
 	sudo make -j2
@@ -21,20 +25,26 @@ Once you've completed that, return back here and continue.
 	export GTEST_CFLAGS="/usr/src/gtest"
 	export GTEST_LIBS="/usr/src/gtest"
 
-Save the file and exit. 
+When you compile libxayagame, it must know where to look for gtest. 
+	
+	export GTEST_CFLAGS="/usr/src/gtest"
+	export GTEST_LIBS="/usr/src/gtest"
 
-Note: Installing gtest also installs gmock. 
+You can also enter the location of the gtest libraries into `/etc/environment`. 
+
+	sudo -H gedit /etc/environment
+
+Copy and paste the following on a new line.
+
+	GTEST_CFLAGS="/usr/src/gtest"
+	GTEST_LIBS="/usr/src/gtest"
 
 # Build / Install protobuf
 
-cd ~/
-
-wget https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0-rc.3/protobuf-cpp-3.7.0-rc-3.zip
-
-unzip protobuf-cpp-3.7.0-rc-3.zip
-
-
-	cd /protobuf-cpp-3.7.0-rc-3
+	cd ~/
+	wget https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0-rc.3/protobuf-cpp-3.7.0-rc-3.zip
+	unzip protobuf-cpp-3.7.0-rc-3.zip
+	cd ~/protobuf-cpp-3.7.0-rc-3
 	./configure
 	make
 	make check
@@ -43,13 +53,13 @@ unzip protobuf-cpp-3.7.0-rc-3.zip
 
 # Build / Install libxayagame
 
-cd ~/
+	cd ~/
 	git clone https://github.com/xaya/libxayagame.git
 	cd /libxayagame	
 	./autogen.sh
-./configure
-make
-sudo make install
+	./configure
+	make
+	sudo make install
 
 
 # CONGRATULATIONS! 
