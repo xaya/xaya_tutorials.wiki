@@ -12,14 +12,8 @@ This will help you to compile libxayagame in Ubuntu so you can use it in other t
 	sudo cmake CMakeLists.txt
 	sudo make -j2
 	sudo cp *.a /usr/lib
-	export GTEST_CFLAGS="/usr/src/gtest"
-	export GTEST_LIBS="/usr/src/gtest"
-
-You can also enter the location of the gtest libraries into `/etc/environment`. 
-
-	sudo touch /etc/environment
-	sudo echo "GTEST_CFLAGS=/usr/src/gtest" >> /etc/environment
-	sudo echo "GTEST_LIBS=/usr/src/gtest" >> /etc/environment
+	echo 'export GTEST_CFLAGS="/usr/src/gtest"' >> ~/.profile
+	echo 'export GTEST_LIBS="/usr/src/gtest"' >> ~/.profile
 
 ### Build / Install protobuf
 
