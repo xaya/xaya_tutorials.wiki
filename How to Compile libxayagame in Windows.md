@@ -8,13 +8,13 @@ Download MSYS2 x86_64 (https://www.msys2.org/) from this link:
 
 http://repo.msys2.org/distrib/x86_64/msys2-x86_64-20180531.exe
 
-Install into default path `C:/msys64` then run MSYS2 MinGW 64-bit (**NOT** the 32-bit version) from your Start menu.
+Install into default path `C:/msys64` then run MSYS2 MingGW 64-bit (**NOT** the 32-bit version) from your Start menu.
 
 Update with pacman as follows.
 
 	pacman -Syuu
 
-Click the X in the upper-right corner to close the terminal and restart MSYS2 MinGW 64-bit again. 
+Click the X in the upper-right corner to close the terminal and restart MSYS2 MingGW 64-bit again. 
 
 ## Build & Install libxayagame
 
@@ -30,7 +30,7 @@ Congratulations! You've just built your own GSP using libxayagame. You can now p
 
 ## Update libxayagame
 
-We update libxayagame periodically. If you wish to update your build, enter the following into the same MSYS2 MinGW 64-bit terminal that you used above. 
+We update libxayagame periodically. If you wish to update your build, enter the following into the same MSYS2 MingGW 64-bit terminal that you used above. 
 
 	cd ~/libxayagame
 	git pull
