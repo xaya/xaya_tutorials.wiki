@@ -22,7 +22,7 @@ You can run xayad without specifying any rpcuser, rpcpassword or wallet, in whic
 
 	xaya-cli <command>
 
-To run xayad very simple for xaya-cli and not specify any rpcuser, rpcpassword or wallet in xaya.conf, and wish to run xayad like so:
+To run xayad very simple for xaya-cli and not specify any rpcuser, rpcpassword or wallet in xaya.conf, run xayad like so:
 
 	xayad -server=1 -rpcallowip=127.0.0.1 -zmqpubhashtx=tcp://127.0.0.1:28332 -zmqpubhashblock=tcp://127.0.0.1:28332 -zmqpubrawblock=tcp://127.0.0.1:28332 -zmqpubrawtx=tcp://127.0.0.1:28332 -zmqpubgameblocks=tcp://127.0.0.1:28332
 
