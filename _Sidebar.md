@@ -18,8 +18,9 @@
 
 ### Tools
 
-* [Getting Started with Regtestnet](Regtestnet)
-* [Getting Started with xaya-cli](xaya-cli)
+* [xayad](Running-xayad-for-Games)
+* [xaya-cli](xaya-cli)
+* [Regtest](Regtestnet)
 
 ### libxayagame
 

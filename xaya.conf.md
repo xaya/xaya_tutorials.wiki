@@ -14,7 +14,7 @@ Use them as described in that help or as described in the example xaya.conf file
 
 The majority of flags are identical to those used in Bitcoin and Namecoin. However, there are flags that are unique to XAYA. 
 
-See the [Daemon Flags document](Daemon-Flags) for a list of differences. 
+See the [Daemon Flags document](Daemon-Flags) for a list of differences, e.g. name_register, name_update, etc. 
 
 ## See Also
 

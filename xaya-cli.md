@@ -34,9 +34,9 @@ Here we'll run xayad instead of one of the wallet software packages. Run it with
 
 # Let's Get Started!
 
-Open a console (command prompt in Windows or terminal in Linux) and navigate to xaya-cli folder. 
+Open a console (command prompt in Windows or terminal in Linux) and navigate to the xaya-cli folder. 
 
-You can get help for xaya-cli with this command:
+You can get help for xaya-cli options with this command:
 
 	xaya-cli -?
 
@@ -46,7 +46,7 @@ At the top of the help you'll see some usage cases. Here we'll only examine the 
 
 > xaya-cli [options] &lt;command&gt; [params]
 
-The `[options]` are from the help that you just viewed. For many operations we don't need to specify any options and can simply send a command with parameters. Here are some examples. They are all are perfectly safe to use, so feel free to try them right now.
+The `[options]` are from the help that you just viewed. (The list of commands is available from the XAYA QT or Electron wallet console by typing "help".) For many commands we don't need to specify any options and can simply send a command with parameters. Here are some examples. They are all are perfectly safe to use, so feel free to try them right now.
 
 	xaya-cli getblockcount
 	xaya-cli getdifficulty
@@ -62,11 +62,11 @@ The `[options]` are from the help that you just viewed. For many operations we d
 
 As above, these are safe commands and you won't do any damage by using them. We'll warn you for commands that have real consequences. 
 
-To interact with XAYA with zero fear, you can run regtestnet. See the [Getting Started with Regtestnet](Regtestnet) tutorial for information about that. For now, we return back to the real world mainnet. 
+To interact with XAYA with zero fear, you can run regtest. See the [Regtestnet](Regtestnet) tutorial for information about that. For now, we return back to the real world mainnet. 
 
 ## Options vs. Commands
 
-The options are for xaya-cli. It passes those options on to the XAYA daemon. Some of the options that you will be more likely to need are:
+The options we saw above are for xaya-cli. It passes those options on to the XAYA daemon. Some of the options that you will need most include:
 
 - -testnet
 - -regtest
@@ -74,9 +74,9 @@ The options are for xaya-cli. It passes those options on to the XAYA daemon. Som
 - -rpcuser=&lt;user&gt;
 - -rpcpassword=&lt;pw&gt;
 
-Commands are JSON-RPC methods defined in xayad. You can get a complete list of commands from xayad into a text file for easy reference as shown below:
+### Commands
 
-	xayad help >xayad-help.txt
+Commands are JSON-RPC methods defined in xayad. You can get a complete list of commands from the console in either the XAYA QT or Electron wallet by typing "help". 
 
 Commands "do things".
 
@@ -84,7 +84,7 @@ Commands can put data onto the blockchain, get data from the blockchain, manage 
 
 Also consult [XAYA RPC Methods](XAYA-RPC-Methods) for XAYA-specific RPC methods.
 
-For more in-depth information on specific methods, **you must use the XAYA QT wallet console**. Run "help &lt;command name&gt;". So, for example, if you want information about creating new addresses, use this:
+For more in-depth information on specific methods, **you must use the XAYA QT or Electron wallet console**. Run "help &lt;command name&gt;". So, for example, if you want information about creating new addresses, use this:
 
 	help getnewaddress
 
@@ -92,7 +92,7 @@ You can also check the [Bitcoin documentation](https://bitcoin.org/en/developer-
 
 ## Continuing on...
 
-Whether or not you need options will in part depend upon what starting parameters were passed to the wallet software when it started up, or any parameters that were passed to the wallet from inside the [xaya.conf](xaya.conf) file in the [data directory](Data-Directory). You can find xaya.conf in the data directory here on Windows, Linux, and Mac OS X, respectively:
+Whether or not you need options depends upon what starting options were passed to the wallet software when it started up, or any options that were set inside the [xaya.conf](xaya.conf) file in the [data directory](Data-Directory). You can find xaya.conf in the data directory here on Windows, Linux, and Mac OS X, respectively:
 
 	%appdata%\Xaya\xaya.conf
 	~/.xaya/xaya.conf
@@ -100,8 +100,7 @@ Whether or not you need options will in part depend upon what starting parameter
 
 ## Dealing with Wallets
 
-When working with real wallets, such as the Electron game wallet, we must specify which wallet to use with the `-rpcwallet=<walletname>` flag. 
-
+When working with real wallets, such as the Electron game wallet, we must specify which wallet to use with the `-rpcwallet=<walletname>` option. 
 
 To load a wallet.dat file, specify which one similar to any of the following commands. 
 
@@ -148,7 +147,7 @@ The command will run and then return an address, e.g. "CXTdDBYrZEmSHWrsq8hFv5R78
 
 You can now load your Electron wallet and verify that the address is in there. Check the Receive tab and scroll down. Addresses are listed alphabetically by label. (You'll need to shut down xayad, start Electron, check, close Electron, then run xayad as above if you decide to check and then continue on in this tutorial.)
 
-Any cryptocurrency will let you do that as it's very basic. However, there are methods that you won't find in any other cryptocurrencies, other than perhaps Namecoin and Huntercoin. But even those don't have all the options you have in XAYA. 
+Any cryptocurrency will let you do that; it's very basic. However, there are methods that you won't find in any other cryptocurrencies, other than perhaps some in Namecoin and Huntercoin. But even those don't have all the options you have in XAYA. 
 
 ## Registering a Name
 
@@ -158,7 +157,7 @@ If your or your user don't already have a name, you can register one for them. F
 
 	xaya-cli -rpcwallet=game.dat name_register "p/Bugs Bunny" "{}"
 
-The arguments are:
+The parameters are:
 
 - Name: "p/Bugs Bunny"
 - Value: "{}"
@@ -169,7 +168,7 @@ The value must be valid JSON. In this case we simply send an empty value. There'
 
 The return value for that command was "1e57a1136711e008f5046025613c1835515eb7adf175a15bab8a52b3eec28e5f". You can verify this on the XAYA blockchain by using xaya-cli, or you can check the XAYA blockchain explorer [here](https://explorer.xaya.io/tx/1e57a1136711e008f5046025613c1835515eb7adf175a15bab8a52b3eec28e5f).
 
-As mentioned above, you can get more help on the `name_register` operation with `help name_register` in the QT console.
+As mentioned above, you can get more help on the `name_register` operation with `help name_register` in the QT or Electron console.
 
 ## List your names
 
