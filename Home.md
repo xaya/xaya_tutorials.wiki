@@ -2,7 +2,7 @@
 
 XAYA provides a convenient solution for developers to put their games up to 100% on the blockchain. The following materials can help you get started quickly. 
 
-The XAYA blockchain (daemon) is a decentralised data store. There are 3 main components to a XAYA application or game.
+The XAYA blockchain is a decentralised data store. There are 3 main components to a XAYA application or game.
 
 1. XAYA daemon
 2. Game state processor
