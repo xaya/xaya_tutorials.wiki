@@ -511,25 +511,13 @@ Our Hello World needs libxayagame to work. For that, we must compile libxayagame
 
 Once that's done we can compile Hello World.
 
-# MSYS2
-
-In this tutorial we are using MSYS2 (64-bit) to compile libxayagame and Hello World. 
-
-You can use other tools if you wish. If you don't already have it, download MSYS2 x86_64 (https://www.msys2.org/) from this link: 
-
-http://repo.msys2.org/distrib/x86_64/msys2-x86_64-20180531.exe
-
 ## Compiling libxayagame
 
 There are separate tutorials to show you how to compile libxayagame. They have all the scripts and instructions needed. 
 
 **ON WINDOWS:** Finish the [How to Compile libxayagame](How-to-Compile-libxayagame) tutorial then return back here. If all goes well, you can complete that tutorial in a few minutes as it is very short. 
 
-**ON LINUX OR MAC OS X:** Consult the [libxayagame repository here](https://github.com/xaya/libxayagame) for how to build libxayagame. You basically just run:
-
-	./autogen.sh && ./configure && make && sudo make install
-
-Make sure to pay attention to the dependencies listed in the libxayagame repository listed in [Prerequisites](https://github.com/xaya/libxayagame#prerequisites).
+**ON LINUX OR MAC OS X:** Consult the [How to Compile libxayagame in Ubuntu document](How-to-Compile-libxayagame-in-Ubuntu-short) for how to build libxayagame. 
 
 ## Compiling Hello World
 
@@ -537,7 +525,7 @@ Now that you have libxayagame built and available, let's compile Hello World.
 
 ### Compiling Hello World on Windows
 
-1. Open up MSYS2
+1. Open up an MSYS2 MingGW 64-bit terminal
 1. Create a new folder for Hello World:
 
 	C:\msys64\home\<username>\hello world\
@@ -580,8 +568,6 @@ If you get an error running build.sh, in your terminal run the following 2 comma
 
 That will build the hello executable file for you. 
 
-(The error is due to the shell being mapped to dash instead of bash. It throws an error on some systems.)
-
 ##  Copy Dependencies
 
 **If you're on Windows**, our Hello World executable file, hello, won't run quite yet. libxayagame is built into it, but libxayagame has many dependencies. 
@@ -590,55 +576,11 @@ That will build the hello executable file for you.
 
 ### Copy Dependencies on Windows
 
-In a file explorer, navigate to the folder with the dependencies that we need to run hello:
+libxayagame has a long list of dependencies. See [List of Dependencies for libxayagame in Windows](List-of-Dependencies-for-libxayagame-in-Windows) for those. 
 
-	C:\msys64\mingw64\bin
+You can also find them in the "Required dependencies.txt" file. For the sake of expediency, you can run the "copy-dependencies.bat" batch file from a Windows command prompt in the Hello World build folder to copy them quickly. 
 
-In there we must copy the following files into the same folder as the new Hello World executable. These are also listed in the "Required dependencies.txt" file. For the sake of expediency, you can run the "copy-dependencies.bat" batch file from a Windows command prompt in the Hello World build folder to do it quickly.  
-
-1. libbrotlicommon.dll
-1. libbrotlidec.dll
-1. libcrypto-1_1-x64.dll
-1. libcurl-4.dll
-1. libffi-6.dll
-1. libgcc_s_seh-1.dll
-1. libgflags.dll
-1. libgflags_nothreads.dll
-1. libglog.dll
-1. libgmp-10.dll
-1. libgnutls-30.dll
-1. libgtest.dll
-1. libgtest_main.dll
-1. libhogweed-4.dll
-1. libiconv-2.dll
-1. libidn2-0.dll
-1. libintl-8.dll
-1. libjsoncpp-20.dll
-1. libjsonrpccpp-client.dll
-1. libjsonrpccpp-common.dll
-1. libjsonrpccpp-server.dll
-1. libjsonrpccpp-stub.dll
-1. liblmdb.dll
-1. libmicrohttpd-12.dll
-1. libnettle-6.dll
-1. libnghttp2-14.dll
-1. libp11-kit-0.dll
-1. libprotobuf-lite.dll
-1. libprotobuf.dll
-1. libprotoc.dll
-1. libpsl-5.dll
-1. libsodium-23.dll
-1. libsqlite3-0.dll
-1. libssh2-1.dll
-1. libssl-1_1-x64.dll
-1. libstdc++-6.dll
-1. libtasn1-6.dll
-1. libunistring-2.dll
-1. libwinpthread-1.dll
-1. libzmq.dll
-1. zlib1.dll
-
-With those files copied, all our dependencies are covered, and we can run Hello World.
+With the dependencies copied you can now run Hello World.
 
 # Run Hello World
 

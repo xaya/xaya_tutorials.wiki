@@ -64,11 +64,8 @@ Once those moves have been mined into a block, the black box magic of the XAYA d
 
 The front end is also responsible for starting and stopping the GSP. 
 
+# Compiling libxayagame
 
-
-
-
-
-
+If you want to compile libxayagame, see the [How to Compile libxayagame on **Windows**](How-to-Compile-libxayagame) document or the [How to Compile libxayagame in **Ubuntu**](How-to-Compile-libxayagame-in-Ubuntu-short) document.
 
 
