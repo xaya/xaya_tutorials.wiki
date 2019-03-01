@@ -4,8 +4,8 @@
 
 While this is long, it is thorough and you will learn many core concepts:
 
-1. Starting xayad with the proper flags
-1. Starting your game daemon with the proper flags
+1. Starting xayad with the proper options
+1. Starting your game daemon with the proper options
 1. Working with daemons (xayad and libxayagame)
 1. Calling libxayagame
 1. Getting a game state
@@ -19,7 +19,7 @@ In this tutorial we're going to build a Hello World console application in C++ f
 1. Compile libxayagame so that we can include it in our executable
 1. Compile our Hello World game with libxayagame
 1. Sort out the extra dependency files that we need
-1. Start xayad and Hello World with the proper flags
+1. Start xayad and Hello World with the proper options
 1. Check the game state
 1. Make a move and say hello!
 
@@ -58,7 +58,7 @@ Open up your text editor and create a helloworld.cpp file. Next, add in these in
 
 "xayagame/defaultmain.hpp" adds in libxayagame. This is the core daemon that processes game states for you. 
 
-The "gflags/gflags.h" and "glog/logging.h" includes are for command line flag processing and the Google logging module. You can find them [here](https://github.com/gflags/gflags) and [here](https://github.com/google/glog), respectively. Don't get hung up on these though. They're just libraries that we'll be using to make our lives easier.
+The "gflags/gflags.h" and "glog/logging.h" includes are for command line option processing and the Google logging module. You can find them [here](https://github.com/gflags/gflags) and [here](https://github.com/google/glog), respectively. Don't get hung up on these though. They're just libraries that we'll be using to make our lives easier.
 
 We've chosen to use JSON RPC, and "json/json.h" gives us that.
 
@@ -76,7 +76,7 @@ Now we can add code to our anonymous namespace.
 
 # Define Connection Variables
 
-Hello World will run as a daemon, and in order for us to connect to our Hello World daemon, we need several flags. We'll pass these flags to the daemon as command line arguments when we run it. 
+Hello World will run as a daemon, and in order for us to connect to our Hello World daemon, we need several options. We'll pass these options to the daemon as command line arguments when we run it. 
 
 - xaya_rpc_url: URL at which Xaya Core's JSON-RPC interface is available
 - game_rpc_port: The port at which the game daemon's JSON-RPC server will be start (if non-zero). 
@@ -460,7 +460,7 @@ config.DataDirectory = FLAGS_datadir;
 
 ### RPC Server Type
 
-**NOTE:** The configuration requires an RPC server type but we didn't have a flag set for it. It is set as follows. 
+**NOTE:** The configuration requires an RPC server type but we didn't have an option set for it. It is set as follows. 
 	
 ```c++
 config.GameRpcServer = xaya::RpcServerType::HTTP;
@@ -484,7 +484,7 @@ We need 3 things to start libxayagame:
 1. A game name
 1. Game logic
 
-We created the **daemon configuration** through the command line arguments that we parsed into flags above in [Wire Up and Set a Daemon Configuration](#wire-up-and-set-a-daemon-configuration). 
+We created the **daemon configuration** through the command line options that we parsed into flags above in [Wire Up and Set a Daemon Configuration](#wire-up-and-set-a-daemon-configuration). 
 
 Our game name is **"helloworld"**.
 
@@ -594,9 +594,9 @@ We're going to need 3 command prompts or terminals.
 
 Open them up when they are required and navigate to the appropriate paths. 
 
-## Run xayad with Proper Flags
+## Run xayad with Proper Options
 
-To run xayad properly configured for games like our Hello World game, run it with the following flags. 
+To run xayad properly configured for games like our Hello World game, run it with the following options. 
 
 - -rpcuser=user
 - -rpcpassword=password
@@ -625,9 +625,9 @@ xayad will immediately begin scrolling information and adding more as blocks com
 
 We'll see other output from our Hello World game (technically, its from libxayagame) below when we get the current game state with curl. 
 
-## Hello World Needs Proper Flags
+## Hello World Needs Proper Options/Flags
 
-Our Hello World daemon needs several parameters to be set. Recall from [Set Flags](#set-flags) above that we have 5 flags that we set:
+Our Hello World daemon needs several options/flags to be set. Recall from [Set Flags](#set-flags) above that we have 5 flags that we set:
 
 - xaya_rpc_url
 - game_rpc_port
@@ -635,7 +635,7 @@ Our Hello World daemon needs several parameters to be set. Recall from [Set Flag
 - storage_type
 - datadir
 
-We set the `enable_pruning` flag independently of any command line arguments. So, we must pass in the other 4 when we run Hello World. 
+We set the `enable_pruning` option independently of any command line options. So, we must pass in the other 4 when we run Hello World. 
 
 The value for our `xaya_rpc_url` **depends upon how we started xayad**. It takes this form:
 
@@ -669,7 +669,7 @@ We don't need to set a data directory if we're not using SQLite or lmdb, but let
 
 	hello --xaya_rpc_url="http://user:password@127.0.0.1:8396" --game_rpc_port=29050 --storage_type=memory --datadir=/tmp/xayagame
 
-Our flags to run hello are complete. 
+Our options/flags to run hello are complete. 
 
 ## Running Hello World
 
@@ -691,7 +691,7 @@ Or on Windows like this:
 
 Real games run on mainnet. You should use this to see actual, real-world results. 
 
-Running on mainnet will look like this (these are the flags we created above):
+Running on mainnet will look like this (these are the options we created above):
 
 	./hello --xaya_rpc_url="http://user:password@localhost:8396" --game_rpc_port=29050  --storage_type=memory --datadir=/tmp/xayagame
 
@@ -728,9 +728,9 @@ Our next tasks are to check the state of the game with curl and make a move with
 
 If you're not getting any results, it is likely that you do not have xayad running. 
 
-See the [First Steps tutorial](https://github.com/xaya/xaya_tutorials/wiki/First-steps) and [Startup Flags in Prerequisites](https://github.com/xaya/xaya_tutorials/wiki/Prerequisites#Startup-Flags) for information on how to run xayad properly. 
+See the [First Steps tutorial](First-steps) and [Running xayad for Games](Running-xayad-for-games) for information on how to run xayad properly. 
 
-Alternatively, you can run the XAYA Electron wallet as it is preconfigured to run with all the proper flags set for games, such as our Hello World example. 
+Alternatively, you can run the XAYA Electron wallet as it is preconfigured to run with all the proper options set for games, such as our Hello World example. 
 
 # A Quick Note About Front Ends
 
@@ -922,7 +922,7 @@ We wrote a Hello World game on the XAYA platform and learned about a lot of diff
 
 We then created a main method where we:
 
-1. Processed command line flags
+1. Processed command line options into flags (gflags)
 1. Did some error checking
 1. Started libxayagame with `const int res = xaya::DefaultMain (config, "helloworld", logic);`
 

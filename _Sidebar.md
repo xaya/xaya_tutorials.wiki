@@ -59,7 +59,7 @@
 
 * [Get a Wallet](get-a-wallet)
 * [XAYA Electron wallet help](Electron-Help)
-* [Daemon Startup Flags](Daemon-Flags)
+* [Daemon Options](Daemon-Options)
 
 ### Miscellaneous
 

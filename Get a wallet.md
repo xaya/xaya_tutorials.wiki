@@ -11,7 +11,7 @@ When you first run them, they need to download and sync the blockchain. This can
 
 ## About the Electron Wallet
 
-The XAYA Electron wallet is designed for gaming. Out-of-the-box it comes preconfigured for games with all the proper flags. This is the easiest option.
+The XAYA Electron wallet is designed for gaming. Out-of-the-box it comes preconfigured for games with all the proper options. This is the easiest option.
 
 Further, the Electron wallet contains 2 distinct wallets:
 

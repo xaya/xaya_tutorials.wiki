@@ -7,7 +7,7 @@ The data directory is where XAYA stores data. Some of that includes:
 - The .cookie file
 - The xaya.conf file
 
-This [Bitcoin documentation](Daemon-Flags) is substantially the same as it is for XAYA. 
+This [Bitcoin documentation](Daemon-Options) is substantially the same as it is for XAYA. 
 
 The following details where wallets are found, which are all inside the data directory, or "datadir" as it is commonly called. 
 

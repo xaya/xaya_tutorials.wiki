@@ -52,7 +52,7 @@ To use regtestnet, you'll need to download the XAYA QT wallet and xaya-cli. If y
 
 Open a command prompt or terminal and navigate to the folder where you extracted the QT files.
 
-Next, run the QT wallet with the `-regtest` and `server=1` flags as shown below. You must use the `-server=1` flag in order to use xaya-cli, otherwise you'll get errors from xaya-cli because it cannot connect.
+Next, run the QT wallet with the `-regtest` and `server=1` options as shown below. You must use the `-server=1` option in order to use xaya-cli, otherwise you'll get errors from xaya-cli because it cannot connect.
 
 	xaya-qt -regtest -server=1
 
@@ -92,7 +92,7 @@ They should sync very quickly, however, you may wish to mine a few blocks. See b
 
 # Check Your CHI Balance
 
-Back in your command prompt or terminal, check your balance with the `-regtest` flag and the `getbalance` command:
+Back in your command prompt or terminal, check your balance with the `-regtest` option and the `getbalance` command:
 
 	xaya-cli -regtest getbalance
 

@@ -12,7 +12,7 @@ Here's a [quick tutorial on xaya-cli](xaya-cli) that you may wish to read later.
 
 xayad is the core daemon and where the "work" is done. The QT wallet is just a convenient GUI for it. 
 
-You can run "headless" with xayad. You need only provide the proper flags when you run it. 
+You can run "headless" with xayad. You need only provide the proper options when you run it. 
 
 ## xaya-tx and xaya-hash
 

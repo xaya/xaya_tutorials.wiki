@@ -1,41 +1,41 @@
-# Daemon Startup Flags
+# Daemon Options
 
-For a full list of daemon startup flags, open a command line or terminal and run:
+For a full list of daemon startup options, open a command line or terminal and run:
 
 	xayad -?
 
 You can also consult the [Bitcoin documentation here](https://bitcoin.org/en/developer-reference). 
 
-The following documents the most important differences between daemon startup flags for xayad and bitcoind.
+The following documents the most important differences between daemon startup options for xayad and bitcoind.
 
-For standard startup flags needed for XAYA, consult [Running xayad for Games here](Running-xayad-for-Games).
+For standard startup options needed for XAYA, consult [Running xayad for Games here](Running-xayad-for-Games).
 
-# Where to Use Daemon Flags
+# Where to Use Daemon Options
 
-Daemon flags are used to start xayad. You can set them:
+Daemon options are used to start xayad. You can set them:
 
 - In a shortcut to xayad
 - In the [xaya.conf](xaya-conf) file in the [data directory](data-directory)
 - In command line arguments when running xayad
 
-You can also start the XAYA QT wallet or XAYA Electron wallet the same way as above. They will pass the flags to xayad when it starts up. 
+You can also start the XAYA QT wallet or XAYA Electron wallet the same way as above. They will pass the options to xayad when it starts up. 
 
 # Unique to XAYA
 
-There are several flags and options that are unique to XAYA and xayad.
+There are several options that are unique to XAYA and xayad.
 
 ## Options
 
 -  `-namehistory`: Keep track of the full name history (default: 0)
 
-The namehistory flag allows getting the entire history for a name. However, this increases the database size a little bit. Use the 'name_history <name>` in an RPC or in xaya-cli to get the complete history. 
+The namehistory option allows getting the entire history for a name. However, this increases the database size a little bit. You can then use `name_history <name>` in an RPC or in xaya-cli to get the complete history for that name. 
 
-## ZeroMQ notification options
+## ZeroMQ Notification Options
 
 -  `-trackgame=<game>`: Enable tracking of the listed game for the XAYA game interface
 -   `-zmqpubgameblocks=<address>`: Enable publication of game data for block attach/detach events in `<address>`
 
-## RPC server options
+## RPC Server Options
 
 -  `-maxgameblockattaches=<n>`: Sets the maximum number of attach steps sent for a single `game_sendupdates` request (default: 1000)
 -  `-nameencoding=<enc>`: Sets the default encoding used for names in the RPC interface (default: utf8)

@@ -281,7 +281,7 @@ Had another name been pending at the time, it would have appeared in that list.
 
 This method returns the complete history of a name. It is generally not needed, and requires the blockchain to be specifically organised to use this method (you cannot run this method in a default XAYA wallet installation). 
 
-The XAYA wallet (QT or Electron) or xayad must be run with the `-namehistory` flag set for this RPC method to be used. See [Startup Flags](Prerequisites#startup-flags) and [Daemon Flags](Daemon-Flags) for more information. 
+The XAYA wallet (QT or Electron) or xayad must be run with the `-namehistory` option set for this RPC method to be used. See [Daemon Options](Daemon-Options) for more information. 
 
 
 

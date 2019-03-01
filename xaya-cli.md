@@ -30,7 +30,7 @@ Here we'll run xayad instead of one of the wallet software packages. Run it with
 
 	xayad -server=1
 
-> For more information about flags, see [Running xayad for Games here](Running-xayad-for-Games) and [Daemon Flags](Daemon-Flags).
+> For more information about options, see [Running xayad for Games here](Running-xayad-for-Games) and [Daemon Options](Daemon-Options).
 
 # Let's Get Started!
 
@@ -189,7 +189,7 @@ Remember to check the [regtestnet tutorial](Regtestnet) to find out how you can 
 
 See more information about [XAYA RPC methods here](XAYA-RPC-Methods). 
 
-See more information about [daemon startup flags for xayad here](daemon-flags).
+See more information about [daemon options for xayad here](Daemon-Options).
 
 See more information about [running xayad for games here](Running-xayad-for-Games).
 

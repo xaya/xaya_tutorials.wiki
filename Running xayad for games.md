@@ -1,6 +1,6 @@
 # Running xayad for Games
 
-It's important to set the right flags when you run xayad so that you can communicate with it and so that libxayagame can also communicate with it. 
+It's important to set the right options when you run xayad so that you can communicate with it and so that libxayagame can also communicate with it. 
 
 The short answer is that you should generally run it as follows.
 
@@ -36,7 +36,7 @@ See more information about [xaya-cli here](xaya-cli).
 
 See more information about [XAYA RPC methods here](XAYA-RPC-Methods). 
 
-See more information about [daemon startup flags for xayad here](daemon-flags).
+See more information about [daemon startup options for xayad here](Daemon-Options).
 
 
 
