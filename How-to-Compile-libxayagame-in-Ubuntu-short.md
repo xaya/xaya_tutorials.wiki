@@ -49,7 +49,7 @@ We update libxayagame periodically. If you wish to update your build, enter the 
 	cd ~/libxayagame
 	git pull
 	make clean
-	./autogen
+	./autogen.sh
 	./configure
 	make -j2
 	make install
