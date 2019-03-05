@@ -62,7 +62,23 @@ Keep in mind that **BOTH** those versions of Hello World are for **THE EXACT SAM
 
 You could easily write your own version in Python, Ruby, or any other modern programming language. 
 
-<!-- # Step 3: The Front End
+# Step 6: Mover
+
+Now that you've got some experience with the platform, it's time to look at implementing game logic. Hello World didn't have any significant game logic, but with Mover we have some very simple game logic to examine.
+
+Start with the [Mover Sample Game Overview](Mover). This is a high-level overview to explain the various moving parts and concepts behind Mover. 
+
+Once you've completed that, you can dive into the code. 
+
+Again, we have multiple tutorials for you, depending upon your preferences. 
+
+The [Mover Console Tutorial](Mover-Console-Tutorial) is a C# console application with a code walk-through. Much of what is in the code walk-through you've already seen in Hello World, so those portions you can skip. The main content to focus on is how the game logic is implemented in the 3 callbacks.
+
+The [Mover Sample Game in C# with Unity](Unity-Mover-Tutorial) tutorial is substantially the same as the Mover Console Tutorial, but adds in a front end with Unity. This is closer to a "real world" example of a game. Again, as above, the main content to focus on is how the game logic is implemented in the 3 callbacks. 
+
+Both the Mover console and Mover Unity games are **the exact same game**, just as with Hello World above. You could easily write your own Mover game in Java, Ruby, Python, or any other modern programming language just by porting the code for the callbacks properly and then wiring up libxayagame as described in other documents. 
+
+<!-- # Step 7: The Front End
 
 **STUB - coming soon...**
 
