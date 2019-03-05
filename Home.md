@@ -32,6 +32,36 @@ Read and complete the [**Step 1: xayad** tutorial here](First-steps) before you 
 
 In the [**Step 2: The Game State Processor** tutorial here](The-Game-Processor) we learn about the XAYA Game State Processor (GSP) and its relationship to other components. 
 
+# Step 3: libxayagame
+
+The core of the GSP is libxayagame. It does much of the heavy lifting for blockchain operations, and nicely isolates developers from that complexity so that they can focus on creating their games.
+
+Read [libxayagame Component Relationships](libxayagame-Component-Relationships) for a high-level overview of libxayagame and how it interacts with other components. 
+
+In order to stay up-to-date with the latest improvements and feature additions, it's recommended to compile libxayagame on your own. Using git will keep your libxayagame code fresh with the latest version and compiling is very simple with the provided scripts in the "HOW TO" documents below. 
+
+See [here to compile libxayagame in Windows](How-to-Compile-libxayagame-in-Windows) or [here to compile libxayagame in Ubuntu](How-to-Compile-libxayagame-in-Ubuntu-short).
+
+# Step 4: Run xayad for Games
+
+In Step 1 above we learned about the XAYA daemon, xayad, and how to issue some RPC commands to it. There was quite a bit in there. 
+
+[Running xayad for Games](Running-xayad-for-Games) is very short and well worth the 3 minutes it takes to read to refresh your memory and get a solid grasp on just what the **most important** options are for you to run xayad properly.
+
+If you encounter any errors while trying to run a game or program, the first thing to check is whether or not xayad is running properly. 
+
+# Step 5: Hello World!
+
+Hello World is a simple XAYA game that you can build. Once you've finished, you'll have mastered 90% of everything you need to know to build your own games on the XAYA platform.
+
+[Hello World in C++](Hello-World-C--) is a long, thorough tutorial where you code every line and where every line is explained in detail. 
+
+[Hello World in C#](Hello-World!) is a quicker tutorial that focuses on the bare basics of the XAYA platform. Pre-compiled binaries for libxayagame are included with the sample solution so you can run it immediately, set break points, and dive straight into the code. The tutorial itself includes videos and walks you through all the most important aspects of building a game on the XAYA platform without getting into too much nitty-gritty details. For those details, the code is extensively commented, and you can study those on your own. 
+
+Keep in mind that **BOTH** those versions of Hello World are for **THE EXACT SAME GAME** and if you want to play the game, you can equally use either one. 
+
+You could easily write your own version in Python, Ruby, or any other modern programming language. 
+
 <!-- # Step 3: The Front End
 
 **STUB - coming soon...**

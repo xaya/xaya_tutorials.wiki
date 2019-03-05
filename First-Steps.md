@@ -32,7 +32,7 @@ In this first steps tutorial we'll explain the steps to create your own unique s
 
 To interact with the XAYA blockchain you will need to run a XAYA wallet. There are multiple wallets but in this guide we will use xayad which is the headless daemon with an RPC interface.
 
-If you haven't already, [download one of the Zips](https://github.com/xaya/xaya/releases) then extract the ZIP file. 
+If you haven't already, [download one of the ZIP files](https://github.com/xaya/xaya/releases) then extract it. 
 
 # Run the Daemon (xayad)
 

@@ -157,7 +157,7 @@ This will likely be the most important RPC call for most game developers as it i
 
 ## name_scan
 
-This returns a list of names existing on the XAYA blockchain at the current block height. It takes optional arguments.
+This returns a list of names existing on the XAYA blockchain starting at the "start" name. It takes optional arguments.
 
 - **start**: The name to start scanning at
 - **count**: The number of names to return
