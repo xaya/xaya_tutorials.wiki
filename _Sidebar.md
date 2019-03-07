@@ -60,8 +60,8 @@
 ### RPC Methods
 
 * [XAYA RPC Methods](XAYA-RPC-Methods)
-* [RPC Methods Quick List](XAYA-RPC-Methods-List)
-* [RPC Methods Complete Reference](XAYA-RPC-Methods-Reference)
+	* [Quick List](XAYA-RPC-Methods-List)
+	* [Complete Reference](XAYA-RPC-Methods-Reference)
 
 #### Tutorials
 
