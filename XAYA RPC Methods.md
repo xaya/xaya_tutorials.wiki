@@ -1,6 +1,6 @@
 # XAYA RPC Methods
 
-XAYA has many RPC methods over and above those available in Bitcoin. These are some notable ones that will be valuable to you in building your game. (For an exhaustive list see [here](XAYA-RPC-Methods-List).)
+XAYA has many RPC methods over and above those available in Bitcoin. These are some notable ones that will be valuable to you in building your game. (A [quick list is here](XAYA-RPC-Methods-List). [Complete reference material is here](XAYA-RPC-Methods-Reference).)
 
 - name_list ("name")
 - name_register "name" "value" ("options")
