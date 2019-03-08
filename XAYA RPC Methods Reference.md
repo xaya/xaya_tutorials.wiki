@@ -10,9 +10,9 @@ Type help for an overview of available commands.
 
 For more information on using this console type help-console. -->
 
-## == Blockchain ==
+## == <a id="Blockchain"><a>Blockchain ==
 
-##### getbestblockhash
+##### <a id="getbestblockhash"><a>getbestblockhash
 
 	Returns the hash of the best (tip) block in the longest blockchain.
 
@@ -23,7 +23,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli getbestblockhash 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getbestblockhash", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getblock "blockhash" ( verbosity ) 
+##### <a id="getblock"><a>getblock "blockhash" ( verbosity ) 
 
 	If verbosity is 0, returns a string that is serialized, hex-encoded data for block 'hash'.
 	If verbosity is 1, returns an Object with information about block <hash>.
@@ -76,7 +76,7 @@ For more information on using this console type help-console. -->
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblock", "params": ["00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
 
-##### getblockchaininfo
+##### <a id="getblockchaininfo"><a>getblockchaininfo
 
 	Returns an object containing various state info regarding blockchain processing.
 
@@ -127,7 +127,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli getblockchaininfo 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockchaininfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getblockcount
+##### <a id="getblockcount"><a>getblockcount
 
 	Returns the number of blocks in the longest blockchain.
 
@@ -139,7 +139,7 @@ For more information on using this console type help-console. -->
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockcount", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
 
-##### getblockhash height
+##### <a id="getblockhash"><a>getblockhash height
 
 	Returns hash of block in best-block-chain at height provided.
 
@@ -153,7 +153,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli getblockhash 1000
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockhash", "params": [1000] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getblockheader "hash" ( verbose )
+##### <a id="getblockheader"><a>getblockheader "hash" ( verbose )
 
 	If verbose is false, returns a string that is serialized, hex-encoded data for blockheader 'hash'.
 	If verbose is true, returns an Object with information about blockheader <hash>.
@@ -187,7 +187,7 @@ For more information on using this console type help-console. -->
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockheader", "params": ["00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
 
-##### getblockstats hash\_or\_height ( stats )
+##### <a id="getblockstats"><a>getblockstats hash\_or\_height ( stats )
 
 	Compute per block statistics for a given window. All amounts are in satoshis.
 	It won't work for some heights with pruning.
@@ -246,7 +246,7 @@ For more information on using this console type help-console. -->
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockstats", "params": [1000 '["minfeerate","avgfeerate"]'] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
 
-##### getchaintips
+##### <a id="getchaintips"><a>getchaintips
 
 	Return information about all known tips in the block tree, including the main chain as well as orphaned branches.
 
@@ -277,7 +277,7 @@ For more information on using this console type help-console. -->
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getchaintips", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
 
-##### getchaintxstats ( nblocks blockhash )
+##### <a id="getchaintxstats"><a>getchaintxstats ( nblocks blockhash )
 
 	Compute statistics about the total number and rate of transactions in the chain.
 
@@ -301,7 +301,7 @@ For more information on using this console type help-console. -->
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getchaintxstats", "params": [2016] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
 
-##### getdifficulty
+##### <a id="getdifficulty"><a>getdifficulty
 
 	Returns the proof-of-work difficulty as a multiple of the minimum difficulty.
 
@@ -315,7 +315,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli getdifficulty 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getdifficulty", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getmempoolancestors txid ( verbose )
+##### <a id="getmempoolancestors"><a>getmempoolancestors txid ( verbose )
 
 	If txid is in the mempool, returns all in-mempool ancestors.
 
@@ -367,7 +367,7 @@ For more information on using this console type help-console. -->
 
 
 
-##### getmempooldescendants txid ( verbose )
+##### <a id="getmempooldescendants"><a>getmempooldescendants txid ( verbose )
 
 	If txid is in the mempool, returns all in-mempool descendants.
 
@@ -420,7 +420,7 @@ For more information on using this console type help-console. -->
 
 
 
-##### getmempoolentry txid
+##### <a id="getmempoolentry"><a>getmempoolentry txid
 
 	Returns mempool data for given transaction
 
@@ -461,7 +461,7 @@ For more information on using this console type help-console. -->
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmempoolentry", "params": ["mytxid"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
 
-##### getmempoolinfo
+##### <a id="getmempoolinfo"><a>getmempoolinfo
 
 	Returns details on the active state of the TX memory pool.
 
@@ -481,7 +481,7 @@ For more information on using this console type help-console. -->
 
 
 
-##### getrawmempool ( verbose )
+##### <a id="getrawmempool"><a>getrawmempool ( verbose )
 
 	Returns all transaction ids in memory pool as a json array of string transaction ids.
 
@@ -533,7 +533,7 @@ For more information on using this console type help-console. -->
 
 
 
-##### gettxout "txid" n ( include\_mempool )
+##### <a id="gettxout"><a>gettxout "txid" n ( include\_mempool )
 
 	Returns details about an unspent transaction output.
 
@@ -573,7 +573,7 @@ For more information on using this console type help-console. -->
 
 
 
-##### gettxoutproof ["txid",...] ( blockhash )
+##### <a id="gettxoutproof"><a>gettxoutproof ["txid",...] ( blockhash )
 
 	Returns a hex-encoded proof that "txid" was included in a block.
 
@@ -593,7 +593,7 @@ For more information on using this console type help-console. -->
 	Result:
 	"data"           (string) A string that is a serialized, hex-encoded data for the proof.
 
-##### gettxoutsetinfo
+##### <a id="gettxoutsetinfo"><a>gettxoutsetinfo
 
 	Returns statistics about the unspent transaction output set.
 	Note this call may take some time.
@@ -618,7 +618,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli gettxoutsetinfo 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "gettxoutsetinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### preciousblock "blockhash"
+##### <a id="preciousblock"><a>preciousblock "blockhash"
 
 	Treats a block as if it were received before others with the same work.
 
@@ -635,7 +635,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli preciousblock "blockhash"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "preciousblock", "params": ["blockhash"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### pruneblockchain
+##### <a id="pruneblockchain"><a>pruneblockchain
 
 	Arguments:
 	1. "height"       (numeric, required) The block height to prune up to. May be set to a discrete height, or a unix timestamp
@@ -648,7 +648,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli pruneblockchain 1000
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "pruneblockchain", "params": [1000] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### savemempool
+##### <a id="savemempool"><a>savemempool
 
 	Dumps the mempool to disk. It will fail until the previous dump is fully loaded.
 
@@ -656,7 +656,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli savemempool 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "savemempool", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### scantxoutset <action\> ( <scanobjects\> )
+##### <a id="scantxoutset"><a>scantxoutset <action\> ( <scanobjects\> )
 
 	EXPERIMENTAL warning: this call may be removed or changed in future releases.
 
@@ -703,7 +703,7 @@ For more information on using this console type help-console. -->
 	 "total_amount" : x.xxx,          (numeric) The total amount of all found unspent outputs in CHI
 	]
 
-##### verifychain ( checklevel nblocks )
+##### <a id="verifychain"><a>verifychain ( checklevel nblocks )
 
 	Verifies blockchain database.
 
@@ -718,7 +718,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli verifychain 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "verifychain", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### verifytxoutproof "proof"
+##### <a id="verifytxoutproof"><a>verifytxoutproof "proof"
 
 	Verifies that a proof points to a transaction in a block, returning the transaction it commits to
 	and throwing an RPC error if the block is not in our best chain
@@ -729,9 +729,9 @@ For more information on using this console type help-console. -->
 	Result:
 	["txid"]      (array, strings) The txid(s) which the proof commits to, or empty array if the proof can not be validated.
 
-## == Control ==
+## == <a id="Control"><a>Control ==
 
-##### getmemoryinfo ("mode")
+##### <a id="getmemoryinfo"><a>getmemoryinfo ("mode")
 
 	Returns an object containing information about memory usage.
 	Arguments:
@@ -751,7 +751,7 @@ For more information on using this console type help-console. -->
 	  }
 	}
 
-##### help ( "command" )
+##### <a id="help"><a>help ( "command" )
 
 	List all commands, or get help for a specified command.
 
@@ -761,7 +761,7 @@ For more information on using this console type help-console. -->
 	Result:
 	"text"     (string) The help text
 
-##### logging ( <include\> <exclude\> )
+##### <a id="logging"><a>logging ( <include\> <exclude\> )
 
 	Gets and sets the logging configuration.
 	When called without an argument, returns the list of categories with status that are currently being debug logged or not.
@@ -795,11 +795,11 @@ For more information on using this console type help-console. -->
 	> xaya-cli logging "[\"all\"]" "[\"http\"]"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "logging", "params": [["all"], "[libevent]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### stop
+##### <a id="stop"><a>stop
 
 	Stop Xaya server.
 
-##### uptime
+##### <a id="uptime"><a>uptime
 
 	Returns the total uptime of the server.
 
@@ -811,9 +811,9 @@ For more information on using this console type help-console. -->
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "uptime", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
 
-## == Game ==
+## == <a id="Game"><a>Game ==
 
-##### game\_sendupdates "gameid" "fromblock" ("toblock")
+##### <a id="game_sendupdates"><a>game\_sendupdates "gameid" "fromblock" ("toblock")
 
 	Send on-demand block attach/detach notifications through the game ZMQ interface.
 
@@ -839,7 +839,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli game_sendupdates "huc" "e5062d76e5f50c42f493826ac9920b63a8def2626fd70a5cec707ec47a4c4651" "206c22b7fb26b24b344b5b238325916c8bae4513302403f9f8efaf8b4c3e61f4"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "game_sendupdates", "params": ["huc", "e5062d76e5f50c42f493826ac9920b63a8def2626fd70a5cec707ec47a4c4651"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### trackedgames ("command" "gameid")
+##### <a id="trackedgames"><a>trackedgames ("command" "gameid")
 
 	Returns or modifies the list of tracked games for the game ZMQ interface.
 
@@ -863,9 +863,9 @@ For more information on using this console type help-console. -->
 	> xaya-cli trackedgames "remove" "huc"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "trackedgames", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-## == Generating ==
+## == <a id="Generating"><a>Generating ==
 
-##### generate nblocks ( maxtries ) ( algo )
+##### <a id="generate"><a>generate nblocks ( maxtries ) ( algo )
 
 	Mine up to nblocks blocks immediately (before the RPC call returns) to an address in the wallet.
 
@@ -882,7 +882,7 @@ For more information on using this console type help-console. -->
 	Generate 11 blocks
 	> xaya-cli generate 11
 
-##### generatetoaddress nblocks address (maxtries) (algo)
+##### <a id="generatetoaddress"><a>generatetoaddress nblocks address (maxtries) (algo)
 
 	Mine blocks immediately to a specified address (before the RPC call returns)
 
@@ -902,9 +902,9 @@ For more information on using this console type help-console. -->
 	If you are running the bitcoin core wallet, you can get a new address to send the newly generated bitcoin to with:
 	> xaya-cli getnewaddress 
 
-## == Mining ==
+## == <a id="Mining"><a>Mining ==
 
-##### createauxblock <address\>
+##### <a id="createauxblock"><a>createauxblock <address\>
 
 	Create a new block and return information required to merge-mine it.
 
@@ -927,7 +927,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli createauxblock "address"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createauxblock", "params": ["address"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### creatework <address\>
+##### <a id="creatework"><a>creatework <address\>
 
 	Create a new block and return information required to mine it.
 
@@ -950,7 +950,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli creatework "address"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "creatework", "params": ["address"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getauxblock (hash auxpow)
+##### <a id="getauxblock"><a>getauxblock (hash auxpow)
 
 	Create or submit a merge-mined block.
 
@@ -982,7 +982,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli getauxblock "hash" "serialised auxpow"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getauxblock", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getblocktemplate ( TemplateRequest )
+##### <a id="getblocktemplate"><a>getblocktemplate ( TemplateRequest )
 
 	If the request parameters include a 'mode' key, that is used to explicitly select between the default 'template' request or a 'proposal'.
 	It returns data needed to construct a block to work on.
@@ -1058,7 +1058,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli getblocktemplate {"rules": ["segwit"]}
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblocktemplate", "params": [{"rules": ["segwit"]}] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getmininginfo
+##### <a id="getmininginfo"><a>getmininginfo
 
 	Returns a json object containing mining-related information.
 	Result:
@@ -1077,7 +1077,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli getmininginfo 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmininginfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getnetworkhashps ( nblocks height )
+##### <a id="getnetworkhashps"><a>getnetworkhashps ( nblocks height )
 
 	Returns the estimated network hashes per second based on the last n blocks.
 	Pass in [blocks] to override # of blocks.
@@ -1097,7 +1097,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli getnetworkhashps 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkhashps", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getwork ((hash) data)
+##### <a id="getwork"><a>getwork ((hash) data)
 
 	Create or submit a stand-alone mined block.
 
@@ -1132,7 +1132,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli getwork "hash" "solved data"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getwork", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### prioritisetransaction <txid\> <dummy value\> <fee delta\>
+##### <a id="prioritisetransaction"><a>prioritisetransaction <txid\> <dummy value\> <fee delta\>
 
 	Accepts the transaction into mined blocks at a higher (or lower) priority
 
@@ -1152,7 +1152,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli prioritisetransaction "txid" 0.0 10000
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "prioritisetransaction", "params": ["txid", 0.0, 10000] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### submitauxblock <hash\> <auxpow\>
+##### <a id="submitauxblock"><a>submitauxblock <hash\> <auxpow\>
 
 	Submit a solved auxpow for a previously block created by 'createauxblock'.
 
@@ -1167,7 +1167,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli submitauxblock "hash" "serialised auxpow"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitauxblock", "params": ["hash" "serialised auxpow"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### submitblock "hexdata"  ( "dummy" )
+##### <a id="submitblock"><a>submitblock "hexdata"  ( "dummy" )
 
 	Attempts to submit new block to network.
 	See https://en.bitcoin.it/wiki/BIP_0022 for full specification.
@@ -1182,7 +1182,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli submitblock "mydata"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitblock", "params": ["mydata"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### submitheader "hexdata"
+##### <a id="submitheader"><a>submitheader "hexdata"
 
 	Decode the given hexdata as a header and submit it as a candidate chain tip if valid.
 	Throws when the header is invalid.
@@ -1196,7 +1196,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli submitheader "aabbcc"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitheader", "params": ["aabbcc"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### submitwork (<hash\>) <data>
+##### <a id="submitwork"><a>submitwork (<hash\>) <data>
 
 	Submit a solved PoW for a block previously created by 'creatework'.
 
@@ -1214,9 +1214,9 @@ For more information on using this console type help-console. -->
 	> xaya-cli submitwork "hash" "solved data"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitwork", "params": ["hash" "solved data"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-## == Names ==
+## == <a id="Names"><a>Names ==
 
-##### name\_checkdb
+##### <a id="name_checkdb"><a>name\_checkdb
 
 	Validate the name DB's consistency.
 
@@ -1230,7 +1230,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli name_checkdb 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_checkdb", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### name\_history "name"
+##### <a id="name_history"><a>name\_history "name"
 
 	Look up the current and all past data for the given name.  -namehistory must be enabled.
 
@@ -1259,7 +1259,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli name_history "myname"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_history", "params": ["myname"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### name\_list ("name")
+##### <a id="name_list"><a>name\_list ("name")
 
 	Show status of names in the wallet.
 
@@ -1289,7 +1289,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli name_list "myname"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_list", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### name\_pending ("name")
+##### <a id="name_pending"><a>name\_pending ("name")
 
 	List unconfirmed name operations in the mempool.
 	
@@ -1319,7 +1319,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli name_pending "d/domob"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_pending", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### name\_register "name" "value" ("options")
+##### <a id="name_register"><a>name\_register "name" "value" ("options")
 
 	Register a new name.
 
@@ -1347,7 +1347,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli name_register "myname", "new-value", "NEX4nME5p3iyNK3gFh4FUeUriHXxEFemo9"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": ["myname", "new-value"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### name\_scan ("start" ("count" ("options")))
+##### <a id="name_scan"><a>name\_scan ("start" ("count" ("options")))
 
 List names in the database.
 
@@ -1384,7 +1384,7 @@ List names in the database.
 	> xaya-cli name_scan "d/abc" 10
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_scan", "params": ["d/abc"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### name\_show "name"
+##### <a id="name_show"><a>name\_show "name"
 
 	Look up the current data for the given name.  Fails if the name doesn't exist.
 
@@ -1410,7 +1410,7 @@ List names in the database.
 	> xaya-cli name_show "myname"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_show", "params": ["myname"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### name\_update "name" "value" ("options")
+##### <a id="name_update"><a>name\_update "name" "value" ("options")
 
 	Update a name and possibly transfer it.
 
@@ -1437,7 +1437,7 @@ List names in the database.
 	> xaya-cli name_update "myname", "new-value"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": ["myname", "new-value"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### sendtoname "name" amount ( "comment" "comment\_to" subtractfeefromamount replaceable conf\_target "estimate\_mode")
+##### <a id="sendtoname"><a>sendtoname "name" amount ( "comment" "comment\_to" subtractfeefromamount replaceable conf\_target "estimate\_mode")
 
 	Send an amount to the owner of a name.  The amount is a real and is rounded to the nearest 0.00000001.
 
@@ -1468,9 +1468,9 @@ List names in the database.
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendtoname", "params": ["id/foobar", 0.1, "donation", "seans outpost"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
 
-## == Network ==
+## == <a id="Network"><a>Network ==
 
-##### addnode "node" "add|remove|onetry"
+##### <a id="addnode"><a>addnode "node" "add|remove|onetry"
 
 	Attempts to add or remove a node from the addnode list.
 	Or try a connection to a node once.
@@ -1485,7 +1485,7 @@ List names in the database.
 	> xaya-cli addnode "192.168.0.6:8334" "onetry"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "addnode", "params": ["192.168.0.6:8334", "onetry"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### clearbanned
+##### <a id="clearbanned"><a>clearbanned
 
 	Clear all banned IPs.
 
@@ -1493,7 +1493,7 @@ List names in the database.
 	> xaya-cli clearbanned 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "clearbanned", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### disconnectnode "[address]" [nodeid]
+##### <a id="disconnectnode"><a>disconnectnode "[address]" [nodeid]
 
 	Immediately disconnects from the specified peer node.
 
@@ -1511,7 +1511,7 @@ List names in the database.
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "disconnectnode", "params": ["192.168.0.6:8333"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "disconnectnode", "params": ["", 1] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getaddednodeinfo ( "node" )
+##### <a id="getaddednodeinfo"><a>getaddednodeinfo ( "node" )
 
 	Returns information about the given added node, or all added nodes
 	(note that onetry addnodes are not listed here)
@@ -1538,7 +1538,7 @@ List names in the database.
 	> xaya-cli getaddednodeinfo "192.168.0.201"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaddednodeinfo", "params": ["192.168.0.201"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getconnectioncount
+##### <a id="getconnectioncount"><a>getconnectioncount
 
 	Returns the number of connections to other nodes.
 
@@ -1549,7 +1549,7 @@ List names in the database.
 	> xaya-cli getconnectioncount 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getconnectioncount", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getnettotals
+##### <a id="getnettotals"><a>getnettotals
 
 	Returns information about network traffic, including bytes in, bytes out,
 	and current time.
@@ -1574,7 +1574,7 @@ List names in the database.
 	> xaya-cli getnettotals 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnettotals", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getnetworkinfo
+##### <a id="getnetworkinfo"><a>getnetworkinfo
 
 	Returns an object containing various state info regarding P2P networking.
 
@@ -1615,7 +1615,7 @@ List names in the database.
 	> xaya-cli getnetworkinfo 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getnodeaddresses ( count )
+##### <a id="getnodeaddresses"><a>getnodeaddresses ( count )
 
 	Return known addresses which can potentially be used to find new nodes in the network
 
@@ -1637,7 +1637,7 @@ List names in the database.
 	> xaya-cli getnodeaddresses 8
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnodeaddresses", "params": [8] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getpeerinfo
+##### <a id="getpeerinfo"><a>getpeerinfo
 
 	Returns data about each connected network node as a json array of objects.
 
@@ -1689,7 +1689,7 @@ List names in the database.
 	> xaya-cli getpeerinfo 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getpeerinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### listbanned
+##### <a id="listbanned"><a>listbanned
 
 	List all banned IPs/Subnets.
 
@@ -1697,7 +1697,7 @@ List names in the database.
 	> xaya-cli listbanned 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listbanned", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### ping
+##### <a id="ping"><a>ping
 
 	Requests that a ping be sent to all other nodes, to measure ping time.
 	Results provided in getpeerinfo, pingtime and pingwait fields are decimal seconds.
@@ -1707,7 +1707,7 @@ List names in the database.
 	> xaya-cli ping 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "ping", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### setban "subnet" "add|remove" (bantime) (absolute)
+##### <a id="setban"><a>setban "subnet" "add|remove" (bantime) (absolute)
 
 	Attempts to add or remove an IP/Subnet from the banned list.
 
@@ -1722,16 +1722,16 @@ List names in the database.
 	> xaya-cli setban "192.168.0.0/24" "add"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "setban", "params": ["192.168.0.6", "add", 86400] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### setnetworkactive true|false
+##### <a id="setnetworkactive"><a>setnetworkactive true|false
 
 	Disable/enable all p2p network activity.
 
 	Arguments:
 	1. "state"        (boolean, required) true to enable networking, false to disable
 
-## == Rawtransactions ==
+## == <a id="Rawtransactions"><a>Rawtransactions ==
 
-##### combinepsbt ["psbt",...]
+##### <a id="combinepsbt"><a>combinepsbt ["psbt",...]
 
 	Combine multiple partially signed Bitcoin transactions into one transaction.
 	Implements the Combiner role.
@@ -1749,7 +1749,7 @@ List names in the database.
 	Examples:
 	> xaya-cli combinepsbt ["mybase64_1", "mybase64_2", "mybase64_3"]
 
-##### combinerawtransaction ["hexstring",...]
+##### <a id="combinerawtransaction"><a>combinerawtransaction ["hexstring",...]
 
 	Combine multiple partially signed transactions into one transaction.
 	The combined transaction may be another partially signed transaction or a 
@@ -1767,7 +1767,7 @@ List names in the database.
 	Examples:
 	> xaya-cli combinerawtransaction ["myhex1", "myhex2", "myhex3"]
 
-##### converttopsbt "hexstring" ( permitsigdata iswitness )
+##### <a id="converttopsbt"><a>converttopsbt "hexstring" ( permitsigdata iswitness )
 
 	Converts a network serialized transaction to a PSBT. This should be used only with createrawtransaction and fundrawtransaction
 	createpsbt and walletcreatefundedpsbt should be used for new applications.
@@ -1792,7 +1792,7 @@ List names in the database.
 	Convert the transaction to a PSBT
 	> xaya-cli converttopsbt "rawtransaction"
 
-##### createpsbt [{"txid":"id","vout":n},...] [{"address":amount},{"data":"hex"},...] ( locktime ) ( replaceable )
+##### <a id="createpsbt"><a>createpsbt [{"txid":"id","vout":n},...] [{"address":amount},{"data":"hex"},...] ( locktime ) ( replaceable )
 
 	Creates a transaction in the Partially Signed Transaction format.
 	Implements the Creator role.
@@ -1828,7 +1828,7 @@ List names in the database.
 	Examples:
 	> xaya-cli createpsbt "[{\"txid\":\"myid\",\"vout\":0}]" "[{\"data\":\"00010203\"}]"
 
-##### createrawtransaction [{"txid":"id","vout":n},...] [{"address":amount},{"data":"hex"},...] ( locktime ) ( replaceable )
+##### <a id="createrawtransaction"><a>createrawtransaction [{"txid":"id","vout":n},...] [{"address":amount},{"data":"hex"},...] ( locktime ) ( replaceable )
 
 	Create a transaction spending the given inputs and creating new outputs.
 	Outputs can be addresses or data.
@@ -1870,7 +1870,7 @@ List names in the database.
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createrawtransaction", "params": ["[{\"txid\":\"myid\",\"vout\":0}]", "[{\"address\":0.01}]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createrawtransaction", "params": ["[{\"txid\":\"myid\",\"vout\":0}]", "[{\"data\":\"00010203\"}]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### decodepsbt "psbt"
+##### <a id="decodepsbt"><a>decodepsbt "psbt"
 
 	Return a JSON object representing the serialized, base64-encoded partially signed Bitcoin transaction.
 
@@ -1968,7 +1968,7 @@ List names in the database.
 	Examples:
 	> xaya-cli decodepsbt "psbt"
 
-##### decoderawtransaction "hexstring" ( iswitness )
+##### <a id="decoderawtransaction"><a>decoderawtransaction "hexstring" ( iswitness )
 
 	Return a JSON object representing the serialized, hex-encoded transaction.
 
@@ -2022,7 +2022,7 @@ List names in the database.
 	> xaya-cli decoderawtransaction "hexstring"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "decoderawtransaction", "params": ["hexstring"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### decodescript "hexstring"
+##### <a id="decodescript"><a>decodescript "hexstring"
 
 	Decode a hex-encoded script.
 
@@ -2046,7 +2046,7 @@ List names in the database.
 	> xaya-cli decodescript "hexstring"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "decodescript", "params": ["hexstring"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### finalizepsbt "psbt" ( extract )
+##### <a id="finalizepsbt"><a>finalizepsbt "psbt" ( extract )
 
 	Finalize the inputs of a PSBT. If the transaction is fully signed, it will produce a
 	network serialized transaction which can be broadcast with sendrawtransaction. Otherwise a PSBT will be
@@ -2069,7 +2069,7 @@ List names in the database.
 	Examples:
 	> xaya-cli finalizepsbt "psbt"
 
-##### fundrawtransaction "hexstring" ( options iswitness )
+##### <a id="fundrawtransaction"><a>fundrawtransaction "hexstring" ( options iswitness )
 
 	Add inputs to a transaction until it has enough in value to meet its out value.
 	This will not modify existing inputs, and will add at most one change output to the outputs.
@@ -2131,7 +2131,7 @@ List names in the database.
 	Send the transaction
 	> xaya-cli sendrawtransaction "signedtransactionhex"
 
-##### getrawtransaction "txid" ( verbose "blockhash" )
+##### <a id="getrawtransaction"><a>getrawtransaction "txid" ( verbose "blockhash" )
 
 	NOTE: By default this function only works for mempool transactions. If the -txindex option is
 	enabled, it also works for blockchain transactions. If the block which contains the transaction
@@ -2207,7 +2207,7 @@ List names in the database.
 	> xaya-cli getrawtransaction "mytxid" false "myblockhash"
 	> xaya-cli getrawtransaction "mytxid" true "myblockhash"
 
-##### namerawtransaction "hexstring" vout nameop
+##### <a id="namerawtransaction"><a>namerawtransaction "hexstring" vout nameop
 
 	Add a name operation to an existing raw transaction.
 
@@ -2239,7 +2239,7 @@ List names in the database.
 	> xaya-cli namerawtransaction "raw tx hex" 1 "{\"op\":\"name_update\",\"name\":\"my-name\",\"value\":\"new value\"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "namerawtransaction", "params": ["raw tx hex", 1, "{\"op\":\"name_update\",\"name\":\"my-name\",\"value\":\"new value\"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### sendrawtransaction "hexstring" ( allowhighfees )
+##### <a id="sendrawtransaction"><a>sendrawtransaction "hexstring" ( allowhighfees )
 
 	Submits raw transaction (serialized, hex-encoded) to local node and network.
 
@@ -2265,7 +2265,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendrawtransaction", "params": ["signedhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### signrawtransactionwithkey "hexstring" ["privatekey1",...] ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] sighashtype )
+##### <a id="signrawtransactionwithkey"><a>signrawtransactionwithkey "hexstring" ["privatekey1",...] ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] sighashtype )
 
 	Sign inputs for raw transaction (serialized, hex-encoded).
 	The second argument is an array of base58-encoded private
@@ -2319,7 +2319,7 @@ List names in the database.
 	> xaya-cli signrawtransactionwithkey "myhex"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signrawtransactionwithkey", "params": ["myhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### testmempoolaccept ["rawtxs"] ( allowhighfees )
+##### <a id="testmempoolaccept"><a>testmempoolaccept ["rawtxs"] ( allowhighfees )
 
 	Returns if raw transaction (serialized, hex-encoded) would be accepted by mempool.
 
@@ -2355,9 +2355,9 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "testmempoolaccept", "params": [["signedhex"]] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-## == Util ==
+## == <a id="Util"><a>Util ==
 
-##### createmultisig nrequired ["key",...] ( "address\_type" )
+##### <a id="createmultisig"><a>createmultisig nrequired ["key",...] ( "address\_type" )
 
 	Creates a multi-signature address with n signature of m keys required.
 	It returns a json object with the address and redeemScript.
@@ -2385,7 +2385,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createmultisig", "params": [2, "[\"03789ed0bb717d88f7d321a368d905e7430207ebbd82bd342cf11ae157a7ace5fd\",\"03dbc6764b8884a92e871274b87583e6d5c2a58819473e17e107ef3f6aa5a61626\"]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### estimatesmartfee conf\_target ("estimate_mode")
+##### <a id="estimatesmartfee"><a>estimatesmartfee conf\_target ("estimate_mode")
 
 	Estimates the approximate fee per kilobyte needed for a transaction to begin
 	confirmation within conf_target blocks if possible and return the number of blocks
@@ -2419,7 +2419,7 @@ List names in the database.
 	Example:
 	> xaya-cli estimatesmartfee 6
 
-##### signmessagewithprivkey "privkey" "message"
+##### <a id="signmessagewithprivkey"><a>signmessagewithprivkey "privkey" "message"
 
 	Sign a message with the private key of an address
 
@@ -2441,7 +2441,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signmessagewithprivkey", "params": ["privkey", "my message"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### validateaddress "address"
+##### <a id="validateaddress"><a>validateaddress "address"
 
 	Return information about the given Xaya address.
 	DEPRECATION WARNING: Parts of this command have been deprecated and moved to getaddressinfo. Clients must
@@ -2467,7 +2467,7 @@ List names in the database.
 	> xaya-cli validateaddress "CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "validateaddress", "params": ["CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### verifymessage "address" "signature" "message"
+##### <a id="verifymessage"><a>verifymessage "address" "signature" "message"
 
 	Verify a signed message
 
@@ -2494,10 +2494,10 @@ List names in the database.
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "verifymessage", "params": ["CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT", "signature", "my message"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
 
-## == Wallet ==
+## == <a id="Wallet"><a>Wallet ==
 
 
-##### abandontransaction "txid"
+##### <a id="abandontransaction"><a>abandontransaction "txid"
 
 	Mark in-wallet transaction <txid> as abandoned
 	This will mark this transaction and all its in-wallet descendants as abandoned which will allow
@@ -2514,7 +2514,7 @@ List names in the database.
 	> xaya-cli abandontransaction "1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "abandontransaction", "params": ["1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### abortrescan
+##### <a id="abortrescan"><a>abortrescan
 
 	Stops current wallet rescan triggered by an RPC call, e.g. by an importprivkey call.
 
@@ -2529,7 +2529,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "abortrescan", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### addmultisigaddress nrequired ["key",...] ( "label" "address\_type" )
+##### <a id="addmultisigaddress"><a>addmultisigaddress nrequired ["key",...] ( "label" "address\_type" )
 
 	Add a nrequired-to-sign multisignature address to the wallet. Requires a new wallet backup.
 	Each key is a Xaya address or hex-encoded public key.
@@ -2561,7 +2561,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "addmultisigaddress", "params": [2, "[\"CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT\",\"CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT\"]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### backupwallet "destination"
+##### <a id="backupwallet"><a>backupwallet "destination"
 
 	Safely copies current wallet file to destination, which can be a directory or a path with filename.
 
@@ -2572,7 +2572,7 @@ List names in the database.
 	> xaya-cli backupwallet "backup.dat"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "backupwallet", "params": ["backup.dat"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### bumpfee "txid" ( options ) 
+##### <a id="bumpfee"><a>bumpfee "txid" ( options ) 
 
 	Bumps the fee of an opt-in-RBF transaction T, replacing it with a new transaction B.
 	An opt-in RBF transaction with the given txid must be in the wallet.
@@ -2621,7 +2621,7 @@ List names in the database.
 	Bump the fee, get the new transaction's txid
 	> xaya-cli bumpfee <txid>
 
-##### createwallet "wallet\_name" ( disable\_private_keys )
+##### <a id="createwallet"><a>createwallet "wallet\_name" ( disable\_private_keys )
 
 	Creates and loads a new wallet.
 
@@ -2639,7 +2639,7 @@ List names in the database.
 	> xaya-cli createwallet "testwallet"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createwallet", "params": ["testwallet"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### dumpprivkey "address"
+##### <a id="dumpprivkey"><a>dumpprivkey "address"
 
 	Reveals the private key corresponding to 'address'.
 	Then the importprivkey can be used with this output
@@ -2655,7 +2655,7 @@ List names in the database.
 	> xaya-cli importprivkey "mykey"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "dumpprivkey", "params": ["myaddress"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### dumpwallet "filename"
+##### <a id="dumpwallet"><a>dumpwallet "filename"
 
 	Dumps all wallet keys in a human-readable format to a server-side file. This does not allow overwriting existing files.
 	Imported scripts are included in the dumpfile, but corresponding BIP173 addresses, etc. may not be added automatically by importwallet.
@@ -2674,7 +2674,7 @@ List names in the database.
 	> xaya-cli dumpwallet "test"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "dumpwallet", "params": ["test"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### encryptwallet "passphrase"
+##### <a id="encryptwallet"><a>encryptwallet "passphrase"
 
 	Encrypts the wallet with 'passphrase'. This is for first time encryption.
 	After this, any calls that interact with private keys such as sending or signing 
@@ -2702,7 +2702,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "encryptwallet", "params": ["my pass phrase"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getaddressesbylabel "label"
+##### <a id="getaddressesbylabel"><a>getaddressesbylabel "label"
 
 	Returns the list of addresses assigned the specified label.
 
@@ -2720,7 +2720,7 @@ List names in the database.
 	> xaya-cli getaddressesbylabel "tabby"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaddressesbylabel", "params": ["tabby"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getaddressinfo "address"
+##### <a id="getaddressinfo"><a>getaddressinfo "address"
 
 	Return information about the given Xaya address. Some information requires the address
 	to be in the wallet.
@@ -2769,7 +2769,7 @@ List names in the database.
 	> xaya-cli getaddressinfo "1PSSGeFHDnKNxiEyFrD1wcEaHr9hrQDDWc"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaddressinfo", "params": ["1PSSGeFHDnKNxiEyFrD1wcEaHr9hrQDDWc"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getbalance ( "(dummy)" minconf include\_watchonly )
+##### <a id="getbalance"><a>getbalance ( "(dummy)" minconf include\_watchonly )
 
 	Returns the total available balance.
 	The available balance is what the wallet considers currently spendable, and is
@@ -2794,7 +2794,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getbalance", "params": ["*", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getnewaddress ( "label" "address\_type" )
+##### <a id="getnewaddress"><a>getnewaddress ( "label" "address\_type" )
 
 	Returns a new Xaya address for receiving payments.
 	If 'label' is specified, it is added to the address book 
@@ -2811,7 +2811,7 @@ List names in the database.
 	> xaya-cli getnewaddress 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnewaddress", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getrawchangeaddress ( "address\_type" )
+##### <a id="getrawchangeaddress"><a>getrawchangeaddress ( "address\_type" )
 
 	Returns a new Xaya address, for receiving change.
 	This is for use with raw transactions, NOT normal use.
@@ -2826,7 +2826,7 @@ List names in the database.
 	> xaya-cli getrawchangeaddress 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getrawchangeaddress", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getreceivedbyaddress "address" ( minconf )
+##### <a id="getreceivedbyaddress"><a>getreceivedbyaddress "address" ( minconf )
 
 	Returns the total amount received by the given address in transactions with at least minconf confirmations.
 
@@ -2851,7 +2851,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getreceivedbyaddress", "params": ["CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getreceivedbylabel "label" ( minconf )
+##### <a id="getreceivedbylabel"><a>getreceivedbylabel "label" ( minconf )
 
 	Returns the total amount received by addresses with <label> in transactions with at least [minconf] confirmations.
 
@@ -2876,7 +2876,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getreceivedbylabel", "params": ["tabby", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### gettransaction "txid" ( include\_watchonly )
+##### <a id="gettransaction"><a>gettransaction "txid" ( include\_watchonly )
 
 	Get detailed information about in-wallet transaction <txid>
 
@@ -2920,11 +2920,11 @@ List names in the database.
 	> xaya-cli gettransaction "1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d" true
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "gettransaction", "params": ["1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### getunconfirmedbalance
+##### <a id="getunconfirmedbalance"><a>getunconfirmedbalance
 
 	Returns the server's total unconfirmed balance
 
-##### getwalletinfo
+##### <a id="getwalletinfo"><a>getwalletinfo
 
 	Returns an object containing various wallet state info.
 
@@ -2950,7 +2950,7 @@ List names in the database.
 	> xaya-cli getwalletinfo 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getwalletinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### importaddress "address" ( "label" rescan p2sh )
+##### <a id="importaddress"><a>importaddress "address" ( "label" rescan p2sh )
 
 	Adds an address or script (in hex) that can be watched as if it were in your wallet but cannot be used to spend. Requires a new wallet backup.
 
@@ -2978,7 +2978,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importaddress", "params": ["myaddress", "testing", false] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### importmulti "requests" ( "options" )
+##### <a id="importmulti"><a>importmulti "requests" ( "options" )
 
 	Import addresses/scripts (with private or public keys, redeem script (P2SH)), rescanning all addresses in one-shot-only (rescan can be disabled via options). Requires a new wallet backup.
 
@@ -3018,7 +3018,7 @@ List names in the database.
 	Response is an array with the same size as the input that has the execution result :
 	  [{ "success": true } , { "success": false, "error": { "code": -1, "message": "Internal Server Error"} }, ... ]
 
-##### importprivkey "privkey" ( "label" ) ( rescan )
+##### <a id="importprivkey"><a>importprivkey "privkey" ( "label" ) ( rescan )
 
 	Adds a private key (as returned by dumpprivkey) to your wallet. Requires a new wallet backup.
 	Hint: use importmulti to import more than one private key.
@@ -3048,7 +3048,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importprivkey", "params": ["mykey", "testing", false] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### importprunedfunds
+##### <a id="importprunedfunds"><a>importprunedfunds
 
 	Imports funds without rescan. Corresponding address or script must previously be included in wallet. Aimed towards pruned wallets. The end-user is responsible to import additional transactions that subsequently spend the imported outputs or rescan after the point in the blockchain the transaction is included.
 
@@ -3056,7 +3056,7 @@ List names in the database.
 	1. "rawtransaction" (string, required) A raw transaction in hex funding an already-existing address in wallet
 	2. "txoutproof"     (string, required) The hex output from gettxoutproof that contains the transaction
 
-##### importpubkey "pubkey" ( "label" rescan )
+##### <a id="importpubkey"><a>importpubkey "pubkey" ( "label" rescan )
 
 	Adds a public key (in hex) that can be watched as if it were in your wallet but cannot be used to spend. Requires a new wallet backup.
 
@@ -3079,7 +3079,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importpubkey", "params": ["mypubkey", "testing", false] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### importwallet "filename"
+##### <a id="importwallet"><a>importwallet "filename"
 
 	Imports keys from a wallet dump file (see dumpwallet). Requires a new wallet backup to include imported keys.
 
@@ -3097,7 +3097,7 @@ List names in the database.
 	Import using the json rpc call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importwallet", "params": ["test"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### keypoolrefill ( newsize )
+##### <a id="keypoolrefill"><a>keypoolrefill ( newsize )
 
 	Fills the keypool.
 
@@ -3108,7 +3108,7 @@ List names in the database.
 	> xaya-cli keypoolrefill 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "keypoolrefill", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### listaddressgroupings
+##### <a id="listaddressgroupings"><a>listaddressgroupings
 
 	Lists groups of addresses which have had their common ownership
 	made public by common use as inputs or as the resulting change
@@ -3131,7 +3131,7 @@ List names in the database.
 	> xaya-cli listaddressgroupings 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listaddressgroupings", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### listlabels ( "purpose" )
+##### <a id="listlabels"><a>listlabels ( "purpose" )
 
 	Returns the list of all labels, or labels that are assigned to addresses with a specific purpose.
 
@@ -3158,7 +3158,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listlabels", "params": [receive] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### listlockunspent
+##### <a id="listlockunspent"><a>listlockunspent
 
 	Returns list of temporarily unspendable outputs.
 	See the lockunspent call to lock and unlock transactions for spending.
@@ -3189,7 +3189,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listlockunspent", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### listreceivedbyaddress ( minconf include\_empty include\_watchonly address\_filter )
+##### <a id="listreceivedbyaddress"><a>listreceivedbyaddress ( minconf include\_empty include\_watchonly address\_filter )
 
 	List balances by receiving address.
 
@@ -3221,7 +3221,7 @@ List names in the database.
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbyaddress", "params": [6, true, true] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbyaddress", "params": [6, true, true, "1M72Sfpbz1BPpXFHz9m3CdqATR44Jvaydd"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### listreceivedbylabel ( minconf include\_empty include\_watchonly)
+##### <a id="listreceivedbylabel"><a>listreceivedbylabel ( minconf include\_empty include\_watchonly)
 
 	List received transactions by label.
 
@@ -3246,7 +3246,7 @@ List names in the database.
 	> xaya-cli listreceivedbylabel 6 true
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbylabel", "params": [6, true, true] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### listsinceblock ( "blockhash" target\_confirmations include\_watchonly include\_removed )
+##### <a id="listsinceblock"><a>listsinceblock ( "blockhash" target\_confirmations include\_watchonly include\_removed )
 
 	Get all transactions in blocks since block [blockhash], or all transactions if omitted.
 	If "blockhash" is no longer a part of the main chain, transactions from the fork point onward are included.
@@ -3295,7 +3295,7 @@ List names in the database.
 	> xaya-cli listsinceblock "000000000000000bacf66f7497b7dc45ef753ee9a7d38571037cdb1a57f663ad" 6
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listsinceblock", "params": ["000000000000000bacf66f7497b7dc45ef753ee9a7d38571037cdb1a57f663ad", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### listtransactions (dummy count skip include\_watchonly)
+##### <a id="listtransactions"><a>listtransactions (dummy count skip include\_watchonly)
 
 	Returns up to 'count' most recent transactions skipping the first 'from' transactions.
 
@@ -3344,7 +3344,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listtransactions", "params": ["*", 20, 100] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### listunspent ( minconf maxconf  ["addresses",...] [include\_unsafe] [query\_options])
+##### <a id="listunspent"><a>listunspent ( minconf maxconf  ["addresses",...] [include\_unsafe] [query\_options])
 
 	Returns array of unspent transaction outputs
 	with between minconf and maxconf (inclusive) confirmations.
@@ -3396,7 +3396,7 @@ List names in the database.
 	> xaya-cli listunspent 6 9999999 '[]' true '{ "minimumAmount": 0.005 }'
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listunspent", "params": [6, 9999999, [] , true, { "minimumAmount": 0.005 } ] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### listwalletdir
+##### <a id="listwalletdir"><a>listwalletdir
 
 	Returns a list of wallets in the wallet directory.
 	{
@@ -3412,7 +3412,7 @@ List names in the database.
 	> xaya-cli listwalletdir 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listwalletdir", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### listwallets
+##### <a id="listwallets"><a>listwallets
 
 	Returns a list of currently loaded wallets.
 	For full information on the wallet, use "getwalletinfo"
@@ -3427,7 +3427,7 @@ List names in the database.
 	> xaya-cli listwallets 
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listwallets", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### loadwallet "filename"
+##### <a id="loadwallet"><a>loadwallet "filename"
 
 	Loads a wallet from a wallet file or directory.
 	Note that all wallet command-line options used when starting xayad will be
@@ -3446,7 +3446,7 @@ List names in the database.
 	> xaya-cli loadwallet "test.dat"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "loadwallet", "params": ["test.dat"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### lockunspent unlock ([{"txid":"txid","vout":n},...])
+##### <a id="lockunspent"><a>lockunspent unlock ([{"txid":"txid","vout":n},...])
 
 	Updates list of temporarily unspendable outputs.
 	Temporarily lock (unlock=false) or unlock (unlock=true) specified transaction outputs.
@@ -3487,7 +3487,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "lockunspent", "params": [false, "[{\"txid\":\"a08e6907dbbd3d809776dbfc5d82e371b764ed838b5655e72f463568df1aadf0\",\"vout\":1}]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### removeprunedfunds "txid"
+##### <a id="removeprunedfunds"><a>removeprunedfunds "txid"
 
 	Deletes the specified transaction from the wallet. Meant for use with pruned wallets and as a companion to importprunedfunds. This will affect wallet balances.
 
@@ -3500,7 +3500,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "removeprunedfunds", "params": ["a8d0c0184dde994a09ec054286f1ce581bebf46446a512166eae7628734ea0a5"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### rescanblockchain ("start\_height") ("stop\_height")
+##### <a id="rescanblockchain"><a>rescanblockchain ("start\_height") ("stop\_height")
 
 	Rescan the local blockchain for wallet related transactions.
 
@@ -3518,7 +3518,7 @@ List names in the database.
 	> xaya-cli rescanblockchain 100000 120000
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "rescanblockchain", "params": [100000, 120000] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### sendmany "" {"address":amount,...} ( minconf "comment" ["address",...] replaceable conf\_target "estimate\_mode")
+##### <a id="sendmany"><a>sendmany "" {"address":amount,...} ( minconf "comment" ["address",...] replaceable conf\_target "estimate\_mode")
 
 	Send multiple times. Amounts are double-precision floating point numbers.
 
@@ -3565,7 +3565,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendmany", "params": ["", {"CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT":0.01,"CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT":0.02}, 6, "testing"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### sendtoaddress "address" amount ( "comment" "comment\_to" subtractfeefromamount replaceable conf\_target "estimate\_mode")
+##### <a id="sendtoaddress"><a>sendtoaddress "address" amount ( "comment" "comment\_to" subtractfeefromamount replaceable conf\_target "estimate\_mode")
 
 	Send an amount to a given address.
 
@@ -3595,7 +3595,7 @@ List names in the database.
 	> xaya-cli sendtoaddress "CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT" 0.1 "" "" true
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendtoaddress", "params": ["CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT", 0.1, "donation", "seans outpost"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### sethdseed ( "newkeypool" "seed" )
+##### <a id="sethdseed"><a>sethdseed ( "newkeypool" "seed" )
 
 	Set or generate a new HD wallet seed. Non-HD wallets will not be upgraded to being a HD wallet. Wallets that are already
 	HD will have a new HD seed set so that new keys added to the keypool will be derived from this new seed.
@@ -3616,7 +3616,7 @@ List names in the database.
 	> xaya-cli sethdseed true "wifkey"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sethdseed", "params": [true, "wifkey"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### setlabel "address" "label"
+##### <a id="setlabel"><a>setlabel "address" "label"
 
 	Sets the label associated with the given address.
 
@@ -3628,7 +3628,7 @@ List names in the database.
 	> xaya-cli setlabel "CeLpk96XKcgSpMNk3NVLSDNFUmur17Ng5S" "tabby"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "setlabel", "params": ["CeLpk96XKcgSpMNk3NVLSDNFUmur17Ng5S", "tabby"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### settxfee amount
+##### <a id="settxfee"><a>settxfee amount
 
 	Set the transaction fee per kB for this wallet. Overrides the global -paytxfee command line parameter.
 
@@ -3642,7 +3642,7 @@ List names in the database.
 	> xaya-cli settxfee 0.00001
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "settxfee", "params": [0.00001] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### signmessage "address" "message"
+##### <a id="signmessage"><a>signmessage "address" "message"
 
 	Sign a message with the private key of an address
 
@@ -3667,7 +3667,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signmessage", "params": ["CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT", "my message"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### signrawtransactionwithwallet "hexstring" ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] sighashtype )
+##### <a id="signrawtransactionwithwallet"><a>signrawtransactionwithwallet "hexstring" ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] sighashtype )
 
 	Sign inputs for raw transaction (serialized, hex-encoded).
 	The second optional argument (may be null) is an array of previous transaction outputs that
@@ -3715,7 +3715,7 @@ List names in the database.
 	> xaya-cli signrawtransactionwithwallet "myhex"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signrawtransactionwithwallet", "params": ["myhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### unloadwallet ( "wallet\_name" )
+##### <a id="unloadwallet"><a>unloadwallet ( "wallet\_name" )
 
 	Unloads the wallet referenced by the request endpoint otherwise unloads the wallet specified in the argument.
 	Specifying the wallet name on a wallet endpoint is invalid.
@@ -3726,7 +3726,7 @@ List names in the database.
 	> xaya-cli unloadwallet wallet_name
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "unloadwallet", "params": [wallet_name] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### walletcreatefundedpsbt [{"txid":"id","vout":n},...] [{"address":amount},{"data":"hex"},...] ( locktime ) ( replaceable ) ( options bip32derivs )
+##### <a id="walletcreatefundedpsbt"><a>walletcreatefundedpsbt [{"txid":"id","vout":n},...] [{"address":amount},{"data":"hex"},...] ( locktime ) ( replaceable ) ( options bip32derivs )
 
 	Creates and funds a transaction in the Partially Signed Transaction format. Inputs will be added if supplied inputs are not enough
 	Implements the Creator and Updater roles.
@@ -3790,7 +3790,7 @@ List names in the database.
 	Create a transaction with no inputs
 	> xaya-cli walletcreatefundedpsbt "[{\"txid\":\"myid\",\"vout\":0}]" "[{\"data\":\"00010203\"}]"
 
-##### walletlock
+##### <a id="walletlock"><a>walletlock
 
 	Removes the wallet encryption key from memory, locking the wallet.
 	After calling this method, you will need to call walletpassphrase again
@@ -3810,7 +3810,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "walletlock", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### walletpassphrase "passphrase" timeout
+##### <a id="walletpassphrase"><a>walletpassphrase "passphrase" timeout
 
 	Stores the wallet decryption key in memory for 'timeout' seconds.
 	This is needed prior to performing transactions related to private keys such as sending CHI
@@ -3834,7 +3834,7 @@ List names in the database.
 	As a JSON-RPC call
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "walletpassphrase", "params": ["my pass phrase", 60] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### walletpassphrasechange "oldpassphrase" "newpassphrase"
+##### <a id="walletpassphrasechange"><a>walletpassphrasechange "oldpassphrase" "newpassphrase"
 
 	Changes the wallet passphrase from 'oldpassphrase' to 'newpassphrase'.
 
@@ -3846,7 +3846,7 @@ List names in the database.
 	> xaya-cli walletpassphrasechange "old one" "new one"
 	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "walletpassphrasechange", "params": ["old one", "new one"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
 
-##### walletprocesspsbt "psbt" ( sign "sighashtype" bip32derivs )
+##### <a id="walletprocesspsbt"><a>walletprocesspsbt "psbt" ( sign "sighashtype" bip32derivs )
 
 	Update a PSBT with input information from our wallet and then sign inputs
 	that we can sign for.
@@ -3875,9 +3875,9 @@ List names in the database.
 	> xaya-cli walletprocesspsbt "psbt"
 
 
-## == Zmq ==
+## == <a id="Zmq"><a>Zmq ==
 
-##### getzmqnotifications
+##### <a id="getzmqnotifications"><a>getzmqnotifications
 
 	Returns information about the active ZeroMQ notifications.
 
