@@ -865,7 +865,7 @@ If all went well you'll receive a transaction ID (or txid as is more commonly us
 
 > **BASH ERRORS:** On Linux, when running the above xaya-cli command to update a name value, you may run into a `bash: !\: event not found` error. This is because ! has a special meaning for bash. 
 > 
-> You can turn of the bash history by running `set +H` and then run the name_update operation normall. 
+> You can turn of the bash history by running `set +H` and then run the name_update operation normally. 
 
 If you watch your xayad command prompt, you'll see that xayad saw the `name_update` transaction and is processing it.
 
