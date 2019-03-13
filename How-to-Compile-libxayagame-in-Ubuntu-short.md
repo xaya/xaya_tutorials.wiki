@@ -22,10 +22,11 @@ This will help you to compile libxayagame in Ubuntu so you can use it in other t
 	cd ~/
 	wget https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0-rc.3/protobuf-cpp-3.7.0-rc-3.zip
 	unzip protobuf-cpp-3.7.0-rc-3.zip
-	cd ~/protobuf-cpp-3.7.0-rc-3
+	cd ~/protobuf-3.7.0-rc-3
 	./configure
 	make
 	sudo make install
+	sudo ldconfig
 
 ### Build & Install libxayagame
 
