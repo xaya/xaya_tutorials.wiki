@@ -46,6 +46,7 @@
 
 * [Hello World! C++](Hello-World-C--) 
 * [Hello World! C#](Hello-World!) 
+* [Hello World! with SQLite](Hello-World-with-SQLite)
 
 ##### Mover Game
 
