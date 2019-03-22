@@ -54,13 +54,15 @@ If you encounter any errors while trying to run a game or program, the first thi
 
 Hello World is a simple XAYA game that you can build. Once you've finished, you'll have mastered 90% of everything you need to know to build your own games on the XAYA platform.
 
-[Hello World in C++](Hello-World-C--) is a long, thorough tutorial where you code every line and where every line is explained in detail. 
+1. [Hello World in C++](Hello-World-C--) is a long, thorough tutorial where you code every line and where every line is explained in detail. 
 
-[Hello World in C#](Hello-World!) is a quicker tutorial that focuses on the bare basics of the XAYA platform. Pre-compiled binaries for libxayagame are included with the sample solution so you can run it immediately, set break points, and dive straight into the code. The tutorial itself includes videos and walks you through all the most important aspects of building a game on the XAYA platform without getting into too much nitty-gritty details. For those details, the code is extensively commented, and you can study those on your own. 
+1. [Hello World in C#](Hello-World!) is a quicker tutorial that focuses on the bare basics of the XAYA platform. Pre-compiled binaries for libxayagame are included with the sample solution so you can run it immediately, set break points, and dive straight into the code. The tutorial itself includes videos and walks you through all the most important aspects of building a game on the XAYA platform without getting into too much nitty-gritty details. For those details, the code is extensively commented, and you can study those on your own. 
 
-Keep in mind that **BOTH** those versions of Hello World are for **THE EXACT SAME GAME** and if you want to play the game, you can equally use either one. 
+1. [Hello World! with SQLite](Hello-World-with-SQLite) is a C++ console application tutorial that shows you how to use `xaya::SQLiteGame`. Before you start on your own game, you should read this. `SQLiteGame` makes developing your blockchain game far easier than using a `CachingGame`. Further, you can build **MASSIVE** game worlds with `SQLiteGame`. This is most likely how you will choose to make your game. 
 
-You could easily write your own version in Python, Ruby, or any other modern programming language. 
+Keep in mind that **ALL 3** of these Hello World implementations are for **THE EXACT SAME GAME** and if you want to play the game, you can equally use any of them. 
+
+Further, you could easily write your own version in Python, Ruby, or any other modern programming language. 
 
 # Step 6: Mover
 
