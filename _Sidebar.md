@@ -73,6 +73,7 @@
 * [Get a Wallet](get-a-wallet)
 * [XAYA Electron wallet help](Electron-Help)
 * [Daemon Options](Daemon-Options)
+* [xaya.conf](xaya.conf)
 
 ### Miscellaneous
 
