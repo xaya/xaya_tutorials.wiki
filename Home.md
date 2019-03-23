@@ -74,9 +74,9 @@ Once you've completed that, you can dive into the code.
 
 Again, we have multiple tutorials for you, depending upon your preferences. 
 
-The [Mover Console Tutorial](Mover-Console-Tutorial) is a C# console application with a code walk-through. Much of what is in the code walk-through you've already seen in Hello World, so those portions you can skip. The main content to focus on is how the game logic is implemented in the 3 callbacks.
+1. The [Mover Console Tutorial](Mover-Console-Tutorial) is a C# console application with a code walk-through. Much of what is in the code walk-through you've already seen in Hello World, so those portions you can skip. The main content to focus on is how the game logic is implemented in the 3 callbacks.
 
-The [Mover Sample Game in C# with Unity](Unity-Mover-Tutorial) tutorial is substantially the same as the Mover Console Tutorial, but adds in a front end with Unity. This is closer to a "real world" example of a game. Again, as above, the main content to focus on is how the game logic is implemented in the 3 callbacks. 
+1. The [Mover Sample Game in C# with Unity](Unity-Mover-Tutorial) tutorial is substantially the same as the Mover Console Tutorial, but adds in a front end with Unity. This is closer to a "real world" example of a game. Again, as above, the main content to focus on is how the game logic is implemented in the 3 callbacks. 
 
 Both the Mover console and Mover Unity games are **the exact same game**, just as with Hello World above. You could easily write your own Mover game in Java, Ruby, Python, or any other modern programming language just by porting the code for the callbacks properly and then wiring up libxayagame as described in other documents. 
 
@@ -88,87 +88,100 @@ In the [Step 3: The Front End tutorial]() we look at receiving game states in th
 
 # Next...
 
-The [Guides and Tutorials](#Guides-and-Tutorials) section below provides high-level overviews of the various documents and tutorials. Skip to there if you're already confident. 
+If you've completed the above steps, you're in a very good position to begin programming your own blockchain-based game. 
 
-# Things to Skim Quickly
+Make certain that you've reviewed the tutorial on SQLite as that is probably the best choice for you to create a game on the XAYA platform.
 
-Skim over the following documents. Don't worry if you don't understand everything. A quick skim will familiarise you enough so that you'll find new material easier to follow as you progress through various tutorials and documents. 
+The next thing to do is to explore other documentation linked in the sidebar navigation. There's a wealth of information there and most is very easy to get through quickly. 
 
-- [XAYA Specification on Games](https://github.com/xaya/xaya/tree/master/doc/xaya/games.md)
-- [Blockchain Basics](Blockchain-Basics)
-- [Getting Started with Regtestnet](Regtestnet)
-- [XAYA RPC Methods](XAYA-RPC-Methods)
+<!-- First, the [Guides and Tutorials](#Guides-and-Tutorials) section below provides high-level overviews of the various documents and tutorials. Browse through those to see what interests you most.   -->
 
 
-<!-- # Getting Started
 
-Once you've got the prerequisite downloads, the following will provide you with some background information and techniques that will be useful for when you start some code tutorials.  -->
 
-# Background and Additional Information
+<!-- 
+	# Things to Skim Quickly
 
-For some background information, read through this section to see what parts of XAYA you're most interested in. 
+	Skim over the following documents. Don't worry if you don't understand everything. A quick skim will familiarise you enough so that you'll find new material easier to follow as you progress through various tutorials and documents. 
 
-## XAYA Specifications
+	- [XAYA Specification on Games](https://github.com/xaya/xaya/tree/master/doc/xaya/games.md)
+	- [Blockchain Basics](Blockchain-Basics)
+	- [Getting Started with Regtestnet](Regtestnet)
+	- [XAYA RPC Methods](XAYA-RPC-Methods)
 
-Reading the [XAYA Specifications](https://github.com/xaya/xaya/tree/master/doc/xaya/) will give you a high-level overview and familiarise you with various concepts and details. **This is highly recommended reading and is considered reference material.** 
 
-## Wallets
+	# Getting Started
 
-Wallets are critically important. Read the [Wallets](Top#Wallets) section of the [XAYA Electron wallet help](Electron-Help) for a quick high-level overview if you're not already familiar.
+	Once you've got the prerequisite downloads, the following will provide you with some background information and techniques that will be useful for when you start some code tutorials. 
 
-## The XAYA CLI
+	# Background and Additional Information
 
-Many tutorials use the XAYA Command Line Interface (`xaya-cli`). [Read up on `xaya-cli` here](xaya-cli). It's a command line interface for you to easily send RPC commands to the XAYA daemon (xayad). 
+	For some background information, read through this section to see what parts of XAYA you're most interested in. 
 
-## XAYA RPC Methods
+	## XAYA Specifications
 
-Next, read about [XAYA RPC Methods](XAYA-RPC-Methods). You'll need to know how to send RPC calls to the XAYA daemon. This will get you up to speed quickly. 
+	Reading the [XAYA Specifications](https://github.com/xaya/xaya/tree/master/doc/xaya/) will give you a high-level overview and familiarise you with various concepts and details. **This is highly recommended reading and is considered reference material.** 
 
-## libxayagame: The Core Engine for Games
+	## Wallets
 
-The [libxayagame Component Relationships](libxayagame-Component-Relationships) shows you the basic architecture. It details how your game logic and front end interact with XAYA. 
+	Wallets are critically important. Read the [Wallets](Top#Wallets) section of the [XAYA Electron wallet help](Electron-Help) for a quick high-level overview if you're not already familiar.
 
-## Start Coding with Hello World
+	## The XAYA CLI 
 
-If you skipped [Step 1](First-steps) and [Step 2](The-Game-Processor) above, well, it's time to get started coding! Let's jump into the deep end! 
+	Many tutorials use the XAYA Command Line Interface (`xaya-cli`). [Read up on `xaya-cli` here](xaya-cli). It's a command line interface for you to easily send RPC commands to the XAYA daemon (xayad). 
 
-The Hello World tutorials are good templates for you to learn and begin coding your own games. Everything you need for a game is in there. (More complex games require more, but for simple games, Hello World is a decent template.) 
+	## XAYA RPC Methods
 
-<!-- The "[How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)" is a minimalist tutorial that shows how to wire up XAYA very quickly.  -->
+	Next, read about [XAYA RPC Methods](XAYA-RPC-Methods). You'll need to know how to send RPC calls to the XAYA daemon. This will get you up to speed quickly. 
 
-Start with [Hello World! in C++](Hello-World-C--) or [Hello World! in C#](Hello-World!). 
+	## libxayagame: The Core Engine for Games
 
-**NOTE:** The Hello World tutorials do not have any significant game logic, which makes them very easy to follow. Game logic is the part that game developers create. 
+	The [libxayagame Component Relationships](libxayagame-Component-Relationships) shows you the basic architecture. It details how your game logic and front end interact with XAYA. 
 
-### Hello World in C++
+	## Start Coding with Hello World
 
-The [Hello World! in C++ tutorial](Hello-World-C--) is a thorough walk through for you to create a functioning game. This is strongly recommended for all developers.
+	If you skipped [Step 1](First-steps) and [Step 2](The-Game-Processor) above, well, it's time to get started coding! Let's jump into the deep end! 
 
-### Hello World in C#
+	The Hello World tutorials are good templates for you to learn and begin coding your own games. Everything you need for a game is in there. (More complex games require more, but for simple games, Hello World is a decent template.) 
 
-[Hello World! in C#](Hello-World!) includes a fully functional example project and several videos. In this tutorial, you'll learn how to wire up a working XAYA game. 
+--><!-- 
 
-## Mover
+	The "[How to Wire Up libxayagame in C#](How-to-Wire-Up-libxayagame-in-C%23)" is a minimalist tutorial that shows how to wire up XAYA very quickly. 
 
-The [Mover Overview](Mover) document provides a high-level view of what Mover is and does. 
+	Start with [Hello World! in C++](Hello-World-C--) or [Hello World! in C#](Hello-World!). 
 
-Once you've read that, try one of the Mover tutorials. The [console MoverSharp tutorial](Mover-Console-Tutorial) demonstrates simple game logic, but does not get into updating the front end. 
+	**NOTE:** The Hello World tutorials do not have any significant game logic, which makes them very easy to follow. Game logic is the part that game developers create. 
 
-The [Mover in Unity tutorial](Unity-Mover-Tutorial) goes over much of the same material as the console version, but adds in updating the front end. This is ideal for Unity game developers to use as a template. 
+	### Hello World in C++
+
+	The [Hello World! in C++ tutorial](Hello-World-C--) is a thorough walk through for you to create a functioning game. This is strongly recommended for all developers.
+
+	### Hello World in C#
+
+	[Hello World! in C#](Hello-World!) includes a fully functional example project and several videos. In this tutorial, you'll learn how to wire up a working XAYA game. 
+
+	## Mover
+
+	The [Mover Overview](Mover) document provides a high-level view of what Mover is and does. 
+
+	Once you've read that, try one of the Mover tutorials. The [console MoverSharp tutorial](Mover-Console-Tutorial) demonstrates simple game logic, but does not get into updating the front end. 
+
+	The [Mover in Unity tutorial](Unity-Mover-Tutorial) goes over much of the same material as the console version, but adds in updating the front end. This is ideal for Unity game developers to use as a template.  
+-->
 
 # Developer Support
 
 If you have questions, visit the [XAYA Development forum](https://forum.xaya.io/forum/6-development/). You can ask questions and get answers there. 
 
 ************
-
+<!-- 
 # Guides and Tutorials
 
 The following are quick decriptions of the various documents and tutorials mentioned above. You can read through here to get a high-level overview. 
 
 For game developers, this is the first place you should look to get started with XAYA game development. The sections below are loosely arranged in order. You can read them from top to bottom, but feel free to skip around. 
 
-<!-- - **[Prerequisites](#Prerequisites)** -->
+ --><!-- - **[Prerequisites](#Prerequisites)**
 - **[Blockchain Basics](#Blockchain-Basics)**
 - **[XAYA Specifications](#XAYA-Specifications)**
 - **[XAYA RPC](#XAYA-RPC)**
@@ -281,7 +294,7 @@ The [XAYA Command Line Interface](xaya-cli) lets you easily interact with the XA
 
 This is end user documentation for the [XAYA Electron wallet](Electron-Help).
 
-
+ -->
 
 
 
