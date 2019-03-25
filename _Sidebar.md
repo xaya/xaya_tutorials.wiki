@@ -25,6 +25,7 @@
 ### Downloads
 
 * [Downloads for developers](Downloads)
+* [XAYA tutorial code](https://github.com/xaya/XAYA_tutorial_code)
 
 ### Tools
 
