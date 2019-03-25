@@ -33,11 +33,9 @@ The Hello World game that you're about to write does 1 simple thing: give people
 
 All the code for Hello World is available for you as a finished product here. You can either write the code yourself as we progress, or you can open up the code in your editor and follow along. 
 
-Download just the [source code here](Hello-World-source-code.zip).
+All Hello World tutorial code (and precompiled dependencies for Windows) is available in the [XAYA Tutorial Code repository](https://github.com/xaya/XAYA_tutorial_code/). Please download it from there.
 
-Download the [source code and precompiled binaries for Windows here](Hello-World-with-dependencies.zip).
-
-There are some extra files/scripts to help with compilation and running. 
+The repository contains some extra files/scripts to help with compilation and running. 
 
 # Create helloworld.cpp and Add Includes
 

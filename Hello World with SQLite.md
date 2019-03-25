@@ -16,6 +16,10 @@ Much of what is in this tutorial is already covered in the [Hello World in C++ t
 
 What we will cover here is how to create a SQLite game with libxayagame. 
 
+## Download the Code
+
+The Hello World with SQLite code is available in the [XAYA Tutorial Code respository](https://github.com/xaya/XAYA_tutorial_code/tree/master/Hello-World/Hello-World-with-SQLite).
+
 ## Includes
 
 The first differences for hellosqlite.cpp are some new includes:
