@@ -12,6 +12,7 @@
 * [Step 4: Run xayad for Games](Running-xayad-for-Games)
 * [Step 5: Hello World! in C++](Hello-World-C--)
 * [Step 5: Hello World! in C#](Hello-World!)
+* [Step 5: Hello World! with SQLite](Hello-World-with-SQLite)
 * [Step 6a: Mover Overview](Mover)
 * [Step 6b: Mover Console](Mover-Console-Tutorial)
 * [Step 6c: Mover Unity](Unity-Mover-Tutorial)
