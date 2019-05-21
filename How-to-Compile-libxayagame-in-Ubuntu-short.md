@@ -1,5 +1,9 @@
 # How to Compile libxayagame in Ubuntu 18.04
-NOTE: This currently Fails and needs updating 
+
+NOTE: This currently Fails and needs updating - you will need to build from source before libxayagame https://github.com/cinemast/libjson-rpc-cpp
+and if libxayagame fails with a pkgconfig error:
+change "-Llib/pkgconfig" to "-L/usr/local/lib/pkgconfig" in the libjsonrpccpp-* files in /usr/local/lib/pkgconfig
+
 
 
 This will help you to compile libxayagame in Ubuntu so you can use it in other tutorials and even in your own games. 
