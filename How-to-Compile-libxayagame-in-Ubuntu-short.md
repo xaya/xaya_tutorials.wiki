@@ -47,7 +47,7 @@ This will help you to compile libxayagame in Ubuntu so you can use it in other t
 
 ## CONGRATULATIONS! 
 
-Congratulations! You've just built your own GSP using libxayagame. You can now proceed on to the Hello World in C++ tutorial where we'll put libxayagame to good use! 
+Congratulations! You've just built and installed libxayagame. You can now proceed on to the Hello World in C++ tutorial where we'll put libxayagame to good use! 
 
 ## Update libxayagame
 
