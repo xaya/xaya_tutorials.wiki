@@ -8,7 +8,7 @@
 * [Step 2: The Game State Processor](The-Game-Processor)
 * [Step 3a: libxayagame Component Relationships](libxayagame-Component-Relationships)
 * [Step 3b: Compile libxayagame in Windows](How-to-Compile-libxayagame-in-Windows)
-* [Step 3b: Compile libxayagame in Ubuntu](How-to-Compile-libxayagame-in-Ubuntu-short)
+* [Step 3b: Compile libxayagame in Ubuntu](How-to-Compile-libxayagame-in-Ubuntu)
 * [Step 4: Run xayad for Games](Running-xayad-for-Games)
 * [Step 5: Hello World! in C++](Hello-World-C--)
 * [Step 5: Hello World! in C#](Hello-World!)
@@ -37,7 +37,7 @@
 ### libxayagame
 
 * [libxayagame Component Relationships](libxayagame-Component-Relationships)
-* [How to Compile libxayagame in Ubuntu](How-to-Compile-libxayagame-in-Ubuntu-short)
+* [How to Compile libxayagame in Ubuntu](How-to-Compile-libxayagame-in-Ubuntu)
 * [How to Compile libxayagame in Windows](How-to-Compile-libxayagame-in-Windows)
 
 #### Tutorials

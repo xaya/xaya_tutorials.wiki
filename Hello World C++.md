@@ -515,7 +515,7 @@ There are separate tutorials to show you how to compile libxayagame. They have a
 
 **ON WINDOWS:** Finish the [How to Compile libxayagame](How-to-Compile-libxayagame) tutorial then return back here. If all goes well, you can complete that tutorial in a few minutes as it is very short. 
 
-**ON LINUX OR MAC OS X:** Consult the [How to Compile libxayagame in Ubuntu document](How-to-Compile-libxayagame-in-Ubuntu-short) for how to build libxayagame. 
+**ON LINUX OR MAC OS X:** Consult the [How to Compile libxayagame in Ubuntu document](How-to-Compile-libxayagame-in-Ubuntu) for how to build libxayagame. 
 
 ## Compiling Hello World
 

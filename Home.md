@@ -40,7 +40,7 @@ Read [libxayagame Component Relationships](libxayagame-Component-Relationships) 
 
 In order to stay up-to-date with the latest improvements and feature additions, it's recommended to compile libxayagame on your own. Using git will keep your libxayagame code fresh with the latest version and compiling is very simple with the provided scripts in the "HOW TO" documents below. 
 
-See [here to compile libxayagame in Windows](How-to-Compile-libxayagame-in-Windows) or [here to compile libxayagame in Ubuntu](How-to-Compile-libxayagame-in-Ubuntu-short).
+See [here to compile libxayagame in Windows](How-to-Compile-libxayagame-in-Windows) or [here to compile libxayagame in Ubuntu](How-to-Compile-libxayagame-in-Ubuntu).
 
 # Step 4: Run xayad for Games
 
