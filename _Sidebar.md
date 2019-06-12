@@ -19,6 +19,10 @@
 
 <!-- * [Prerequisites](Prerequisites) -->
 
+### Build xayad
+
+* [Build xayad](Build-xayad)
+
 ### XAYA Specifications
 
 * [XAYA Specifications](https://github.com/xaya/xaya/tree/master/doc/xaya/)
