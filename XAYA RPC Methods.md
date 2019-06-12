@@ -129,7 +129,7 @@ This method registers a name on the XAYA blockchain. That name can then be used 
 
 It returns a `txid` if the transaction is successful or an error if it fails.
 
-	xaya-cli -rpcwallet=game.dat name_register "p/xaya" "{}"
+	xaya-cli -rpcwallet=game.dat name_register "p/yourname" "{}"
 
 The `txid` returned for that command is "c87eb7b9c71146a18f8ebaea93b74bfeb4795b265f151ba5a1e62ef32017bc34". 
 
@@ -145,9 +145,9 @@ This method updates the value associated with a name. It takes 2 mandatory param
 
 In order to make the best use of XAYA, developers should follow the format for name updates outlined in [Name and Value Restrictions](https://github.com/xaya/xaya/tree/master/doc/xaya/blockchain.md#name-and-value-restrictions-), [Moves](https://github.com/xaya/xaya/tree/master/doc/xaya/games.md#moves-), and [Sending Moves](https://github.com/xaya/xaya/tree/master/doc/xaya/interface.md#sending-moves).
 
-The following command updates the name `p/Name pending test 1` to an empty value, i.e. `{}`. (Remember that the name must exist in the wallet.)
+The following command updates the name `p/yourname` to an empty value, i.e. `{}`. (Remember that the name must exist in the wallet.)
 
-	xaya-cli -rpcwallet=game.dat name_update "p/Name pending test 1" "{}"
+	xaya-cli -rpcwallet=game.dat name_update "p/yourname" "{}"
 
 The return value for a `name_update` is a `txid`, e.g. "4909229f9d50690e7de9bd8fca10df8a554859eee4b64e441a9955fbf4d57253". 
 
