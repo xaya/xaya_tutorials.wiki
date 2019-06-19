@@ -25,8 +25,7 @@ Click in the side navigation panel for specific tasks.
 
 # Encrypt Vault Wallet
 
-It is **STRONGLY** recommended that you encrypt your vault wallet. This will help to 
-keep the CHI and blockchain assets in it secure.
+It is **STRONGLY** recommended that you encrypt your vault wallet. 
 
 You must back up your vault wallet after you encrypt it and ensure that you have 
 stored your password for it safely. Failure to do so could result in lost CHI 
