@@ -20,9 +20,9 @@ For neo-scrypt pool mining, use this modified ccminer:
 
 https://github.com/xaya/ccminer/releases/tag/v0.1
 
-Run the miner with the following algorithm option.
+Run the miner as shown. Note the algorithm option.
 
-    -a neoscrypt-xaya
+    ccminer -a neoscrypt-xaya -o http://127.0.0.1:8396/wallet/game.dat -O user:pass
 
 ## Solo Mine Neo-scrypt
 
