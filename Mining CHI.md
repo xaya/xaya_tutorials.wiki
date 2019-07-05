@@ -34,7 +34,7 @@ Run ccminer as shown below.
 
     ccminer -a neoscrypt -o http://127.0.0.1:8396/wallet/game.dat -O user:pass
 
-The user:pass is in the .cookie file in the [datadir](Data-Directory).
+If you did not set a user:pass in the [xaya.conf](xaya.conf) file, you can find the user:pass in the .cookie file in the [datadir](Data-Directory).
 
 
 
