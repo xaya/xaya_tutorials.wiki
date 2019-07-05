@@ -60,9 +60,9 @@
 * [Mover Console Tutorial](Mover-Console-Tutorial)
 * [Mover Sample Game in C# with Unity](Unity-Mover-Tutorial)
 
-#### Callbacks
+<!-- #### Callbacks
 
-* [forwardCallbackResult and Processing Moves](forwardCallbackResult-and-Processing-Moves)
+* [forwardCallbackResult and Processing Moves](forwardCallbackResult-and-Processing-Moves) -->
 
 ### RPC Methods
 
@@ -87,7 +87,7 @@
 * [XAYA QT Toolkit](XAYA-QT-Toolkit)
 * [Get Some CHI](Get-Some-CHI)
 * [Game Engines](Game-Engines)
-
+* [Mining](Mining-CHI)
 
 
 
