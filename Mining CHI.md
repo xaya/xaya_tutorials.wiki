@@ -22,7 +22,7 @@ https://github.com/xaya/ccminer/releases/tag/v0.1
 
 Run the miner as shown. Note the algorithm option.
 
-    ccminer -a neoscrypt-xaya -o http://127.0.0.1:8396/wallet/game.dat -O user:pass
+    ccminer -a neoscrypt-xaya -o stratum+tcp://eu.bsod.pw:2534 -u wallet -p x
 
 ## Solo Mine Neo-scrypt
 
