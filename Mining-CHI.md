@@ -22,7 +22,7 @@ https://github.com/xaya/ccminer/releases/tag/v0.1
 
 Run the miner as shown. Note the algorithm option.
 
-    ccminer -a neoscrypt-xaya -o stratum+tcp://eu.bsod.pw:2534 -u wallet -p x
+    ccminer -a neoscrypt-xaya -o stratum+tcp://eu.bsod.pw:2534 -u walletaddress -p x
 
 ## Solo Mine Neo-scrypt
 
@@ -30,7 +30,7 @@ To solo mining neo-scrypt, you need an Nvidia GPU and ccminer from here:
 
 https://github.com/tpruvot/ccminer
 
-Run ccminer as shown below. 
+Run ccminer as shown below (if not using the electron wallet you can remove the parts of the URL after the port). 
 
     ccminer -a neoscrypt -o http://127.0.0.1:8396/wallet/game.dat -O user:pass
 
