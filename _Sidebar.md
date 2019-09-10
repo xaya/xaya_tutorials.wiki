@@ -60,6 +60,10 @@
 * [Mover Console Tutorial](Mover-Console-Tutorial)
 * [Mover Sample Game in C# with Unity](Unity-Mover-Tutorial)
 
+##### Xayaships
+
+* [Xayaships](Xayaships) (How to get started playing)
+
 <!-- #### Callbacks
 
 * [forwardCallbackResult and Processing Moves](forwardCallbackResult-and-Processing-Moves) -->
