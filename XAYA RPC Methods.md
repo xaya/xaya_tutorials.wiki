@@ -141,17 +141,27 @@ This method updates the value associated with a name. It takes 2 mandatory param
 - **value**: Valid JSON passed as a string and containing data
 - **options**: This must be passed directly as a JSON object
 
-**NOTE:** When passing `options` to xaya-cli, it will automatically convert it to a JSON object, but when calling through a JSON-RPC library, you must cast `options` as a JSON object yourself.
+**NOTE:** When passing `options` to xaya-cli, it will automatically convert it to a JSON object, but when calling through a JSON-RPC library, you must cast `options` as a JSON object yourself. For example, if you're using C#, then you can use the BitcoinLib library (you can download that in the [Xaya tutorial code repository](https://github.com/xaya/XAYA_tutorial_code)) and Newtonsoft.Json. Your code to send a name to an address would create the JSON object something like this:
+
+```csharp
+    JObject job = new JObject();
+    job["destAddress"] = "CTDCpig1jfS1fRAhHoDQ2F3NwqWwuG1pVa";
+    string result = xayaCoinService.NameUpdate("p/yourname", "{}", job);
+```
 
 In order to make the best use of XAYA, developers should follow the format for name updates outlined in [Name and Value Restrictions](https://github.com/xaya/xaya/tree/master/doc/xaya/blockchain.md#name-and-value-restrictions-), [Moves](https://github.com/xaya/xaya/tree/master/doc/xaya/games.md#moves-), and [Sending Moves](https://github.com/xaya/xaya/tree/master/doc/xaya/interface.md#sending-moves).
 
 The following command updates the name `p/yourname` to an empty value, i.e. `{}`. (Remember that the name must exist in the wallet.)
 
-	xaya-cli -rpcwallet=game.dat name_update "p/yourname" "{}"
+    xaya-cli -rpcwallet=game.dat name_update "p/yourname" "{}"
 
 The return value for a `name_update` is a `txid`, e.g. "4909229f9d50690e7de9bd8fca10df8a554859eee4b64e441a9955fbf4d57253". 
 
 An error will be returned for unsuccessful calls, e.g. `Input tx not found in wallet (code -4)`.
+
+You can also send a XAYA name to an address. The following command illustrates this using xaya-cli:
+
+    xaya-cli -rpcwallet=game.dat name_update "p/yourname" "{}" "{\"destAddress\":\"CTDCpig1jfS1fRAhHoDQ2F3NwqWwuG1pV8\"}"
 
 This will likely be the most important RPC call for most game developers as it is how game moves are entered into the blockchain. 
 
