@@ -21,7 +21,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getbestblockhash 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getbestblockhash", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getbestblockhash", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getblock"><a>getblock "blockhash" ( verbosity ) 
 
@@ -73,7 +73,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getblock "00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblock", "params": ["00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblock", "params": ["00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 ##### <a id="getblockchaininfo"><a>getblockchaininfo
@@ -125,7 +125,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getblockchaininfo 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockchaininfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockchaininfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getblockcount"><a>getblockcount
 
@@ -136,7 +136,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getblockcount 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockcount", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockcount", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 ##### <a id="getblockhash"><a>getblockhash height
@@ -151,7 +151,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getblockhash 1000
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockhash", "params": [1000] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockhash", "params": [1000] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getblockheader"><a>getblockheader "hash" ( verbose )
 
@@ -184,7 +184,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getblockheader "00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockheader", "params": ["00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockheader", "params": ["00000000c937983704a73af28acdec37b049d214adbda81d7e2a3dd146f6ed09"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 ##### <a id="getblockstats"><a>getblockstats hash\_or\_height ( stats )
@@ -243,7 +243,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getblockstats 1000 '["minfeerate","avgfeerate"]'
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockstats", "params": [1000 '["minfeerate","avgfeerate"]'] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblockstats", "params": [1000 '["minfeerate","avgfeerate"]'] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 ##### <a id="getchaintips"><a>getchaintips
@@ -274,7 +274,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getchaintips 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getchaintips", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getchaintips", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 ##### <a id="getchaintxstats"><a>getchaintxstats ( nblocks blockhash )
@@ -298,7 +298,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getchaintxstats 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getchaintxstats", "params": [2016] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getchaintxstats", "params": [2016] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 ##### <a id="getdifficulty"><a>getdifficulty
@@ -313,7 +313,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getdifficulty 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getdifficulty", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getdifficulty", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getmempoolancestors"><a>getmempoolancestors txid ( verbose )
 
@@ -362,7 +362,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getmempoolancestors "mytxid"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmempoolancestors", "params": ["mytxid"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmempoolancestors", "params": ["mytxid"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 
@@ -414,7 +414,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getmempooldescendants "mytxid"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmempooldescendants", "params": ["mytxid"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmempooldescendants", "params": ["mytxid"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 
@@ -458,7 +458,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getmempoolentry "mytxid"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmempoolentry", "params": ["mytxid"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmempoolentry", "params": ["mytxid"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 ##### <a id="getmempoolinfo"><a>getmempoolinfo
@@ -477,7 +477,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getmempoolinfo 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmempoolinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmempoolinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 
@@ -529,7 +529,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getrawmempool true
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getrawmempool", "params": [true] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getrawmempool", "params": [true] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 
@@ -569,7 +569,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli gettxout "txid" 1
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "gettxout", "params": ["txid", 1] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "gettxout", "params": ["txid", 1] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 
@@ -616,7 +616,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli gettxoutsetinfo 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "gettxoutsetinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "gettxoutsetinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="preciousblock"><a>preciousblock "blockhash"
 
@@ -633,7 +633,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli preciousblock "blockhash"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "preciousblock", "params": ["blockhash"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "preciousblock", "params": ["blockhash"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="pruneblockchain"><a>pruneblockchain
 
@@ -646,7 +646,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli pruneblockchain 1000
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "pruneblockchain", "params": [1000] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "pruneblockchain", "params": [1000] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="savemempool"><a>savemempool
 
@@ -654,7 +654,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli savemempool 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "savemempool", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "savemempool", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="scantxoutset"><a>scantxoutset <action\> ( <scanobjects\> )
 
@@ -716,7 +716,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli verifychain 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "verifychain", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "verifychain", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="verifytxoutproof"><a>verifytxoutproof "proof"
 
@@ -793,7 +793,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli logging "[\"all\"]" "[\"http\"]"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "logging", "params": [["all"], "[libevent]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "logging", "params": [["all"], "[libevent]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="stop"><a>stop
 
@@ -808,7 +808,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli uptime 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "uptime", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "uptime", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 ## == <a id="Game"><a>Game ==
@@ -837,7 +837,7 @@ For more information on using this console type help-console. -->
 	Examples:
 	> xaya-cli game_sendupdates "huc" "e5062d76e5f50c42f493826ac9920b63a8def2626fd70a5cec707ec47a4c4651"
 	> xaya-cli game_sendupdates "huc" "e5062d76e5f50c42f493826ac9920b63a8def2626fd70a5cec707ec47a4c4651" "206c22b7fb26b24b344b5b238325916c8bae4513302403f9f8efaf8b4c3e61f4"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "game_sendupdates", "params": ["huc", "e5062d76e5f50c42f493826ac9920b63a8def2626fd70a5cec707ec47a4c4651"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "game_sendupdates", "params": ["huc", "e5062d76e5f50c42f493826ac9920b63a8def2626fd70a5cec707ec47a4c4651"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="trackedgames"><a>trackedgames ("command" "gameid")
 
@@ -861,7 +861,7 @@ For more information on using this console type help-console. -->
 	> xaya-cli trackedgames 
 	> xaya-cli trackedgames "add" "huc"
 	> xaya-cli trackedgames "remove" "huc"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "trackedgames", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "trackedgames", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ## == <a id="Generating"><a>Generating ==
 
@@ -925,7 +925,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli createauxblock "address"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createauxblock", "params": ["address"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createauxblock", "params": ["address"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="creatework"><a>creatework <address\>
 
@@ -948,7 +948,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli creatework "address"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "creatework", "params": ["address"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "creatework", "params": ["address"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getauxblock"><a>getauxblock (hash auxpow)
 
@@ -980,7 +980,7 @@ For more information on using this console type help-console. -->
 	Examples:
 	> xaya-cli getauxblock 
 	> xaya-cli getauxblock "hash" "serialised auxpow"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getauxblock", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getauxblock", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getblocktemplate"><a>getblocktemplate ( TemplateRequest )
 
@@ -1056,7 +1056,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getblocktemplate {"rules": ["segwit"]}
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblocktemplate", "params": [{"rules": ["segwit"]}] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblocktemplate", "params": [{"rules": ["segwit"]}] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getmininginfo"><a>getmininginfo
 
@@ -1075,7 +1075,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getmininginfo 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmininginfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getmininginfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getnetworkhashps"><a>getnetworkhashps ( nblocks height )
 
@@ -1095,7 +1095,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli getnetworkhashps 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkhashps", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkhashps", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getwork"><a>getwork ((hash) data)
 
@@ -1130,7 +1130,7 @@ For more information on using this console type help-console. -->
 	Examples:
 	> xaya-cli getwork 
 	> xaya-cli getwork "hash" "solved data"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getwork", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getwork", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="prioritisetransaction"><a>prioritisetransaction <txid\> <dummy value\> <fee delta\>
 
@@ -1150,7 +1150,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli prioritisetransaction "txid" 0.0 10000
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "prioritisetransaction", "params": ["txid", 0.0, 10000] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "prioritisetransaction", "params": ["txid", 0.0, 10000] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="submitauxblock"><a>submitauxblock <hash\> <auxpow\>
 
@@ -1165,7 +1165,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli submitauxblock "hash" "serialised auxpow"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitauxblock", "params": ["hash" "serialised auxpow"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitauxblock", "params": ["hash" "serialised auxpow"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="submitblock"><a>submitblock "hexdata"  ( "dummy" )
 
@@ -1180,7 +1180,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli submitblock "mydata"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitblock", "params": ["mydata"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitblock", "params": ["mydata"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="submitheader"><a>submitheader "hexdata"
 
@@ -1194,7 +1194,7 @@ For more information on using this console type help-console. -->
 	None
 	Examples:
 	> xaya-cli submitheader "aabbcc"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitheader", "params": ["aabbcc"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitheader", "params": ["aabbcc"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="submitwork"><a>submitwork (<hash\>) <data>
 
@@ -1212,7 +1212,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli submitwork "hash" "solved data"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitwork", "params": ["hash" "solved data"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitwork", "params": ["hash" "solved data"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ## == <a id="Names"><a>Names ==
 
@@ -1228,7 +1228,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli name_checkdb 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_checkdb", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_checkdb", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="name_history"><a>name\_history "name"
 
@@ -1257,7 +1257,7 @@ For more information on using this console type help-console. -->
 
 	Examples:
 	> xaya-cli name_history "myname"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_history", "params": ["myname"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_history", "params": ["myname"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="name_list"><a>name\_list ("name")
 
@@ -1287,7 +1287,7 @@ For more information on using this console type help-console. -->
 	Examples:
 	> xaya-cli name_list 
 	> xaya-cli name_list "myname"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_list", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_list", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="name_pending"><a>name\_pending ("name")
 
@@ -1317,7 +1317,7 @@ For more information on using this console type help-console. -->
 	]
 	> xaya-cli name_pending 
 	> xaya-cli name_pending "d/domob"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_pending", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_pending", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="name_register"><a>name\_register "name" "value" ("options")
 
@@ -1345,7 +1345,7 @@ For more information on using this console type help-console. -->
 	Examples:
 	> xaya-cli name_register "myname", "new-value"
 	> xaya-cli name_register "myname", "new-value", "NEX4nME5p3iyNK3gFh4FUeUriHXxEFemo9"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": ["myname", "new-value"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_register", "params": ["myname", "new-value"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="name_scan"><a>name\_scan ("start" ("count" ("options")))
 
@@ -1382,7 +1382,7 @@ List names in the database.
 	> xaya-cli name_scan 
 	> xaya-cli name_scan "d/abc"
 	> xaya-cli name_scan "d/abc" 10
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_scan", "params": ["d/abc"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_scan", "params": ["d/abc"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="name_show"><a>name\_show "name"
 
@@ -1408,7 +1408,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli name_show "myname"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_show", "params": ["myname"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_show", "params": ["myname"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="name_update"><a>name\_update "name" "value" ("options")
 
@@ -1435,7 +1435,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli name_update "myname", "new-value"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": ["myname", "new-value"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "name_update", "params": ["myname", "new-value"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="sendtoname"><a>sendtoname "name" amount ( "comment" "comment\_to" subtractfeefromamount replaceable conf\_target "estimate\_mode")
 
@@ -1465,7 +1465,7 @@ List names in the database.
 	> xaya-cli sendtoname "id/foobar" 0.1
 	> xaya-cli sendtoname "id/foobar" 0.1 "donation" "seans outpost"
 	> xaya-cli sendtoname "id/foobar" 0.1 "" "" true
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendtoname", "params": ["id/foobar", 0.1, "donation", "seans outpost"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendtoname", "params": ["id/foobar", 0.1, "donation", "seans outpost"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 ## == <a id="Network"><a>Network ==
@@ -1483,7 +1483,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli addnode "192.168.0.6:8334" "onetry"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "addnode", "params": ["192.168.0.6:8334", "onetry"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "addnode", "params": ["192.168.0.6:8334", "onetry"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="clearbanned"><a>clearbanned
 
@@ -1491,7 +1491,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli clearbanned 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "clearbanned", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "clearbanned", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="disconnectnode"><a>disconnectnode "[address]" [nodeid]
 
@@ -1508,8 +1508,8 @@ List names in the database.
 	Examples:
 	> xaya-cli disconnectnode "192.168.0.6:8333"
 	> xaya-cli disconnectnode "" 1
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "disconnectnode", "params": ["192.168.0.6:8333"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "disconnectnode", "params": ["", 1] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "disconnectnode", "params": ["192.168.0.6:8333"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "disconnectnode", "params": ["", 1] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getaddednodeinfo"><a>getaddednodeinfo ( "node" )
 
@@ -1536,7 +1536,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli getaddednodeinfo "192.168.0.201"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaddednodeinfo", "params": ["192.168.0.201"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaddednodeinfo", "params": ["192.168.0.201"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getconnectioncount"><a>getconnectioncount
 
@@ -1547,7 +1547,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli getconnectioncount 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getconnectioncount", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getconnectioncount", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getnettotals"><a>getnettotals
 
@@ -1572,7 +1572,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli getnettotals 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnettotals", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnettotals", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getnetworkinfo"><a>getnetworkinfo
 
@@ -1613,7 +1613,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli getnetworkinfo 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnetworkinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getnodeaddresses"><a>getnodeaddresses ( count )
 
@@ -1635,7 +1635,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli getnodeaddresses 8
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnodeaddresses", "params": [8] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnodeaddresses", "params": [8] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getpeerinfo"><a>getpeerinfo
 
@@ -1687,7 +1687,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli getpeerinfo 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getpeerinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getpeerinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="listbanned"><a>listbanned
 
@@ -1695,7 +1695,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli listbanned 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listbanned", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listbanned", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="ping"><a>ping
 
@@ -1705,7 +1705,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli ping 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "ping", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "ping", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="setban"><a>setban "subnet" "add|remove" (bantime) (absolute)
 
@@ -1720,7 +1720,7 @@ List names in the database.
 	Examples:
 	> xaya-cli setban "192.168.0.6" "add" 86400
 	> xaya-cli setban "192.168.0.0/24" "add"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "setban", "params": ["192.168.0.6", "add", 86400] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "setban", "params": ["192.168.0.6", "add", 86400] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="setnetworkactive"><a>setnetworkactive true|false
 
@@ -1867,8 +1867,8 @@ List names in the database.
 	Examples:
 	> xaya-cli createrawtransaction "[{\"txid\":\"myid\",\"vout\":0}]" "[{\"address\":0.01}]"
 	> xaya-cli createrawtransaction "[{\"txid\":\"myid\",\"vout\":0}]" "[{\"data\":\"00010203\"}]"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createrawtransaction", "params": ["[{\"txid\":\"myid\",\"vout\":0}]", "[{\"address\":0.01}]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createrawtransaction", "params": ["[{\"txid\":\"myid\",\"vout\":0}]", "[{\"data\":\"00010203\"}]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createrawtransaction", "params": ["[{\"txid\":\"myid\",\"vout\":0}]", "[{\"address\":0.01}]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createrawtransaction", "params": ["[{\"txid\":\"myid\",\"vout\":0}]", "[{\"data\":\"00010203\"}]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="decodepsbt"><a>decodepsbt "psbt"
 
@@ -2020,7 +2020,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli decoderawtransaction "hexstring"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "decoderawtransaction", "params": ["hexstring"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "decoderawtransaction", "params": ["hexstring"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="decodescript"><a>decodescript "hexstring"
 
@@ -2044,7 +2044,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli decodescript "hexstring"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "decodescript", "params": ["hexstring"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "decodescript", "params": ["hexstring"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="finalizepsbt"><a>finalizepsbt "psbt" ( extract )
 
@@ -2203,7 +2203,7 @@ List names in the database.
 	Examples:
 	> xaya-cli getrawtransaction "mytxid"
 	> xaya-cli getrawtransaction "mytxid" true
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getrawtransaction", "params": ["mytxid", true] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getrawtransaction", "params": ["mytxid", true] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 	> xaya-cli getrawtransaction "mytxid" false "myblockhash"
 	> xaya-cli getrawtransaction "mytxid" true "myblockhash"
 
@@ -2237,7 +2237,7 @@ List names in the database.
 	}
 	> xaya-cli namerawtransaction "raw tx hex" 1 "{\"op\":\"name_register\",\"name\":\"my-name\",\"value\":\"new value\"
 	> xaya-cli namerawtransaction "raw tx hex" 1 "{\"op\":\"name_update\",\"name\":\"my-name\",\"value\":\"new value\"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "namerawtransaction", "params": ["raw tx hex", 1, "{\"op\":\"name_update\",\"name\":\"my-name\",\"value\":\"new value\"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "namerawtransaction", "params": ["raw tx hex", 1, "{\"op\":\"name_update\",\"name\":\"my-name\",\"value\":\"new value\"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="sendrawtransaction"><a>sendrawtransaction "hexstring" ( allowhighfees )
 
@@ -2263,7 +2263,7 @@ List names in the database.
 	> xaya-cli sendrawtransaction "signedhex"
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendrawtransaction", "params": ["signedhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendrawtransaction", "params": ["signedhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="signrawtransactionwithkey"><a>signrawtransactionwithkey "hexstring" ["privatekey1",...] ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] sighashtype )
 
@@ -2317,7 +2317,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli signrawtransactionwithkey "myhex"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signrawtransactionwithkey", "params": ["myhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signrawtransactionwithkey", "params": ["myhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="testmempoolaccept"><a>testmempoolaccept ["rawtxs"] ( allowhighfees )
 
@@ -2353,7 +2353,7 @@ List names in the database.
 	> xaya-cli testmempoolaccept "signedhex"
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "testmempoolaccept", "params": [["signedhex"]] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "testmempoolaccept", "params": [["signedhex"]] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ## == <a id="Util"><a>Util ==
 
@@ -2383,7 +2383,7 @@ List names in the database.
 	> xaya-cli createmultisig 2 "[\"03789ed0bb717d88f7d321a368d905e7430207ebbd82bd342cf11ae157a7ace5fd\",\"03dbc6764b8884a92e871274b87583e6d5c2a58819473e17e107ef3f6aa5a61626\"]"
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createmultisig", "params": [2, "[\"03789ed0bb717d88f7d321a368d905e7430207ebbd82bd342cf11ae157a7ace5fd\",\"03dbc6764b8884a92e871274b87583e6d5c2a58819473e17e107ef3f6aa5a61626\"]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createmultisig", "params": [2, "[\"03789ed0bb717d88f7d321a368d905e7430207ebbd82bd342cf11ae157a7ace5fd\",\"03dbc6764b8884a92e871274b87583e6d5c2a58819473e17e107ef3f6aa5a61626\"]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="estimatesmartfee"><a>estimatesmartfee conf\_target ("estimate_mode")
 
@@ -2439,7 +2439,7 @@ List names in the database.
 	> xaya-cli verifymessage "1D1ZrZNe3JUo7ZycKEYQQiQAWd9y54F4XX" "signature" "my message"
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signmessagewithprivkey", "params": ["privkey", "my message"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signmessagewithprivkey", "params": ["privkey", "my message"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="validateaddress"><a>validateaddress "address"
 
@@ -2465,7 +2465,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli validateaddress "CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "validateaddress", "params": ["CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "validateaddress", "params": ["CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="verifymessage"><a>verifymessage "address" "signature" "message"
 
@@ -2491,7 +2491,7 @@ List names in the database.
 	> xaya-cli verifymessage "CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT" "signature" "my message"
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "verifymessage", "params": ["CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT", "signature", "my message"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "verifymessage", "params": ["CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT", "signature", "my message"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 ## == <a id="Wallet"><a>Wallet ==
@@ -2512,7 +2512,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli abandontransaction "1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "abandontransaction", "params": ["1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "abandontransaction", "params": ["1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="abortrescan"><a>abortrescan
 
@@ -2527,7 +2527,7 @@ List names in the database.
 	> xaya-cli abortrescan 
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "abortrescan", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "abortrescan", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="addmultisigaddress"><a>addmultisigaddress nrequired ["key",...] ( "label" "address\_type" )
 
@@ -2559,7 +2559,7 @@ List names in the database.
 	> xaya-cli addmultisigaddress 2 "[\"CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT\",\"CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT\"]"
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "addmultisigaddress", "params": [2, "[\"CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT\",\"CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT\"]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "addmultisigaddress", "params": [2, "[\"CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT\",\"CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT\"]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="backupwallet"><a>backupwallet "destination"
 
@@ -2570,7 +2570,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli backupwallet "backup.dat"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "backupwallet", "params": ["backup.dat"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "backupwallet", "params": ["backup.dat"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="bumpfee"><a>bumpfee "txid" ( options ) 
 
@@ -2637,7 +2637,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli createwallet "testwallet"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createwallet", "params": ["testwallet"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "createwallet", "params": ["testwallet"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="dumpprivkey"><a>dumpprivkey "address"
 
@@ -2653,7 +2653,7 @@ List names in the database.
 	Examples:
 	> xaya-cli dumpprivkey "myaddress"
 	> xaya-cli importprivkey "mykey"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "dumpprivkey", "params": ["myaddress"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "dumpprivkey", "params": ["myaddress"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="dumpwallet"><a>dumpwallet "filename"
 
@@ -2672,7 +2672,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli dumpwallet "test"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "dumpwallet", "params": ["test"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "dumpwallet", "params": ["test"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="encryptwallet"><a>encryptwallet "passphrase"
 
@@ -2700,7 +2700,7 @@ List names in the database.
 	> xaya-cli walletlock 
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "encryptwallet", "params": ["my pass phrase"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "encryptwallet", "params": ["my pass phrase"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getaddressesbylabel"><a>getaddressesbylabel "label"
 
@@ -2718,7 +2718,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli getaddressesbylabel "tabby"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaddressesbylabel", "params": ["tabby"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaddressesbylabel", "params": ["tabby"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getaddressinfo"><a>getaddressinfo "address"
 
@@ -2767,7 +2767,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli getaddressinfo "1PSSGeFHDnKNxiEyFrD1wcEaHr9hrQDDWc"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaddressinfo", "params": ["1PSSGeFHDnKNxiEyFrD1wcEaHr9hrQDDWc"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getaddressinfo", "params": ["1PSSGeFHDnKNxiEyFrD1wcEaHr9hrQDDWc"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getbalance"><a>getbalance ( "(dummy)" minconf include\_watchonly )
 
@@ -2792,7 +2792,7 @@ List names in the database.
 	> xaya-cli getbalance "*" 6
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getbalance", "params": ["*", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getbalance", "params": ["*", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getnewaddress"><a>getnewaddress ( "label" "address\_type" )
 
@@ -2809,7 +2809,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli getnewaddress 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnewaddress", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getnewaddress", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getrawchangeaddress"><a>getrawchangeaddress ( "address\_type" )
 
@@ -2824,7 +2824,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli getrawchangeaddress 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getrawchangeaddress", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getrawchangeaddress", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getreceivedbyaddress"><a>getreceivedbyaddress "address" ( minconf )
 
@@ -2849,7 +2849,7 @@ List names in the database.
 	> xaya-cli getreceivedbyaddress "CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT" 6
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getreceivedbyaddress", "params": ["CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getreceivedbyaddress", "params": ["CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getreceivedbylabel"><a>getreceivedbylabel "label" ( minconf )
 
@@ -2874,7 +2874,7 @@ List names in the database.
 	> xaya-cli getreceivedbylabel "tabby" 6
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getreceivedbylabel", "params": ["tabby", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getreceivedbylabel", "params": ["tabby", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="gettransaction"><a>gettransaction "txid" ( include\_watchonly )
 
@@ -2918,7 +2918,7 @@ List names in the database.
 	Examples:
 	> xaya-cli gettransaction "1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d"
 	> xaya-cli gettransaction "1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d" true
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "gettransaction", "params": ["1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "gettransaction", "params": ["1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="getunconfirmedbalance"><a>getunconfirmedbalance
 
@@ -2948,7 +2948,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli getwalletinfo 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getwalletinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getwalletinfo", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="importaddress"><a>importaddress "address" ( "label" rescan p2sh )
 
@@ -2976,7 +2976,7 @@ List names in the database.
 	> xaya-cli importaddress "myaddress" "testing" false
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importaddress", "params": ["myaddress", "testing", false] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importaddress", "params": ["myaddress", "testing", false] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="importmulti"><a>importmulti "requests" ( "options" )
 
@@ -3046,7 +3046,7 @@ List names in the database.
 	> xaya-cli importprivkey "mykey" "" false
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importprivkey", "params": ["mykey", "testing", false] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importprivkey", "params": ["mykey", "testing", false] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="importprunedfunds"><a>importprunedfunds
 
@@ -3077,7 +3077,7 @@ List names in the database.
 	> xaya-cli importpubkey "mypubkey" "testing" false
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importpubkey", "params": ["mypubkey", "testing", false] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importpubkey", "params": ["mypubkey", "testing", false] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="importwallet"><a>importwallet "filename"
 
@@ -3095,7 +3095,7 @@ List names in the database.
 	> xaya-cli importwallet "test"
 
 	Import using the json rpc call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importwallet", "params": ["test"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importwallet", "params": ["test"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="keypoolrefill"><a>keypoolrefill ( newsize )
 
@@ -3106,7 +3106,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli keypoolrefill 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "keypoolrefill", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "keypoolrefill", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="listaddressgroupings"><a>listaddressgroupings
 
@@ -3129,7 +3129,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli listaddressgroupings 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listaddressgroupings", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listaddressgroupings", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="listlabels"><a>listlabels ( "purpose" )
 
@@ -3156,7 +3156,7 @@ List names in the database.
 	> xaya-cli listlabels send
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listlabels", "params": [receive] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listlabels", "params": [receive] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="listlockunspent"><a>listlockunspent
 
@@ -3187,7 +3187,7 @@ List names in the database.
 	> xaya-cli lockunspent true "[{\"txid\":\"a08e6907dbbd3d809776dbfc5d82e371b764ed838b5655e72f463568df1aadf0\",\"vout\":1}]"
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listlockunspent", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listlockunspent", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="listreceivedbyaddress"><a>listreceivedbyaddress ( minconf include\_empty include\_watchonly address\_filter )
 
@@ -3218,8 +3218,8 @@ List names in the database.
 	Examples:
 	> xaya-cli listreceivedbyaddress 
 	> xaya-cli listreceivedbyaddress 6 true
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbyaddress", "params": [6, true, true] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbyaddress", "params": [6, true, true, "1M72Sfpbz1BPpXFHz9m3CdqATR44Jvaydd"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbyaddress", "params": [6, true, true] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbyaddress", "params": [6, true, true, "1M72Sfpbz1BPpXFHz9m3CdqATR44Jvaydd"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="listreceivedbylabel"><a>listreceivedbylabel ( minconf include\_empty include\_watchonly)
 
@@ -3244,7 +3244,7 @@ List names in the database.
 	Examples:
 	> xaya-cli listreceivedbylabel 
 	> xaya-cli listreceivedbylabel 6 true
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbylabel", "params": [6, true, true] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listreceivedbylabel", "params": [6, true, true] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="listsinceblock"><a>listsinceblock ( "blockhash" target\_confirmations include\_watchonly include\_removed )
 
@@ -3293,7 +3293,7 @@ List names in the database.
 	Examples:
 	> xaya-cli listsinceblock 
 	> xaya-cli listsinceblock "000000000000000bacf66f7497b7dc45ef753ee9a7d38571037cdb1a57f663ad" 6
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listsinceblock", "params": ["000000000000000bacf66f7497b7dc45ef753ee9a7d38571037cdb1a57f663ad", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listsinceblock", "params": ["000000000000000bacf66f7497b7dc45ef753ee9a7d38571037cdb1a57f663ad", 6] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="listtransactions"><a>listtransactions (dummy count skip include\_watchonly)
 
@@ -3342,7 +3342,7 @@ List names in the database.
 	> xaya-cli listtransactions "*" 20 100
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listtransactions", "params": ["*", 20, 100] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listtransactions", "params": ["*", 20, 100] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="listunspent"><a>listunspent ( minconf maxconf  ["addresses",...] [include\_unsafe] [query\_options])
 
@@ -3392,9 +3392,9 @@ List names in the database.
 	Examples
 	> xaya-cli listunspent 
 	> xaya-cli listunspent 6 9999999 "[\"CZDygWaDAfC3umFjcZVJZ2jpuVLd9n6VWg\",\"CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT\"]"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listunspent", "params": [6, 9999999 "[\"CZDygWaDAfC3umFjcZVJZ2jpuVLd9n6VWg\",\"CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT\"]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listunspent", "params": [6, 9999999 "[\"CZDygWaDAfC3umFjcZVJZ2jpuVLd9n6VWg\",\"CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT\"]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 	> xaya-cli listunspent 6 9999999 '[]' true '{ "minimumAmount": 0.005 }'
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listunspent", "params": [6, 9999999, [] , true, { "minimumAmount": 0.005 } ] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listunspent", "params": [6, 9999999, [] , true, { "minimumAmount": 0.005 } ] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="listwalletdir"><a>listwalletdir
 
@@ -3410,7 +3410,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli listwalletdir 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listwalletdir", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listwalletdir", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="listwallets"><a>listwallets
 
@@ -3425,7 +3425,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli listwallets 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listwallets", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "listwallets", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="loadwallet"><a>loadwallet "filename"
 
@@ -3444,7 +3444,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli loadwallet "test.dat"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "loadwallet", "params": ["test.dat"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "loadwallet", "params": ["test.dat"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="lockunspent"><a>lockunspent unlock ([{"txid":"txid","vout":n},...])
 
@@ -3485,7 +3485,7 @@ List names in the database.
 	> xaya-cli lockunspent true "[{\"txid\":\"a08e6907dbbd3d809776dbfc5d82e371b764ed838b5655e72f463568df1aadf0\",\"vout\":1}]"
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "lockunspent", "params": [false, "[{\"txid\":\"a08e6907dbbd3d809776dbfc5d82e371b764ed838b5655e72f463568df1aadf0\",\"vout\":1}]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "lockunspent", "params": [false, "[{\"txid\":\"a08e6907dbbd3d809776dbfc5d82e371b764ed838b5655e72f463568df1aadf0\",\"vout\":1}]"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="removeprunedfunds"><a>removeprunedfunds "txid"
 
@@ -3498,7 +3498,7 @@ List names in the database.
 	> xaya-cli removeprunedfunds "a8d0c0184dde994a09ec054286f1ce581bebf46446a512166eae7628734ea0a5"
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "removeprunedfunds", "params": ["a8d0c0184dde994a09ec054286f1ce581bebf46446a512166eae7628734ea0a5"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "removeprunedfunds", "params": ["a8d0c0184dde994a09ec054286f1ce581bebf46446a512166eae7628734ea0a5"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="rescanblockchain"><a>rescanblockchain ("start\_height") ("stop\_height")
 
@@ -3516,7 +3516,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli rescanblockchain 100000 120000
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "rescanblockchain", "params": [100000, 120000] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "rescanblockchain", "params": [100000, 120000] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="sendmany"><a>sendmany "" {"address":amount,...} ( minconf "comment" ["address",...] replaceable conf\_target "estimate\_mode")
 
@@ -3563,7 +3563,7 @@ List names in the database.
 	> xaya-cli sendmany "" "{\"CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT\":0.01,\"CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT\":0.02}" 1 "" "[\"CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT\",\"CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT\"]"
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendmany", "params": ["", {"CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT":0.01,"CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT":0.02}, 6, "testing"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendmany", "params": ["", {"CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT":0.01,"CJ12BVLi6tx2mST1Z4BSANNeztHunz9LT":0.02}, 6, "testing"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="sendtoaddress"><a>sendtoaddress "address" amount ( "comment" "comment\_to" subtractfeefromamount replaceable conf\_target "estimate\_mode")
 
@@ -3593,7 +3593,7 @@ List names in the database.
 	> xaya-cli sendtoaddress "CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT" 0.1
 	> xaya-cli sendtoaddress "CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT" 0.1 "donation" "seans outpost"
 	> xaya-cli sendtoaddress "CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT" 0.1 "" "" true
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendtoaddress", "params": ["CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT", 0.1, "donation", "seans outpost"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sendtoaddress", "params": ["CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT", 0.1, "donation", "seans outpost"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="sethdseed"><a>sethdseed ( "newkeypool" "seed" )
 
@@ -3614,7 +3614,7 @@ List names in the database.
 	> xaya-cli sethdseed 
 	> xaya-cli sethdseed false
 	> xaya-cli sethdseed true "wifkey"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sethdseed", "params": [true, "wifkey"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "sethdseed", "params": [true, "wifkey"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="setlabel"><a>setlabel "address" "label"
 
@@ -3626,7 +3626,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli setlabel "CeLpk96XKcgSpMNk3NVLSDNFUmur17Ng5S" "tabby"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "setlabel", "params": ["CeLpk96XKcgSpMNk3NVLSDNFUmur17Ng5S", "tabby"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "setlabel", "params": ["CeLpk96XKcgSpMNk3NVLSDNFUmur17Ng5S", "tabby"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="settxfee"><a>settxfee amount
 
@@ -3640,7 +3640,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli settxfee 0.00001
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "settxfee", "params": [0.00001] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "settxfee", "params": [0.00001] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="signmessage"><a>signmessage "address" "message"
 
@@ -3665,7 +3665,7 @@ List names in the database.
 	> xaya-cli verifymessage "CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT" "signature" "my message"
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signmessage", "params": ["CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT", "my message"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signmessage", "params": ["CJDPZBVLi6tx2mST1Z4BSANNeztHunz9LT", "my message"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="signrawtransactionwithwallet"><a>signrawtransactionwithwallet "hexstring" ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] sighashtype )
 
@@ -3713,7 +3713,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli signrawtransactionwithwallet "myhex"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signrawtransactionwithwallet", "params": ["myhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "signrawtransactionwithwallet", "params": ["myhex"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="unloadwallet"><a>unloadwallet ( "wallet\_name" )
 
@@ -3724,7 +3724,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli unloadwallet wallet_name
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "unloadwallet", "params": [wallet_name] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "unloadwallet", "params": [wallet_name] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="walletcreatefundedpsbt"><a>walletcreatefundedpsbt [{"txid":"id","vout":n},...] [{"address":amount},{"data":"hex"},...] ( locktime ) ( replaceable ) ( options bip32derivs )
 
@@ -3808,7 +3808,7 @@ List names in the database.
 	> xaya-cli walletlock 
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "walletlock", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "walletlock", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="walletpassphrase"><a>walletpassphrase "passphrase" timeout
 
@@ -3832,7 +3832,7 @@ List names in the database.
 	> xaya-cli walletlock 
 
 	As a JSON-RPC call
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "walletpassphrase", "params": ["my pass phrase", 60] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "walletpassphrase", "params": ["my pass phrase", 60] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="walletpassphrasechange"><a>walletpassphrasechange "oldpassphrase" "newpassphrase"
 
@@ -3844,7 +3844,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli walletpassphrasechange "old one" "new one"
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "walletpassphrasechange", "params": ["old one", "new one"] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "walletpassphrasechange", "params": ["old one", "new one"] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 ##### <a id="walletprocesspsbt"><a>walletprocesspsbt "psbt" ( sign "sighashtype" bip32derivs )
 
@@ -3892,7 +3892,7 @@ List names in the database.
 
 	Examples:
 	> xaya-cli getzmqnotifications 
-	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getzmqnotifications", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8336/
+	> curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getzmqnotifications", "params": [] }' -H 'content-type: text/plain;' http://127.0.0.1:8396/
 
 
 
