@@ -104,7 +104,7 @@ Next, you'll need to create address so that you can mine regtestnet CHI into. Th
 
 	xaya-cli -regtest getnewaddress "My label"
 
-That will output an address for you, e.g. "ceeABTxXdFaeL4eJKrAHqEatXXb7mwk1tS". You can also check that it is in your restestnet wallet in the QT client through File > Receiving addresses...
+That will output an address for you, e.g. "ceeABTxXdFaeL4eJKrAHqEatXXb7mwk1tS". You can also check that it is in your restestnet wallet in the QT client through Window > Receiving addresses...
 
 ![A new regtestnet CHI address](img/New%20regtestnet%20address.png)
 
