@@ -10,6 +10,8 @@ Type help for an overview of available commands.
 
 For more information on using this console type help-console. -->
 
+**NOTE:** The `curl` commands are for use on Linux systems. To use them in a Windows command line, you must escape all the quotes `"` as `\"` and **then** change the single quotes `'` to double quotes `"`. 
+
 ## == <a id="Blockchain"><a>Blockchain ==
 
 ##### <a id="getbestblockhash"><a>getbestblockhash
