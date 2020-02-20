@@ -20,7 +20,7 @@ Click the X in the upper-right corner to close the terminal and restart MSYS2 Mi
 
 Next, run this command to get and run the script that will build libxayagame for you.
 
-	curl https://raw.githubusercontent.com/xaya/XAYA_tutorial_code/master/libxayagame/Compile-scripts/build.sh; ./build.sh
+	curl -o https://raw.githubusercontent.com/xaya/XAYA_tutorial_code/master/libxayagame/Compile-scripts/build.sh; ./build.sh
 
 Done!
 
