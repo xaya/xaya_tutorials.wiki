@@ -224,7 +224,7 @@ There are several important numbers we need. The 0.01 for the name is ignored.
 1. The amount of tx fees that we wish to spend. This can be any amount. For our purposes here we will pay 0.001 CHI
 1. The amount of change which is 50 - (10 + 0.001) = 39.999
 
-Note that the tx fee is never explicitly stated. It is the difference between #1 above and the sum of #2 and #3, i.e. #4.
+Note that the tx fee is never explicitly stated but you must explicitly factor it into your math. The change is the difference between #1 above and the sum of #2 and #3, i.e. #4.
 
     outaddr=39.999:cRL9Eyb4TAJuK81RK8dSkBFYvP5XVq42ap
 
