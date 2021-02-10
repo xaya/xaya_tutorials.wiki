@@ -13,16 +13,22 @@ The following are 2 pools you can mine with.
 
 - SHA-256d: [F2Pool](https://www.f2pool.com/)
 - Neo-scrypt: [BSOD.pw](https://bsod.pw/en/)
+- Neo-scrypt: [Zergpool](https://zergpool.com/site/mining?algo=neoscrypt-xaya)
+- Neo-scrypt: [F2pool](https://www.f2pool.com/coin/xaya)
 
 ### Neo-scrypt Pool Mining
 
-For neo-scrypt pool mining, use this modified ccminer:
+For neo-scrypt pool mining, use this modified ccminer for Nvidia GPUs:
 
 https://github.com/xaya/ccminer/releases/tag/v0.1
 
 Run the miner as shown. Note the algorithm option.
 
     ccminer -a neoscrypt-xaya -o stratum+tcp://eu.bsod.pw:2534 -u walletaddress -p x
+
+You can also use this for AMD GPUs
+
+https://github.com/fancyIX/sgminer-phi2-branch/releases
 
 ## Solo Mine Neo-scrypt
 
