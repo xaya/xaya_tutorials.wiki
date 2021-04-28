@@ -14,7 +14,7 @@ Update with pacman as follows.
 
 	pacman -Syuu
 
-Click the X in the upper-right corner to close the terminal and restart MSYS2 MingGW 64-bit again. 
+Type 'Y' to close the terminal and restart MSYS2 MingGW 64-bit again. 
 
 ## Build & Install libxayagame
 
