@@ -16,6 +16,7 @@ The following are pools you can mine with.
 - Neo-scrypt: [Zergpool](https://zergpool.com/site/mining?algo=neoscrypt-xaya)
 - Neo-scrypt: [F2pool](https://www.f2pool.com/coin/xaya)
 - Neo-scrypt: [zpool](https://zpool.ca/coins)
+- Neo-scrypt: [flarehashr](https://yiimp.flarehashr.com/ )
 
 ### Neo-scrypt Pool Mining
 
