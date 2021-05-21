@@ -9,12 +9,13 @@ SHA-256d miners receive 25% of the block rewards while neo-scrypt miners receive
 
 ## Mining Pools
 
-The following are 2 pools you can mine with.
+The following are pools you can mine with.
 
 - SHA-256d: [F2Pool](https://www.f2pool.com/)
 - Neo-scrypt: [BSOD.pw](https://bsod.pw/en/)
 - Neo-scrypt: [Zergpool](https://zergpool.com/site/mining?algo=neoscrypt-xaya)
 - Neo-scrypt: [F2pool](https://www.f2pool.com/coin/xaya)
+- Neo-scrypt: [zpool](https://zpool.ca/coins)
 
 ### Neo-scrypt Pool Mining
 
