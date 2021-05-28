@@ -30,6 +30,12 @@ Done!
 
 Congratulations! You've just built your own GSP using libxayagame. You can now proceed on to the [Hello World in C++ tutorial](Hello-World-C--) where we'll put libxayagame to good use! 
 
+## Building Lite Mode support files
+
+Run this command to get and run the script that will build libxayagame for you.
+
+	curl -o ./buildLiteMode.sh https://raw.githubusercontent.com/xaya/XAYA_tutorial_code/master/libxayagame/Compile-scripts/buildLiteMode.sh; ./buildLiteMode.sh
+
 ## Update libxayagame
 
 We update libxayagame periodically. If you wish to update your build, enter the following into the same MSYS2 MingGW 64-bit terminal that you used above. 
