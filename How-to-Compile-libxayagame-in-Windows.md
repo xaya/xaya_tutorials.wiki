@@ -6,7 +6,7 @@ In this tutorial, we'll compile libxayagame for C++ so that we can use it in oth
 
 Download MSYS2 x86_64 (https://www.msys2.org/) from this link: 
 
-https://repo.msys2.org/distrib/x86_64/msys2-x86_64-20210419.exe
+https://github.com/msys2/msys2-installer/releases/download/2022-01-28/msys2-x86_64-20220128.exe
 
 Install into default path `C:/msys64` then run MSYS2 MingGW 64-bit (**NOT** the 32-bit version) from your Start menu.
 
