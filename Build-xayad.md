@@ -15,19 +15,6 @@ Issue the following command to install dependencies.
 
     sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3 libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-test-dev libboost-thread-dev
 
-## Install Berkeley DB 4.8
-
-You will need Berkeley DB version 4.8. The easiest way to get that is through using the following commands.
-
-    sudo apt-get install software-properties-common
-    sudo add-apt-repository ppa:bitcoin/bitcoin ﻿﻿﻿﻿
-
-If you get an error, press ENTER to continue. 
-
-Follow up the Berkeley DB installation with an update.
-
-    sudo apt-get update
-
 ## Build xayad
 
 Next, build and install xayad with the commands below. 
