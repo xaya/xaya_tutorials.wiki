@@ -38,7 +38,7 @@ Regarding `make -j2`, "2" is the number of cores to use to build xayad. Choose a
 
     git clone https://github.com/xaya/xaya
     cd xaya
-    git checkout 1.2
+    git checkout 1.7
     ./autogen.sh
     ./configure
     make -j2
