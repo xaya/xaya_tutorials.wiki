@@ -99,7 +99,7 @@ The next thing to do is to explore other documentation linked in the sidebar nav
 
 # Developer Support
 
-If you have questions, visit the [XAYA Development forum](https://forum.xaya.io/forum/6-development/). You can ask questions and get answers there. 
+If you have questions, visit the [XAYA Development Discord channel](https://discord.gg/sFfuK7F). You can ask questions and get answers there. 
 
 ************
 
@@ -220,7 +220,7 @@ In particular, important topics are:
 
 The specifications are required reading. Other documents will refer to specific sections of the specifications. 
 
-**NOTE:** The specifications contain some difficult material. You do not need to understand it all at once. However, as you progress you should refer back to it from time to time. If you don't understand something, just move on. You can also post in the [XAYA Development forums](https://forum.xaya.io/forum/6-development/).
+**NOTE:** The specifications contain some difficult material. You do not need to understand it all at once. However, as you progress you should refer back to it from time to time. If you don't understand something, just move on. You can also post in the [XAYA Development Discord channel](https://discord.gg/sFfuK7F).
 
 # XAYA RPC 
 
