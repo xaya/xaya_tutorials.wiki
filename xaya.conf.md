@@ -4,7 +4,7 @@ The xaya.conf file in the data directory lets you set default options for xayad.
 
 These options are set whether you run xayad directly, run the XAYA QT wallet, or run the XAYA Electron wallet. 
 
-You can find an example xaya.conf file in the [XAYA Core respository here](https://github.com/xaya/xaya/blob/master/share/examples/xaya.conf).
+You can find an example xaya.conf file in the [XAYA Core respository here](https://github.com/xaya/xaya/blob/1.8/share/examples/xaya.conf) or [here](https://github.com/xaya/XAYA_tutorial_code/examples/xaya-generated.conf) and a different (older) one [here](https://github.com/xaya/XAYA_tutorial_code/examples/xaya.conf).
 
 You can get a complete list of options with descriptions by running this command:
 

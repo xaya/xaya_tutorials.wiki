@@ -15,7 +15,7 @@ For standard startup options needed for XAYA, consult [Running xayad for Games h
 Daemon options are used to start xayad. You can set them:
 
 - In a shortcut to xayad
-- In the [xaya.conf](xaya-conf) file in the [data directory](data-directory)
+- In the [xaya.conf](xaya.conf) file in the [data directory](data-directory)
 - In command line arguments when running xayad
 
 You can also start the XAYA QT wallet or XAYA Electron wallet the same way as above. They will pass the options to xayad when it starts up. 
