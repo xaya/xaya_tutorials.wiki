@@ -13,7 +13,7 @@ The following documents how to get Xayaships up and running and how to play the 
 
 The first thing you need is the Xaya Electron wallet. Download it from the Xaya Download page here:
 
-https://xaya.io/wallet_downloads-2/
+https://xaya.io/wallet
 
 When you install the wallet, there’s an option to download the blockchain. This will significantly accelerate the blockchain synchronisation. Choose “Yes” if your blockchain isn’t already sync’d. The blockchain will then quickly synchronise.
 
