@@ -10,6 +10,14 @@ The XAYA daemon (xayad) is packaged in the XAYA QT wallet download. You can find
 
 In addition to the QT wallet, an Electron wallet is available. It's the primary wallet for end users and is designed to be used with games. It is also packaged with xayad. You can find that [here](https://github.com/xaya/xaya_electron/releases).
 
+# SPV (lite) Wallet
+
+The Xaya Electrum CHI wallet is an Simple Payment Verification (SPV) wallet or "lite" wallet. It doesn't download the entire blockchain so it is much faster and easier to get up and running with for end users. It is also used in headless mode (no GUI or visible interface) for "Simple Mode" in games running on the Xaya blockchain, e.g. Treat Fighter and Taurion. 
+
+## Building a "Simple/Lite" Mode into Your Game
+
+Commands and syntax for the Electrum wallet differ from the regular xayad commands and syntax. You can consult the [Electrum official documentation](https://electrum.readthedocs.io/en/latest/) or examine the source code for Xaya blockchain games that incorporate Electrum for a simple/lite mode, e.g. the [front end for Xayaships](https://github.com/xaya/xayaships_frontend). 
+
 # Developer Downloads
 
 The following downloads are for developers.
@@ -48,6 +56,10 @@ Code for the Mover tutorials is available in the [XAYA Tutorial Code repository]
 
 The C++ Mover code is part of integrated tests, and is available in the [libxayagame repository](https://github.com/xaya/libxayagame).
 
+### Xayaships
 
+The Xayaships source code demonstrates how to use the `sqlitegame` class and the Xaya Game Channels technology for real-time games. 
+
+The Xayaships source code is split into the [front end code](https://github.com/xaya/xayaships_frontend) in its own repository, and the GSP code, which is [part of the libxayagame library](https://github.com/xaya/libxayagame/blob/master/ships/README.md). 
 
 
