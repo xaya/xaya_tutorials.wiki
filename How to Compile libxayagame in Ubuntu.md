@@ -31,6 +31,32 @@ The following will install most dependencies for you. Some others must be built 
     sudo apt-get -y install build-essential libargtable2-dev libzmq3-dev zlib1g-dev libsqlite3-dev liblmdb-dev libgoogle-glog-dev libgflags-dev libprotobuf-dev protobuf-compiler python3 python-protobuf autoconf autoconf-archive automake cmake git libtool pkg-config libcurl4-openssl-dev libssl-dev libmicrohttpd-dev make
 
 
+### Build and Install Bitcoin-Core libsecp256k1
+
+The [Bitcoin-Core libsecp256k1 library](https://github.com/bitcoin-core/secp256k1) is an optimised C library for ECDSA signatures and secret/public key operations on curve secp256k1. 
+
+    cd ~/
+    git clone https://github.com/bitcoin-core/secp256k1.git
+    cd secp256k1
+    ./autogen.sh
+    ./configure --disable-tests --disable-benchmark \
+                --enable-module-recovery
+    make
+    sudo make install
+
+
+### Build and Install Xaya Eth-Utils
+
+The [Xaya Eth-Utils library](https://github.com/xaya/eth-utils) is a small C++ library that implements basic building blocks for working with Ethereum from C++.
+
+    cd ~/
+    git clone https://github.com/xaya/eth-utils.git
+    cd eth-utils
+    ./autogen.sh
+    ./configure
+    make -j4
+
+
 ### Build and Install JSONCPP from Source
 
 libxayagame requires JSONCPP v1.7.5 or higher, but only v1.7.4 is available to install via apt. 
