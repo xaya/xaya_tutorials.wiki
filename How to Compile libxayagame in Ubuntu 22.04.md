@@ -4,15 +4,15 @@ This will help you to compile `libxayagame` in Ubuntu so you can use it in other
 
 Most dependencies can simply be installed, but some you will need to build and install from source.
 
-You can optionally download the [install-libxayagame.sh](install-libxayagame.sh) script and run it. It runs the same commands as below, but will prompt you to continue at each new stage.
+You can optionally download the [install-libxayagame-ubuntu-22.04.sh](install-libxayagame-ubuntu-22.04.sh) script and run it. It runs the same commands as below, but will prompt you to continue at each new stage.
 
 ## Prepare to Build and Install libxayagame
 
-The following build instructions assume a fresh installation of Ubuntu 20.04.3 LTS. 
+The following build instructions assume a fresh installation of Ubuntu 22.04 LTS. 
 
 **NOTE:** For the most current information, refer to the libxayagame repository here:
 
-https://github.com/xaya/libxayagame
+[https://github.com/xaya/libxayagame](https://github.com/xaya/libxayagame)
 
 
 ### Update and Upgrade Ubuntu
@@ -55,6 +55,7 @@ The [Xaya Eth-Utils library](https://github.com/xaya/eth-utils) is a small C++ l
     ./autogen.sh
     ./configure
     make -j4
+    sudo make install
 
 
 ### Build and Install JSONCPP from Source
