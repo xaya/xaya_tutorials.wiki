@@ -2,7 +2,7 @@
 
 XAYA provides a convenient solution for developers to put their games up to 100% on the blockchain. The following materials can help you get started quickly. 
 
-Please note that many parts of this documentation is outdated. Xaya now works with EVM blockchains using XayaX which essentially replaces the Xaya Daemon. XayaX works as an interface layer between an EVM compatible chain (such as Polygon PoS) for the GSP to read from the blockchain. XayaX can also be modified with almost any blockchain.
+Please note that many parts of this documentation is outdated. Xaya now works with EVM blockchains using XayaX which essentially replaces the Xaya Daemon. XayaX works as an interface layer between an EVM compatible chain (such as Polygon PoS) for the GSP to read from the blockchain. XayaX can also be modified to work with almost any blockchain.
 
 The XAYA blockchain (or EVM blockchains) is a decentralised data store. There are 3 main components to a XAYA application or game.
 
