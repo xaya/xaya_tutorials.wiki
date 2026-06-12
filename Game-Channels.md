@@ -21,7 +21,7 @@ Real-time games need millisecond round-trips. The chain can't provide that — a
 
 ## The idea: take the gameplay off-chain, keep the referee on-chain
 
-A game channel is a private fast lane between **two players**. Instead of sending every move to the blockchain, the players:
+A game channel is a private fast lane between a **fixed, well-defined set of players** — two in the classic case, but three or five work just as well. What matters is that the participants are known when the channel opens; a channel is not for open worlds where anyone can join or leave at any time. Instead of sending every move to the blockchain, the players:
 
 1. **Open** a channel with a normal on-chain move (and the opponent joins the same way).
 2. **Play** by exchanging *signed state updates* directly with each other over a fast off-chain connection — as fast as their network allows. No blocks, no gas, no waiting.
@@ -44,9 +44,9 @@ sequenceDiagram
         A->>B: Signed state update
         B->>A: Signed state update
     end
-    A->>Chain: Close channel (final signed state)
+    A->>Chain: Close channel (match outcome)
     Chain->>GSP: Close move delivered
-    GSP->>GSP: Verify signatures, replay rules, settle result
+    GSP->>GSP: Settle result into game state
 ```
 
 The result of the match (who won, win/loss tallies, whatever your game tracks) flows back into the regular game state, where your [GSP](What-Makes-a-GSP) processes it like any other move and serves it over the [usual JSON-RPC interface](GSP-RPC-Interface).
@@ -57,7 +57,9 @@ If the moves never touch the chain, what stops someone from claiming a win they 
 
 - Every off-chain state update is **cryptographically signed** by the player who made it.
 - The accumulated chain of signed updates forms a **state proof**: "starting from the agreed initial state, these signed moves lead to this state."
-- When a channel closes (or a dispute happens), the GSP — using libxayagame's `gamechannel` library — **verifies the state proof on the chain's behalf**: it checks every signature and replays the moves through the *exact same deterministic C++ game rules* that govern the rest of the game.
+- Whenever a claim actually needs proving — a dispute, or a close that the other side hasn't conceded — the GSP, using libxayagame's `gamechannel` library, **verifies the state proof on the chain's behalf**: it checks every signature and replays the moves through the *exact same deterministic C++ game rules* that govern the rest of the game.
+
+Note that a clean close often needs **no proof at all** — it depends on the game. In XayaShips, the *loser* sends the closing move: if the losing player themselves acknowledges defeat, there's nothing left to prove, and the GSP just records the result. The heavyweight verification machinery is the backstop for when players *don't* agree, not a toll on every match.
 
 A forged state simply doesn't verify. Your opponent can't claim a position your shared rules can't produce, and they can't fake your signature on a move you never made. The chain stays the final arbiter; it just doesn't have to watch every move to do its job.
 
@@ -99,11 +101,11 @@ Most Xaya games don't. Plain on-chain moves are simpler to build and operate, an
 | Use **plain on-chain moves** when... | Use a **game channel** when... |
 |---|---|
 | Gameplay is turn-based or asynchronous | Gameplay is real-time or fast back-and-forth |
-| Many players share one world (MMO-style) | Exactly **two** players compete head-to-head |
+| An open, changing set of players shares one world (MMO-style) | A **fixed, known set of players** (usually two, but a small group works) competes in a match |
 | A move every few seconds (or minutes) is fine | Players act multiple times per second |
 | Examples: mover, strategy, world games | Examples: battleships, racing, shooters |
 
-A good rule of thumb: start on-chain. If your game is a 1v1 competitive match where 2-second latency would ruin the experience, that's when channels earn their extra complexity. The two approaches also combine naturally — XayaShips keeps its lobby (the list of open channels) and each player's win/loss record in the regular on-chain game state, and only the matches themselves run inside channels.
+A good rule of thumb: start on-chain. If your game is a competitive match between a few known players — 1v1 being the classic case — where 2-second latency would ruin the experience, that's when channels earn their extra complexity. The two approaches also combine naturally — XayaShips keeps its lobby (the list of open channels) and each player's win/loss record in the regular on-chain game state, and only the matches themselves run inside channels.
 
 ## Live examples
 

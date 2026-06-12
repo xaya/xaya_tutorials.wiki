@@ -118,7 +118,7 @@ Since one name can play many games, every on-chain move is wrapped in an envelop
 ```
 
 - `"mv"` is mover's game ID; a single transaction could carry moves for several games at once by listing more game IDs.
-- The mover GSP receives only the inner part, `{"d":"k","n":2}`, in `blockData["moves"][i]["move"]`, together with `["name"]` set to the player's name *without* the `p/` prefix (e.g. `"xsv5bob"`). XayaX does this unwrapping and filtering per game ID, so your game logic never sees other games' traffic.
+- The mover GSP receives only the inner part, `{"d":"k","n":2}`, together with the sender's name *without* the `p/` prefix (e.g. `"xsv5bob"`). XayaX does this unwrapping and filtering per game ID, so your game logic never sees other games' traffic. (The exact structure your code is handed is covered in [What Makes a GSP](What-Makes-a-GSP).)
 
 The full envelope rules live on [Names and Moves](Names-and-Moves).
 

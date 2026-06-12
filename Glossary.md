@@ -14,7 +14,7 @@ The on-chain escape hatch in a game channel: if your opponent stalls or cheats, 
 
 ### Game channel
 
-A technique that moves gameplay off-chain for speed: two players exchange signed state updates directly, while the chain only sees channel open/close and dispute/resolution moves. The GSP still arbitrates by replaying the same rules in C++. See [Game-Channels](Game-Channels).
+A technique that moves gameplay off-chain for speed: a fixed, known set of players (usually two) exchanges signed state updates directly, while the chain only sees channel open/close and dispute/resolution moves. The GSP still arbitrates when needed by replaying the same rules in C++. See [Game-Channels](Game-Channels).
 
 ### Game ID
 
