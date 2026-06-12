@@ -1,0 +1,68 @@
+name: ${COMPOSE_PROJECT_NAME:-mover}
+
+# Mover on Polygon: XayaX bridge + moverd GSP.
+#
+# Run with the bundled XayaX bridge:
+#   docker compose --profile xayax up -d --build
+#
+# If you already run a XayaX instance elsewhere, omit the profile and set
+# XAYA_RPC_URL to its endpoint.  Note that the ZMQ addresses advertised by
+# XayaX (getzmqnotifications) must be reachable from the moverd container.
+
+services:
+  xayax:
+    image: xaya/xayax
+    profiles:
+      - xayax
+    restart: unless-stopped
+    networks:
+      - mover-net
+    ports:
+      - "127.0.0.1:${XAYAX_PORT:-8101}:8000"
+    volumes:
+      - xayax-data:/xayax
+    command:
+      - "eth"
+      - "--eth_rpc_url=${ETH_RPC_URL:-https://polygon-node.xaya.io}"
+      - "--accounts_contract=${ACCOUNTS_CONTRACT:-0x8C12253F71091b9582908C8a44F78870Ec6F304F}"
+      - "--port=8000"
+      - "--listen_locally=false"
+      - "--zmq_address=tcp://xayax:28555"
+      - "--logtostderr"
+
+  moverd:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    restart: unless-stopped
+    networks:
+      - mover-net
+    ports:
+      - "127.0.0.1:${MOVERD_PORT:-8602}:8600"
+    volumes:
+      - moverd-data:/xayagame
+      - moverd-logs:/log
+    environment:
+      - GLOG_alsologtostderr=1
+    command:
+      - "--xaya_rpc_url=${XAYA_RPC_URL:-http://xayax:8000}"
+      - "--xaya_rpc_protocol=2"
+      - "--game_rpc_port=8600"
+      - "--game_rpc_listen_locally=false"
+      - "--storage_type=sqlite"
+      - "--datadir=/xayagame"
+      - "--enable_pruning=1000"
+      - "--pending_moves=false"
+
+networks:
+  mover-net:
+    ipam:
+      config:
+        # Pinned to avoid Docker auto-assigning 192.168.0.0/20, which
+        # shadows the host's 192.168.x LAN routes.
+        - subnet: 172.16.0.0/24
+
+volumes:
+  xayax-data: {}
+  moverd-data: {}
+  moverd-logs: {}
