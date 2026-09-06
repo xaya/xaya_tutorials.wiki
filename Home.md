@@ -32,7 +32,7 @@ Players own **names** (NFTs like `p/alice`) and send **moves** (small JSON paylo
 
 - [Game Channels](Game-Channels) — off-chain real-time gameplay (overview and a XayaShips case study; full tutorial planned)
 - [Example Games](Example-Games) — real GSPs to study, from Mover to Taurion and Soccerverse
-- [Building Games with AI](Building-Games-with-AI) — use the Xaya GSP builder skill with Claude to scaffold your game
+- [Building Games with AI](Building-Games-with-AI) — install the Xaya skills so your AI assistant scaffolds your game from verified facts
 
 ## Prerequisites for the tutorials
 

@@ -149,7 +149,7 @@ If you want to peek ahead, those two codebases are the best material available t
 
 ## What's next
 
-A complete game-channels tutorial — building a channel game step by step, the way the [mover tutorial](Tutorial-Mover-Part-1-Setup) does for on-chain games — is planned for this wiki later. In the meantime:
+A complete game-channels tutorial — building a channel game step by step, the way the [mover tutorial](Tutorial-Mover-Part-1-Setup) does for on-chain games — is planned for this wiki later. Until then, the [Xaya Arcade](https://arcade.xaya.io) is the place to build one: it hosts channel games, and its `building-channel-games` skill (see [Building Games with AI](Building-Games-with-AI)) is the most complete guide to the protocol, the rules judge, disputes, hidden information and stakes. Whichever you pick:
 
 - Make sure you're comfortable with the on-chain foundation first: [Xaya Architecture](Xaya-Architecture), [What Makes a GSP](What-Makes-a-GSP), and the [mover tutorial](Tutorial-Mover-Part-1-Setup).
 - Unsure about a term? Check the [Glossary](Glossary).

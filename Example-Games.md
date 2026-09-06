@@ -35,4 +35,4 @@ A football (soccer) management game built on the same Xaya stack, live at [socce
 
 ---
 
-Building something yourself? Start from Mover (this wiki's [tutorial](Tutorial-Mover-Part-1-Setup)), or let your AI assistant scaffold it with the [building-xaya-games skill](Building-Games-with-AI).
+Building something yourself? Start from Mover (this wiki's [tutorial](Tutorial-Mover-Part-1-Setup)), or let your AI assistant scaffold it with the [Xaya skills](Building-Games-with-AI).
